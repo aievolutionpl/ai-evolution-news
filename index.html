@@ -1,25 +1,29 @@
 <!DOCTYPE html>
-<html lang="pl" data-theme="light">
+<html lang="pl" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>AI Evolution News — newsy AI, krypto, tech i świat po polsku</title>
-<meta name="description" content="Terminal informacyjny po polsku: AI, kryptowaluty, tech, świat, Polska, biznes, nauka, gaming, kosmos, zdrowie. Depesze w stylu telegazety i terminala Bloomberg. Bez logowania.">
+<meta name="description" content="AI Evolution News — najświeższe newsy po polsku: sztuczna inteligencja, kryptowaluty, technologia, biznes, nauka, gaming i kosmos. Depesze na żywo, aktualizowane codziennie automatycznie przez AI. Bez logowania, bez spamu.">
+<meta name="keywords" content="newsy AI po polsku, sztuczna inteligencja wiadomości, kryptowaluty news, ChatGPT, OpenAI, technologia Polska, AI Evolution">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="AI Evolution Polska">
 <meta name="theme-color" content="#F4F5F2" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0B0D0E" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="AI Evolution News — terminal informacyjny: AI, krypto, tech po polsku">
-<meta property="og:description" content="Depesze na żywo: AI, kryptowaluty, tech, świat, Polska, biznes i nauka. Styl telegazety i terminala Bloomberg, po polsku, bez logowania.">
-<meta property="og:image" content="/images/logo-512.jpg">
+<meta property="og:description" content="Najświeższe newsy AI, krypto, tech i świat po polsku — depesze na żywo, aktualizowane codziennie przez AI. Terminal informacyjny nowej generacji.">
+<meta property="og:image" content="https://ai-evolution-news.pages.dev/images/aie-logo.png">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
 <meta property="og:site_name" content="AI Evolution News">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="AI Evolution News — terminal informacyjny po polsku">
 <meta name="twitter:description" content="Newsy AI, krypto, tech i świat — po polsku, terminalowo.">
-<meta name="twitter:image" content="/images/logo-512.jpg">
+<meta name="twitter:image" content="https://ai-evolution-news.pages.dev/images/aie-logo.png">
 <link rel="canonical" href="https://ai-evolution-news.pages.dev/">
-<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
-<link rel="apple-touch-icon" href="/images/logo-512.jpg">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/aie-logo.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/images/aie-logo.png">
+<link rel="apple-touch-icon" href="/images/aie-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -27,12 +31,24 @@
 {"@context":"https://schema.org","@type":"NewsMediaOrganization","name":"AI Evolution News",
 "url":"https://ai-evolution-news.pages.dev/","logo":{"@type":"ImageObject","url":"https://ai-evolution-news.pages.dev/images/logo-512.jpg"},
 "description":"Polskojęzyczny terminal informacyjny: AI, kryptowaluty, tech, świat, Polska, biznes, nauka.",
-"publishingPrinciples":"https://ai-evolution-news.pages.dev/","inLanguage":"pl-PL"}
+"publishingPrinciples":"https://ai-evolution-news.pages.dev/","inLanguage":"pl-PL",
+"sameAs":["https://aievolutionpolska.pl/"],
+"parentOrganization":{"@type":"Organization","name":"AI Evolution Polska","url":"https://aievolutionpolska.pl/"},
+"foundingDate":"2026"}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"AI Evolution News",
 "url":"https://ai-evolution-news.pages.dev/","inLanguage":"pl-PL",
 "potentialAction":{"@type":"SearchAction","target":"https://ai-evolution-news.pages.dev/?q={search_term_string}","query-input":"required name=search_term_string"}}
+</script>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CollectionPage","name":"AI Evolution News — najnowsze depesze",
+"url":"https://ai-evolution-news.pages.dev/","inLanguage":"pl-PL",
+"isPartOf":{"@type":"WebSite","name":"AI Evolution News","url":"https://ai-evolution-news.pages.dev/"},
+"about":["Sztuczna inteligencja","Kryptowaluty","Technologia","Biznes","Nauka"],
+"publisher":{"@type":"NewsMediaOrganization","name":"AI Evolution News"},
+"dateModified":"2026-09-05"}
 </script>
 <style>
 /* ============================================================
@@ -96,7 +112,7 @@ html[data-theme="dark"]{
 html[data-theme="dark"] .cover-fallback{filter:none}
 html[data-theme="light"] .cover-fallback{filter:brightness(1.04) saturate(.96)}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{background:var(--bg);color:var(--text);font-family:var(--font-body);font-size:14px;
+body{padding-top:201px;background:var(--bg);color:var(--text);font-family:var(--font-body);font-size:14px;
   line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden;
   padding-bottom:calc(52px + env(safe-area-inset-bottom))}
 img{max-width:100%;display:block}
@@ -115,13 +131,13 @@ a{color:inherit;text-decoration:none}
 button:focus-visible,a:focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
 
 /* ================= LIVE TICKER — infinite, left→right ================= */
-.ticker{position:sticky;top:0;z-index:70;background:var(--black);border-bottom:1px solid var(--border);
+.ticker{position:fixed;top:0;left:0;right:0;z-index:70;background:var(--black);border-bottom:1px solid var(--border);
   height:32px;display:flex;align-items:center;overflow:hidden}
 .ticker-tag{flex:none;background:var(--yellow);color:#000;font:700 10px/32px var(--font-mono);
   letter-spacing:1.5px;padding:0 12px;z-index:2}
 .ticker-run{flex:1;overflow:hidden;position:relative;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
 .ticker-track{display:inline-flex;gap:36px;white-space:nowrap;width:max-content;
-  animation:ticker-right 34s linear infinite;padding-left:20px;will-change:transform}
+  animation:ticker-right 40s linear infinite;padding-left:20px;will-change:transform}
 .ticker:hover .ticker-track{animation-play-state:paused}
 @keyframes ticker-right{from{transform:translateX(-50%)}to{transform:translateX(0)}}
 .ticker-item{font:500 11.5px/32px var(--font-mono);color:#B7BEC5;cursor:pointer;transition:color var(--dur)}
@@ -129,7 +145,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--yellow);outline-off
 .ticker-item:hover{color:#fff}
 
 /* ================= MASTHEAD ================= */
-.masthead{border-bottom:1px solid var(--border);background:var(--surface)}
+.masthead{position:fixed;top:32px;left:0;right:0;z-index:69;border-bottom:1px solid var(--border);background:var(--surface)}
 .mast-logo{width:38px;height:38px;border-radius:var(--radius-sm);flex:none;
   margin-right:12px;align-self:center;object-fit:cover}
 .mast-in{max-width:var(--maxw);margin:0 auto;padding:14px 20px;
@@ -151,7 +167,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--yellow);outline-off
   padding:0 3px;border-radius:7px;background:var(--yellow);color:#000;font:700 9px/14px var(--font-mono);text-align:center}
 
 /* ================= KANAŁY — P101/P102… channel selector ================= */
-.pages{border-bottom:1px solid var(--border);background:var(--surface)}
+.pages{position:fixed;top:132px;left:0;right:0;z-index:68;border-bottom:1px solid var(--border);background:var(--surface)}
 .pages-in{max-width:var(--maxw);margin:0 auto;padding:10px 20px;display:flex;gap:8px;
   overflow-x:auto;scrollbar-width:none}
 .pages-in::-webkit-scrollbar{display:none}
@@ -167,7 +183,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--yellow);outline-off
 .pg.on .dot{background:var(--yellow)}
 
 /* pasek szukania */
-.searchbar{display:none;border-bottom:1px solid var(--border);background:var(--surface)}
+.searchbar{display:none;position:fixed;top:87px;left:0;right:0;z-index:67;border-bottom:1px solid var(--border);background:var(--surface)}
 .searchbar.show{display:block}
 .searchbar form{max-width:var(--maxw);margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:10px}
 .searchbar .icon{color:var(--yellow)}
@@ -178,7 +194,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--yellow);outline-off
   border-radius:3px;padding:4px 7px}
 
 /* ================= STATUS BAR — compact newsroom line ================= */
-.statusbar{max-width:var(--maxw);margin:0 auto;padding:14px 20px 0;
+.statusbar{max-width:var(--maxw);margin:0 auto;padding:10px 20px 0;
   display:flex;gap:16px;flex-wrap:wrap;align-items:baseline;
   font:500 11px/1.5 var(--font-mono);color:var(--text-2);letter-spacing:.4px;text-transform:uppercase;
   font-variant-numeric:tabular-nums}
@@ -189,14 +205,49 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--yellow);outline-off
 
 /* ================= LISTA DEPESZ — newswire ================= */
 main{max-width:var(--maxw);margin:0 auto;padding:6px 20px 30px}
-#feed{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-md)}
+
+/* ================= AD RAIL — boczne bannery (desktop) ================= */
+.ad-rail{display:contents}
+.ad-slot{display:none;flex-direction:column;gap:12px;
+  width:300px;text-decoration:none}
+.ad-slot img{width:100%;border-radius:var(--radius-md);border:1px solid var(--border);
+  display:block;transition:border-color var(--dur),transform var(--dur),box-shadow var(--dur);
+  box-shadow:0 8px 32px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.04) inset}
+.ad-slot{background:color-mix(in srgb,var(--surface) 55%,transparent);
+  -webkit-backdrop-filter:blur(16px) saturate(1.5);backdrop-filter:blur(16px) saturate(1.5);
+  border-radius:var(--radius-md);padding:8px;box-shadow:0 6px 24px rgba(0,0,0,.2)}
+.ad-slot:hover img{border-color:var(--yellow);transform:translateY(-2px);box-shadow:0 12px 40px rgba(0,0,0,.45)}
+.ad-cap{font:700 9px/1.4 var(--font-mono);color:var(--muted);letter-spacing:1.5px;text-transform:uppercase;text-align:center}
+@media (min-width:1150px){
+  html{overflow:hidden}
+  body{height:100vh;overflow:hidden;padding-top:193px;box-sizing:border-box}
+  main{max-width:calc(var(--maxw) + 704px);margin:0 auto;padding:0 10px 12px;display:grid;
+    grid-template-columns:clamp(200px,15vw,340px) minmax(0,var(--maxw)) clamp(200px,15vw,340px);
+    gap:clamp(12px,1.2vw,22px);align-items:start;height:calc(100vh - 193px);box-sizing:border-box}
+  .statusbar{grid-column:1/-1;grid-row:1;padding:6px 20px 2px}
+  #feed{grid-column:2;grid-row:2;overflow-y:auto;height:calc(100vh - 193px - 45px);scrollbar-width:thin;scrollbar-color:var(--border) transparent}
+  #feed{padding-top:2px}
+  #extras{display:none}
+  .ad-rail .ad-slot:first-child{grid-column:1;grid-row:2;align-self:start;margin-top:0;margin-left:clamp(4px,0.8vw,14px)}
+  .ad-rail .ad-slot:last-child{grid-column:3;grid-row:2;align-self:start;margin-top:0;margin-right:clamp(4px,0.8vw,14px)}
+  .ad-slot{margin-top:0;position:relative;top:3px;width:100%;max-width:340px}
+  .ad-rail{display:contents}
+  .ad-slot{display:flex}
+}
+@media (max-width:1149px){.ad-slot{display:none}}
+
+#feed{background:color-mix(in srgb,var(--surface) 88%,transparent);border:1px solid var(--border);border-radius:var(--radius-md);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 8px 40px rgba(0,0,0,.18)}
 #feed>.post:last-child{border-bottom:none}
 
-.day{position:sticky;top:36px;z-index:20;background:var(--surface);
-  padding:16px 16px 8px;display:flex;align-items:center;gap:10px;
-  font:700 10.5px/1 var(--font-mono);color:var(--text-2);letter-spacing:2px;text-transform:uppercase}
-.day::after{content:"";flex:1;height:1px;background:var(--border-soft)}
-.day b{color:var(--yellow)}
+.day{position:sticky;top:0;z-index:30;background:var(--surface);box-shadow:0 6px 14px -8px rgba(0,0,0,.5);
+  padding:10px 16px 6px;display:flex;align-items:center;gap:10px;
+  font:700 10.5px/1 var(--font-mono);letter-spacing:2px;text-transform:uppercase}
+.day>span,.day>b:first-child{background:linear-gradient(135deg,var(--yellow),#ff9d00);color:#101010;
+  padding:5px 12px;border-radius:99px;box-shadow:0 2px 10px rgba(255,190,0,.35);
+  border:1px solid rgba(255,255,255,.15)}
+.day::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,var(--yellow),transparent);border-radius:2px;opacity:.6}
+.day b{color:#101010}
 
 .post{border-bottom:1px solid var(--border-soft);position:relative}
 .post-head{width:100%;display:grid;grid-template-columns:1fr 120px 32px;gap:16px;
@@ -310,7 +361,8 @@ main{max-width:var(--maxw);margin:0 auto;padding:6px 20px 30px}
 .empty button{margin-top:14px;color:var(--link)}
 
 /* ============ PANELE EXTRAS: GitHub Trending + LLM ============ */
-.panel{margin-top:26px;border:1px solid var(--border);background:var(--surface);border-radius:var(--radius-md);padding:16px 18px 6px}
+.panel{margin-top:26px;border:1px solid var(--border);background:color-mix(in srgb,var(--surface) 80%,transparent);border-radius:var(--radius-md);padding:16px 18px 6px;
+  -webkit-backdrop-filter:blur(12px) saturate(1.3);backdrop-filter:blur(12px) saturate(1.3);box-shadow:0 6px 28px rgba(0,0,0,.15)}
 .panel-h{display:flex;align-items:center;gap:8px;font-family:var(--font-display);font:700 13px/1 var(--font-display);letter-spacing:.3px;
   text-transform:uppercase;color:var(--text);margin-bottom:12px}
 .panel-h i{font-style:normal;font-family:var(--font-mono);color:var(--muted);font-weight:700;font-size:10px}
@@ -400,6 +452,13 @@ main{max-width:var(--maxw);margin:0 auto;padding:6px 20px 30px}
   .post-head{grid-template-columns:1fr 96px 32px}
 }
 @media (max-width:720px){
+  body{padding-top:146px}
+  .masthead{top:28px}
+  .pages{top:91px}
+  .searchbar{top:91px}
+  .day{top:0}
+  #feed{padding-top:0}
+  .statusbar{padding-top:10px}
   /* kompaktowy header: jedna linia */
   .mast-in{padding:9px 12px;gap:6px;align-items:center}
   .mast-logo{width:26px;height:26px;margin-right:0;border-radius:4px}
@@ -435,6 +494,51 @@ main{max-width:var(--maxw);margin:0 auto;padding:6px 20px 30px}
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .ticker-track{animation:none!important;transform:none!important}
 }
+
+/* ================= UI v6 — GLASS POLISH ================= */
+@supports ((backdrop-filter:blur(10px)) or (-webkit-backdrop-filter:blur(10px))){
+  .ticker,.masthead,.pages,.searchbar,.tabbar{background:color-mix(in srgb,var(--black) 72%,transparent);
+    -webkit-backdrop-filter:blur(20px) saturate(1.6);backdrop-filter:blur(20px) saturate(1.6);
+    box-shadow:0 4px 24px rgba(0,0,0,.25)}
+  html[data-theme="light"] .ticker,html[data-theme="light"] .masthead,html[data-theme="light"] .pages,
+  html[data-theme="light"] .searchbar,html[data-theme="light"] .tabbar{background:color-mix(in srgb,#FFFFFF 66%,transparent)}
+  .panel{background:color-mix(in srgb,var(--surface) 82%,transparent);
+    -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+}
+.mast-tools button{min-width:42px;height:42px;border-radius:var(--radius-pill);transition:all var(--dur)}
+.mast-tools button:hover{border-color:var(--yellow);color:var(--yellow);box-shadow:0 0 14px color-mix(in srgb,var(--yellow) 35%,transparent)}
+.mast-tools button.on{box-shadow:0 0 12px color-mix(in srgb,var(--yellow) 30%,transparent)}
+.pages button{min-height:40px;border-radius:var(--radius-pill);transition:all var(--dur)}
+.pages button:hover{transform:translateY(-1px);box-shadow:0 3px 12px rgba(0,0,0,.25)}
+.tabbar button{transition:all var(--dur)}
+.rowtools button,.xr-row,.pop-row{border-radius:var(--radius-sm)}
+#toTop{width:46px;height:46px;border-radius:var(--radius-pill);box-shadow:0 4px 16px rgba(0,0,0,.35);
+  background:color-mix(in srgb,var(--surface) 80%,transparent);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+#toTop:hover{border-color:var(--yellow);color:var(--yellow)}
+@media (max-width:720px){.mast-tools button{min-width:44px;height:44px}}
+/* AI credit w stopce */
+.ai-credit{margin-top:6px;font:600 10px/1.6 var(--font-mono);color:var(--muted);letter-spacing:1.2px;text-transform:uppercase;text-align:center}
+.ai-credit b{color:var(--yellow);font-weight:700}
+.ai-credit a{color:var(--link);text-decoration:none}
+.ai-credit a:hover{text-decoration:underline}
+
+/* Live Data panel */
+.ld-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0 6px}
+.ld-stat{border:1px solid var(--border);border-radius:var(--radius-sm);padding:12px 10px;text-align:center;
+  background:var(--surface-2);transition:border-color var(--dur)}
+.ld-stat b{display:block;font:700 22px/1 var(--font-display);color:var(--yellow)}
+.ld-stat span{font:600 8.5px/1 var(--font-mono);letter-spacing:1.5px;color:var(--text-2)}
+.ld-cats{display:flex;flex-direction:column;gap:7px;margin:10px 0 4px}
+.ld-bar{display:grid;grid-template-columns:84px 1fr 34px;gap:10px;align-items:center;text-decoration:none;padding:3px 0}
+.ld-label{font:700 9.5px/1 var(--font-mono);letter-spacing:1px;color:var(--text-2)}
+.ld-bar:hover .ld-label{color:var(--text)}
+.ld-track{height:8px;border-radius:99px;background:var(--surface-2);overflow:hidden}
+.ld-track i{display:block;height:100%;border-radius:99px;transition:width .4s}
+.ld-n{font:700 10.5px/1 var(--font-mono);color:var(--text);text-align:right}
+.ld-hotwrap{display:flex;flex-direction:column;gap:6px;margin-top:10px;border-top:1px solid var(--border-soft);padding-top:10px}
+.ld-hot{display:flex;gap:8px;align-items:baseline;font:500 12.5px/1.45 var(--font-body);color:var(--text);text-decoration:none}
+.ld-hot:hover{color:var(--yellow)}
+.ld-flame{flex:none;font-size:12px}
 </style>
 </head>
 <body>
@@ -478,6 +582,16 @@ main{max-width:var(--maxw);margin:0 auto;padding:6px 20px 30px}
 </div>
 
 <main>
+  <div class="ad-rail">
+    <a class="ad-slot" href="https://aievolutionpolska.pl" target="_blank" rel="noopener" aria-label="AI Evolution Polska — kursy, szkolenia, wdrożenia AI">
+      <img src="/images/ad-left.png" alt="AI Evolution Polska — Sztuczna inteligencja w praktyce. Kursy, szkolenia, wdrożenia AI. Rozwijaj się z AI z nami — aievolutionpolska.pl" loading="lazy">
+      <span class="ad-cap">AI EVOLUTION POLSKA · aievolutionpolska.pl</span>
+    </a>
+    <a class="ad-slot" href="mailto:kontakt@aievolutionpolska.pl?subject=Reklama%20na%20AI%20Evolution%20News" aria-label="Twoja reklama tutaj — skontaktuj się z nami">
+      <img src="/images/ad-right.png" alt="Twoja reklama tutaj! Dotrzyj do społeczności, która napędza przyszłość. Skontaktuj się: kontakt@aievolutionpolska.pl" loading="lazy">
+      <span class="ad-cap">REKLAMA · kontakt@aievolutionpolska.pl</span>
+    </a>
+  </div>
   <div class="statusbar" id="metaLine"><span>ładowanie depesz…</span></div>
   <div id="feed">
     <div class="skel"></div><div class="skel"></div><div class="skel"></div>
@@ -495,7 +609,8 @@ main{max-width:var(--maxw);margin:0 auto;padding:6px 20px 30px}
       <span><kbd>ENTER</kbd> ROZWIŃ</span>
       <span><kbd>S</kbd> ZAPISZ</span>
     </span>
-  </div>
+    <div class="ai-credit">⚡ PORTAL W PEŁNI ZARZĄDZANY PRZEZ <b>AI</b> · HERMES AGENT AKTUALIZUJE NEWSY AUTOMATYCZNIE, CODZIENNIE · <a href="https://aievolutionpolska.pl" target="_blank" rel="noopener">BUILT BY AI EVOLUTION POLSKA</a> · GENERATED WITH AI</div>
+</div>
 </footer>
 
 <nav class="tabbar" id="tabbar" aria-label="Kanały — dolna nawigacja">
@@ -520,10 +635,11 @@ var CATS={
   gaming: {label:'Gaming',  color:'#FF74C6', icon:'luc-gamepad',    page:108},
   kosmos: {label:'Kosmos',  color:'#6BA3FF', icon:'luc-rocket',     page:109},
   zdrowie:{label:'Zdrowie', color:'#FF8A96', icon:'luc-heart-pulse',page:110},
-  fun:    {label:'Ciekawostki',color:'#FFD23F',icon:'luc-smile',    page:111}
+  fun:    {label:'Ciekawostki',color:'#FFD23F',icon:'luc-smile',    page:111},
+  github: {label:'GitHub',   color:'#8B949E', icon:'luc-github',    page:112}
 };
 var FALLBACK={label:'Inne',color:'#7E90A6',icon:'luc-help',page:199};
-var ORDER=['ai','krypto','tech','swiat','polska','biznes','nauka','gaming','kosmos','zdrowie','fun'];
+var ORDER=['ai','krypto','tech','github','swiat','polska','biznes','nauka','gaming','kosmos','zdrowie','fun'];
 function cat(id){return CATS[id]||FALLBACK;}
 function ico(name,cls){return '<svg class="icon '+(cls||'icon-sm')+'" aria-hidden="true"><use href="/icons.svg#'+name+'"/></svg>';}
 
@@ -546,8 +662,8 @@ function applyTheme(t){
   var h=$('themeHint');if(h)h.textContent=(t==='dark'?'DARK MODE':'LIGHT MODE');
 }
 function initTheme(){
-  var t='light';
-  try{t=localStorage.getItem('aien-theme')||'light';}catch(e){}
+  var t='dark';
+  try{t=localStorage.getItem('aien-theme')||'dark';}catch(e){}
   applyTheme(t==='dark'?'dark':'light');
 }
 
@@ -603,7 +719,7 @@ function shade(hex,amt){
   function m(v){return Math.max(0,Math.min(255,Math.round(v+(amt<0?v:255-v)*amt)));}
   return '#'+((1<<24)+(m(r)<<16)+(m(g)<<8)+m(b)).toString(16).slice(1);
 }
-var MOTIF={ai:'circuit',tech:'circuit',krypto:'bars',biznes:'bars',
+var MOTIF={ai:'circuit',tech:'circuit',github:'circuit',krypto:'bars',biznes:'bars',
   kosmos:'orbit',swiat:'orbit',polska:'orbit',
   nauka:'wave',zdrowie:'wave',gaming:'grid',fun:'grid'};
 function coverFor(n){
@@ -856,6 +972,36 @@ function sectionPanel(title,icon,inner,pageNo){
   return '<section class="panel"><h3 class="panel-h"><i>P'+pageNo+'</i>'+ico(icon,'icon-xs')+' '+esc(title)
     +'<span class="panel-line"></span></h3>'+inner+'</section>';
 }
+
+  /* LIVE DATA — statystyki na żywo */
+  function buildLiveData(){
+    var total=NEWS.length||0;
+    var today=new Date().toISOString().slice(0,10);
+    var todayN=NEWS.filter(function(n){return n.date===today;}).length;
+    var hotN=NEWS.filter(function(n){return n.hot;}).length;
+    var cats={};NEWS.forEach(function(n){cats[n.category]=(cats[n.category]||0)+1;});
+    var topCats=Object.keys(cats).sort(function(a,b){return cats[b]-cats[a];}).slice(0,5);
+    var maxC=topCats.length?cats[topCats[0]]:1;
+    var bars=topCats.map(function(c){
+      var w=Math.round(cats[c]/maxC*100);
+      return '<a class="ld-bar" href="#" data-cat="'+c+'">'
+        +'<span class="ld-label">'+esc(cat(c).label.toUpperCase())+'</span>'
+        +'<span class="ld-track"><i style="width:'+w+'%;background:'+cat(c).color+'"></i></span>'
+        +'<span class="ld-n">'+cats[c]+'</span></a>';
+    }).join('');
+    var hot=NEWS.filter(function(n){return n.hot;}).slice(0,3);
+    var hotList=hot.map(function(n){
+      return '<a class="ld-hot" data-tick="'+n.id+'" href="#"><span class="ld-flame">🔥</span>'+esc(n.title)+'</a>';
+    }).join('')||'<div class="xr-note">Brak flag gorących — spokojny dzień.</div>';
+    return '<div class="ld-grid">'
+      +'<div class="ld-stat"><b>'+todayN+'</b><span>DZIŚ DEPESZ</span></div>'
+      +'<div class="ld-stat"><b>'+total+'</b><span>W BAZIE</span></div>'
+      +'<div class="ld-stat"><b>'+hotN+'</b><span>GORĄCE</span></div>'
+      +'</div>'
+      +'<div class="ld-cats">'+bars+'</div>'
+      +'<div class="ld-hotwrap">'+hotList+'</div>';
+  }
+
 function buildExtras(){
   var host=$('extras');if(!host)return;
   var gh=GH_REPOS.map(function(r){
@@ -870,7 +1016,7 @@ function buildExtras(){
       +'<span class="xr-desc">'+esc(m.desc)+'</span>'
       +'<span class="xr-meta">'+ico('luc-calendar','icon-xs')+esc(relDays(m.date)||m.date)+'</span></a>';
   }).join('');
-  host.innerHTML=buildPopular()+buildTags()
+  host.innerHTML=sectionPanel('LIVE DATA','luc-activity','<div class=\"xr-note\">Statystyki depesz na żywo — kliknij kategorię, żeby przefiltrować.</div>'+buildLiveData(),203)+buildPopular()+buildTags()
     +sectionPanel('GITHUB TRENDING','luc-terminal',
       '<div class="xr-note">Najciekawsze repo tygodnia — kliknij, żeby otworzyć na GitHubie.</div>'+gh,201)
     +sectionPanel('NOWE MODELE LLM','luc-sparkles',
@@ -1152,6 +1298,12 @@ function setup(){
   $('tickerTrack').addEventListener('click',function(e){
     var it=e.target.closest('[data-tick]');if(!it)return;
     jumpTo(Number(it.dataset.tick));
+  });
+  $('extras').addEventListener('click',function(e){
+    var b=e.target.closest('[data-cat]');
+    if(b){pickCat(b.dataset.cat);return;}
+    var it=e.target.closest('[data-tick]');
+    if(it){jumpTo(Number(it.dataset.tick));}
   });
 
   $('feed').addEventListener('click',function(e){
