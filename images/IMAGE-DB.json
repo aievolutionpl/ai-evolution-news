@@ -333,5 +333,20 @@
   "file": "/images/cat-fun-record-crowd.jpg",
   "desc": "stadium crowd with confetti, wide angle",
   "kb": 134
+ },
+ "github-repos": {
+  "file": "/images/cat-github-repos.jpg",
+  "desc": "isometric network of glowing repository cards connected by cyan and green lines, terminal windows with code, dark editorial style",
+  "kb": 107
+ },
+ "github-coding-agent": {
+  "file": "/images/cat-github-coding-agent.jpg",
+  "desc": "humanoid robot typing code on mechanical keyboard with glowing monitors, cyan rim light, dark workspace",
+  "kb": 109
+ },
+ "github-stars": {
+  "file": "/images/cat-github-stars.jpg",
+  "desc": "rising constellation of glowing stars forming growth graph, one golden star on top, deep black sky",
+  "kb": 33
  }
 }
