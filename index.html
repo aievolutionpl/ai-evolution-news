@@ -206,18 +206,18 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--yellow);outline-off
 /* ================= LISTA DEPESZ — newswire ================= */
 main{max-width:var(--maxw);margin:0 auto;padding:6px 20px 30px}
 
-/* ================= AD RAIL — boczne bannery (desktop) ================= */
-.ad-rail{display:contents}
-.ad-slot{display:none;flex-direction:column;gap:12px;
+/* ================= SIDE RAIL — boczne panele promocyjne (desktop) ================= */
+.side-rail{display:contents}
+.side-card{display:none;flex-direction:column;gap:12px;
   width:300px;text-decoration:none}
-.ad-slot img{width:100%;border-radius:var(--radius-md);border:1px solid var(--border);
+.side-card img{width:100%;height:auto;border-radius:var(--radius-md);border:1px solid var(--border);
   display:block;transition:border-color var(--dur),transform var(--dur),box-shadow var(--dur);
   box-shadow:0 8px 32px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.04) inset}
-.ad-slot{background:color-mix(in srgb,var(--surface) 55%,transparent);
+.side-card{background:color-mix(in srgb,var(--surface) 55%,transparent);
   -webkit-backdrop-filter:blur(16px) saturate(1.5);backdrop-filter:blur(16px) saturate(1.5);
   border-radius:var(--radius-md);padding:8px;box-shadow:0 6px 24px rgba(0,0,0,.2)}
-.ad-slot:hover img{border-color:var(--yellow);transform:translateY(-2px);box-shadow:0 12px 40px rgba(0,0,0,.45)}
-.ad-cap{font:700 9px/1.4 var(--font-mono);color:var(--muted);letter-spacing:1.5px;text-transform:uppercase;text-align:center}
+.side-card:hover img{border-color:var(--yellow);transform:translateY(-2px);box-shadow:0 12px 40px rgba(0,0,0,.45)}
+.side-cap{font:700 9px/1.4 var(--font-mono);color:var(--muted);letter-spacing:1.5px;text-transform:uppercase;text-align:center}
 @media (min-width:1150px){
   html{overflow:hidden}
   body{height:100vh;overflow:hidden;padding-top:193px;box-sizing:border-box}
@@ -228,13 +228,13 @@ main{max-width:var(--maxw);margin:0 auto;padding:6px 20px 30px}
   #feed{grid-column:2;grid-row:2;overflow-y:auto;height:calc(100vh - 193px - 45px);scrollbar-width:thin;scrollbar-color:var(--border) transparent}
   #feed{padding-top:2px}
   #extras{display:none}
-  .ad-rail .ad-slot:first-child{grid-column:1;grid-row:2;align-self:start;margin-top:0;margin-left:clamp(4px,0.8vw,14px)}
-  .ad-rail .ad-slot:last-child{grid-column:3;grid-row:2;align-self:start;margin-top:0;margin-right:clamp(4px,0.8vw,14px)}
-  .ad-slot{margin-top:0;position:relative;top:3px;width:100%;max-width:340px}
-  .ad-rail{display:contents}
-  .ad-slot{display:flex}
+  .side-rail .side-card:first-child{grid-column:1;grid-row:2;align-self:start;margin-top:0;margin-left:clamp(4px,0.8vw,14px)}
+  .side-rail .side-card:last-child{grid-column:3;grid-row:2;align-self:start;margin-top:0;margin-right:clamp(4px,0.8vw,14px)}
+  .side-card{margin-top:0;position:relative;top:3px;width:100%;max-width:340px}
+  .side-rail{display:contents}
+  .side-card{display:flex}
 }
-@media (max-width:1149px){.ad-slot{display:none}}
+@media (max-width:1149px){.side-card{display:none}}
 
 #feed{background:color-mix(in srgb,var(--surface) 88%,transparent);border:1px solid var(--border);border-radius:var(--radius-md);
   -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 8px 40px rgba(0,0,0,.18)}
@@ -582,14 +582,14 @@ main{max-width:var(--maxw);margin:0 auto;padding:6px 20px 30px}
 </div>
 
 <main>
-  <div class="ad-rail">
-    <a class="ad-slot" href="https://aievolutionpolska.pl" target="_blank" rel="noopener" aria-label="AI Evolution Polska — kursy, szkolenia, wdrożenia AI">
-      <img src="/images/ad-left.png" alt="AI Evolution Polska — Sztuczna inteligencja w praktyce. Kursy, szkolenia, wdrożenia AI. Rozwijaj się z AI z nami — aievolutionpolska.pl" loading="lazy">
-      <span class="ad-cap">AI EVOLUTION POLSKA · aievolutionpolska.pl</span>
+  <div class="side-rail">
+    <a class="side-card" href="https://aievolutionpolska.pl" target="_blank" rel="noopener" aria-label="AI Evolution Polska — kursy, szkolenia, wdrożenia AI">
+      <img src="/images/panel-aiep.png" alt="AI Evolution Polska — Sztuczna inteligencja w praktyce. Kursy, szkolenia, wdrożenia AI. Rozwijaj się z AI z nami — aievolutionpolska.pl" width="941" height="1672" loading="lazy" decoding="async">
+      <span class="side-cap">AI EVOLUTION POLSKA · aievolutionpolska.pl</span>
     </a>
-    <a class="ad-slot" href="mailto:kontakt@aievolutionpolska.pl?subject=Reklama%20na%20AI%20Evolution%20News" aria-label="Twoja reklama tutaj — skontaktuj się z nami">
-      <img src="/images/ad-right.png" alt="Twoja reklama tutaj! Dotrzyj do społeczności, która napędza przyszłość. Skontaktuj się: kontakt@aievolutionpolska.pl" loading="lazy">
-      <span class="ad-cap">REKLAMA · kontakt@aievolutionpolska.pl</span>
+    <a class="side-card" href="mailto:kontakt@aievolutionpolska.pl?subject=Reklama%20na%20AI%20Evolution%20News" aria-label="Twoja reklama tutaj — skontaktuj się z nami">
+      <img src="/images/panel-kontakt.png" alt="Twoja reklama tutaj! Dotrzyj do społeczności, która napędza przyszłość. Skontaktuj się: kontakt@aievolutionpolska.pl" width="941" height="1672" loading="lazy" decoding="async">
+      <span class="side-cap">REKLAMA · kontakt@aievolutionpolska.pl</span>
     </a>
   </div>
   <div class="statusbar" id="metaLine"><span>ładowanie depesz…</span></div>
