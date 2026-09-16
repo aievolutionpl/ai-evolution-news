@@ -348,5 +348,20 @@
   "file": "/images/cat-github-stars.jpg",
   "desc": "rising constellation of glowing stars forming growth graph, one golden star on top, deep black sky",
   "kb": 33
+ },
+ "models-benchmark": {
+  "file": "cat-models-benchmark.jpg",
+  "desc": "Glowing AI model cores ranked on a podium — porownanie modeli",
+  "cat": "models"
+ },
+ "models-api": {
+  "file": "cat-models-api.jpg",
+  "desc": "API gateway port with data streams into server monolith — API i dostepnosc",
+  "cat": "models"
+ },
+ "news-259-navier-stokes": {
+  "file": "/images/news-259.jpg",
+  "desc": "dark hall of luminous math glyphs, thousands of cyan agent nodes around a glowing sphere, fluid vortex",
+  "kb": 0
  }
 }

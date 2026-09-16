@@ -201,11 +201,11 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--yellow);outline-off
 @media (max-width:1180px){.pg{padding:7px 10px;letter-spacing:.3px}}
 /* JS dodaje .compact gdy same liczniki powoduja przepelnienie (np. szeroki ekran + max-width 1220) */
 .pages.compact .pg:not(.on) .n{display:none} /* licznik zostaje na aktywnym kanale */
-.pages.compact .pages-in{gap:6px;padding:9px 12px}
-.pages.compact .pg{padding:7px 11px;gap:6px;font-size:10.5px;letter-spacing:.2px;min-height:38px}
+.pages.compact .pages-in{gap:5px;padding:9px 10px}
+.pages.compact .pg{padding:6px 9px;gap:5px;font-size:10px;letter-spacing:.2px;min-height:37px}
 .pages.compact .pg .icon{width:13px;height:13px}
 .pages.compact .pg .n{font-size:9px;padding:1px 4px;min-width:15px}
-@media (max-width:1240px){.pages.compact .pg{padding:6px 9px;gap:5px;font-size:10px;min-height:36px;letter-spacing:.2px}.pages.compact .pages-in{gap:5px;padding:8px 10px}}
+@media (max-width:1240px){.pages.compact .pg{padding:5px 8px;gap:4px;font-size:9.5px;min-height:35px;letter-spacing:.2px}.pages.compact .pages-in{gap:4px;padding:8px 8px}}
 /* na czas pomiaru wylaczamy transitiony — inaczej scrollWidth jest mierzony w trakcie animacji i klasa .compact miga */
 .pages.measuring .pg,.pages.measuring .pg *{transition:none!important}
 /* przycisk HOT = emoji ognia (szary gdy off, pelny kolor gdy on) */
@@ -748,6 +748,7 @@ html[data-theme="light"] .p-meta .cat-tag{background:color-mix(in srgb,var(--c,v
    ============================================================ */
 var CATS={
   ai:     {label:'AI',      color:'#00E7FF', icon:'luc-brain',      page:101},
+  models: {label:'Modele AI',color:'#FF7A18', icon:'luc-cpu',       page:113},
   krypto: {label:'Krypto',  color:'#FFB000', icon:'luc-btc',        page:102},
   tech:   {label:'Tech',    color:'#30DB5B', icon:'luc-chip',       page:103},
   swiat:  {label:'Świat',   color:'#7E90A6', icon:'luc-globe',      page:104},
@@ -761,7 +762,7 @@ var CATS={
   github: {label:'GitHub',   color:'#8B949E', icon:'luc-github',    page:112}
 };
 var FALLBACK={label:'Inne',color:'#7E90A6',icon:'luc-help',page:199};
-var ORDER=['ai','krypto','tech','github','swiat','polska','biznes','nauka','gaming','kosmos','zdrowie','fun'];
+var ORDER=['ai','models','krypto','tech','github','swiat','polska','biznes','nauka','gaming','kosmos','zdrowie','fun'];
 function cat(id){return CATS[id]||FALLBACK;}
 function ico(name,cls){return '<svg class="icon '+(cls||'icon-sm')+'" aria-hidden="true"><use href="/icons.svg#'+name+'"/></svg>';}
 
@@ -842,7 +843,7 @@ function shade(hex,amt){
   function m(v){return Math.max(0,Math.min(255,Math.round(v+(amt<0?v:255-v)*amt)));}
   return '#'+((1<<24)+(m(r)<<16)+(m(g)<<8)+m(b)).toString(16).slice(1);
 }
-var MOTIF={ai:'circuit',tech:'circuit',github:'circuit',krypto:'bars',biznes:'bars',
+var MOTIF={ai:'circuit',models:'circuit',tech:'circuit',github:'circuit',krypto:'bars',biznes:'bars',
   kosmos:'orbit',swiat:'orbit',polska:'orbit',
   nauka:'wave',zdrowie:'wave',gaming:'grid',fun:'grid'};
 function coverFor(n){
