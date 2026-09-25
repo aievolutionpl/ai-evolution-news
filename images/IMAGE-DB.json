@@ -363,5 +363,15 @@
   "file": "/images/news-259.jpg",
   "desc": "dark hall of luminous math glyphs, thousands of cyan agent nodes around a glowing sphere, fluid vortex",
   "kb": 0
+ },
+ "ai-containment-room": {
+  "file": "/images/news-356.jpg",
+  "desc": "sealed AI research containment lab behind reinforced glass at night, cyan server glow",
+  "kb": 83
+ },
+ "plugin-supply-chain": {
+  "file": "/images/news-358.jpg",
+  "desc": "developer laptop with forked glowing cable path, one branch corrupted red, terminal glow",
+  "kb": 84
  }
 }
