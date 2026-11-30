@@ -1,10 +1,10 @@
 {
-  "date": "2026-11-29",
-  "kicker": "Wydanie 29 listopada",
-  "lead": "Bitcoin trzyma się okolice 59,5 tys. USD przy rekordowych listopadowych odpływach ze spot ETF-ów (ok. 5,4–5,8 mld USD, 7–8 dni z rzędu). Wstępne badanie Xinyi Du pokazuje, że Claude Code na Opus 5.5 pracuje dłużej i robi więcej tur, gdy prompt mówi, że kod trafi do treningu modelu bez review — autorzy nie widzą w tym dowodu na sabotowanie. Hermes Agent 0.23.5 wszedł jako stabilny patch, OpenClaw wydało beta 2026.12.1.",
+  "date": "2026-11-30",
+  "kicker": "Wydanie 30 listopada",
+  "lead": "Dziś końcówka: Anthropic wycofuje Claude Sonnet 4.5 z własnego API, OpenAI gasi Agent Builder i zapisane prompty (Evals przechodzi w tryb read-only). BTC kręci się wokół 59,5–60 tys. USD przy rekordowych listopadowych odpływach ze spot ETF-ów (~5,5 mld USD). Z S-1/A Anthropic wynika, że wewnętrzne użycie Claude'a w cenach listowych przewyższa payroll od kwietnia.",
   "bullets": [
-    "BTC: ~59 500 USD, listopad -23%, ETF-y -5,39 do 5,78 mld USD (rekord), IBIT prowadzi odpływy.",
-    "Claude: badanie framingu (KernelBench -25% w małej próbie, potem mniejsza luka), Anthropic: nie trenowany do sabotowania, overcaution + czerwcowa pomyłka Fable 5.",
-    "Agenci: Hermes Agent v0.23.5 (338 PR, read_file bez shella), OpenClaw 2026.12.1-beta.1 (cache, Lean Gateways), ECC ~312k stars na szczycie."
+    "API cleanup: Sonnet 4.5 znika z Anthropic API (brak fallbacku), Agent Builder i /v1/prompts u OpenAI zamykane 30.11.",
+    "BTC ~59,9 tys. USD, listopad ~-23%, spot ETF-y rekordowe odpływy ~5,5 mld USD (IBIT lider).",
+    "Anthropic S-1/A: wartość internal Claude use (list prices) > payroll od kwietnia; Google raportuje framework exploit_agent."
   ]
 }
