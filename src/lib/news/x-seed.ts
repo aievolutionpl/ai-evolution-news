@@ -55,15 +55,7 @@ export const TRENDS: Trend[] = [
     posts: [
       {
         handle: "emmy_uc1",
-        text: "📊 ETF Flows : 01 Dec 2026
-
-🔻 BTC ETFs : -$319.6M
-🔻 ETH ETFs : -$500.0K
-🟢 SOL ETFs : $1.5M
-🟢 XRP ETFs : $0K
-🟢 HYPE ETFs : $2.1M
-
-🔴 Total: -$316.5M net outflows",
+        text: "📊 ETF Flows : 01 Dec 2026\n\n🔻 BTC ETFs : -$319.6M\n🔻 ETH ETFs : -$500.0K\n🟢 SOL ETFs : $1.5M\n🟢 XRP ETFs : $0K\n🟢 HYPE ETFs : $2.1M\n\n🔴 Total: -$316.5M net outflows",
         url: "https://x.com/emmy_uc1/status/2128025733188497908",
       },
       {
