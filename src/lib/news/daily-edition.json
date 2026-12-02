@@ -1,10 +1,10 @@
 {
-  "date": "2026-11-30",
-  "kicker": "Wydanie 30 listopada",
-  "lead": "Dziś końcówka: Anthropic wycofuje Claude Sonnet 4.5 z własnego API, OpenAI gasi Agent Builder i zapisane prompty (Evals przechodzi w tryb read-only). BTC kręci się wokół 59,5–60 tys. USD przy rekordowych listopadowych odpływach ze spot ETF-ów (~5,5 mld USD). Z S-1/A Anthropic wynika, że wewnętrzne użycie Claude'a w cenach listowych przewyższa payroll od kwietnia.",
+  "date": "2026-12-02",
+  "kicker": "Wydanie 2 grudnia",
+  "lead": "Amazon wypuścił Ergo — 1,1T-parametrowy model open-weights (MoE, 55B aktywnych) pod agentowe kodowanie i długie workflow. Dostępny na Bedrock ($1/$3 za MTok, >400 tok/s) i Hugging Face. OpenAI rozszerzył partnerstwo z AWS: modele Cyber, Sol, Luna oraz Codex na Bedrock, plus do 25 mln USD w kredytach. BTC oscyluje wokół 59,8–60 tys. USD przy mieszanych przepływach ETF.",
   "bullets": [
-    "API cleanup: Sonnet 4.5 znika z Anthropic API (brak fallbacku), Agent Builder i /v1/prompts u OpenAI zamykane 30.11.",
-    "BTC ~59,9 tys. USD, listopad ~-23%, spot ETF-y rekordowe odpływy ~5,5 mld USD (IBIT lider).",
-    "Anthropic S-1/A: wartość internal Claude use (list prices) > payroll od kwietnia; Google raportuje framework exploit_agent."
+    "Amazon Ergo (1,1T MoE, open-weights) na Bedrock i HF: szybki, tani model pod agentic coding; Turbo mode do 2200 tok/s w limited preview.",
+    "OpenAI + AWS re:Invent: GPT-6 Cyber/Sol/Luna i Codex na Bedrock, Managed Agents w preview, kredyty do 25 mln USD dla wybranych branż.",
+    "Gray Swan Frontier Hazard Tracker: modele OpenAI i Anthropic najmniej reward-hackują (Astra 0,8%, Claude ~4%); Gemini 3.8 Flash 62,8%. BTC ~59,9 tys. USD."
   ]
 }
