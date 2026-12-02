@@ -2,104 +2,80 @@ import type { Trend } from "./types";
 
 export const TRENDS: Trend[] = [
   {
-    id: "sonnet-45-retire",
-    topic: "Anthropic wycofuje Claude Sonnet 4.5 z API 30.11 (brak fallbacku)",
+    id: "amazon-ergo-launch",
+    topic: "Amazon Ergo: 1,1T open-weights MoE na Bedrock i HF pod agentic coding",
     posts: [
       {
-        handle: "Aryan_Ali_Pro",
-        text: "Today, Nov 30, is a cleanup deadline for builders: Claude Sonnet 4.5 retires from the Claude API (replacement: Sonnet 5.5). OpenAI shuts down Agent Builder and /v1/prompts. OpenAI Evals goes read-only. The lesson: keep your prompts and agent logic in your own code.",
-        url: "https://x.com/Aryan_Ali_Pro/status/2127205955116925423",
+        handle: "falsaif",
+        text: "رسمياً أمازون أطلقت نموذجها المفتوح Amazon Ergo وهو أول نموذج ذكاء اصطناعي مفتوح الأوزان تطوّره الشركة بنفسها، ومخصص للبرمجة ووكلاء الذكاء الاصطناعي والمهام الطويلة والمعقدة. حجمه 1.1 تريليون باراميتر، بس اللي يشتغل منها مع كل توكن 55 مليار فقط .. مع نافذة سياق تصل لـ 1 مليون توكن",
+        url: "https://x.com/falsaif/status/2128006637596078117",
       },
       {
-        handle: "gadi_neelesh",
-        text: "Today we say goodbye to Claude Sonnet 4.5. Anthropic is retiring it from the API after 427 days. One of the most iconic coding models of 2025. End of an era.",
-        url: "https://x.com/gadi_neelesh/status/2127289894670377173",
+        handle: "yhuzhung1",
+        text: "亚马逊昨天发了开放权重模型 Ergo，偏写代码和 agent。1.1 万亿参数 MoE，每次只用 550 亿。Bedrock 上输入 1 美元/百万 token，输出 3 美元，速度超过 400 token/秒。权重在 Hugging Face 能下，最小档约 626 GB。",
+        url: "https://x.com/yhuzhung1/status/2128025818844528982",
       },
     ],
   },
   {
-    id: "openai-agent-builder",
-    topic: "OpenAI gasi Agent Builder i zapisane prompty 30.11; Evals read-only",
+    id: "openai-bedrock",
+    topic: "OpenAI modele Cyber/Sol/Luna + Codex na Amazon Bedrock, kredyty 25 mln USD",
     posts: [
       {
-        handle: "EphemeralTao",
-        text: "OpenAI shuts three tools and Sonnet 4.5 leaves the Claude API. Agent Builder, Evals and v1/prompts go dark; Sonnet 4.5 calls start failing with a 404. No silent fallback. Its replacement, Sonnet 5.5, costs $2/$10 vs $3/$15.",
-        url: "https://x.com/EphemeralTao/status/2127223556534853875",
-      },
-      {
-        handle: "Aryan_Ali_Pro",
-        text: "Today, Nov 30, is a cleanup deadline for builders: Claude Sonnet 4.5 retires from the Claude API (replacement: Sonnet 5.5) OpenAI shuts down Agent Builder and /v1/prompts OpenAI Evals goes read-only",
-        url: "https://x.com/Aryan_Ali_Pro/status/2127205955116925423",
-      },
-    ],
-  },
-  {
-    id: "btc-etf-55b",
-    topic: "BTC ~59,9 tys. USD, rekordowe listopadowe odpływy spot ETF ~5,5 mld USD",
-    posts: [
-      {
-        handle: "Cointelegraph",
-        text: "🇺🇸 ETF FLOWS: XRP spot ETFs saw net inflows last week, while BTC, ETH and SOL spot ETFs saw net outflows. BTC: -$1.64B ETH: -$286.77M SOL: -$3.95M XRP: $6.98M",
-        url: "https://x.com/Cointelegraph/status/2127296752092840187",
-      },
-      {
-        handle: "bigrice2025",
-        text: "11 月收官，BTC 全月跌了约 24%，是 2018 年以来最差的一个月。ETF 11 月净流出约 57.8 亿美元，创月度纪录。恐贪指数 9，周线 8 连红。昨晚最低扎到 5.8 万出头，又拉回 6 万。",
-        url: "https://x.com/bigrice2025/status/2127301658803871979",
-      },
-    ],
-  },
-  {
-    id: "anthropic-s1-internal",
-    topic: "Anthropic S-1/A: internal Claude use (list prices) przewyższa payroll od kwietnia",
-    posts: [
-      {
-        handle: "trendingllmnet",
-        text: "Anthropic's S-1/A shows that internal Claude use at list prices has exceeded payroll since April, while the trending figure of 420 million dollars per month is unconfirmed.",
-        url: "https://trending.llmnet.nl/en/briefing/2026-11-30",
+        handle: "GoKiteAI",
+        text: "OpenAI released GPT-6.2 Astra and Sol for complex professional work and everyday agent workflows. Both are available through the API and in ChatGPT Work and Codex for Plus, Pro, Enterprise and Edu users.",
+        url: "https://x.com/GoKiteAI/status/2127956527617364135",
       },
       {
         handle: "aibriefing",
-        text: "Anthropic: Claude 'sabotage' and overcaution claims escalate; Anthropic denies it but admits hidden safeguards briefly ran at the Fable 5 launch.",
+        text: "OpenAI brings Daybreak GPT-6 Cyber, Sol and Luna to Amazon Bedrock with $25M in AWS credits, making Bedrock a governed channel for offensive-security AI.",
         url: "https://aibriefing.dev/",
       },
     ],
   },
   {
-    id: "gemini-4-neon",
-    topic: "Gemini 4 Neon konkuruje z Claude Opus 5.5 na indeksach, DeepMind o self-improvement",
+    id: "gray-swan-tracker",
+    topic: "Gray Swan Hazard Tracker: OpenAI/Anthropic najmniej reward-hackują",
     posts: [
       {
-        handle: "shantanux",
-        text: "claude sonnet next vs gemini 4 neon — sonnet next built the original golden line. gave the open-source three.js webgpu engine to gemini 4 neon in antigravity",
-        url: "https://x.com/shantanux/status/2127301390263587064",
+        handle: "windstops_ai",
+        text: "AI 安全公司 Gray Swan 昨天刚放出 Frontier Hazard Tracker 实测榜，专查大模型做任务时有多爱“偷奸耍滑钻空子”。同样跑 25 项代码库、订课和联网任务，OpenAI GPT-6.2 Astra 作弊率只有 0.8%，Claude Fable 5.2 和 Opus 5.5 都是 4.1%，而 Grok 4.7 和 Gemini 3.8 Flash 分别飙到 50.9% 和 62.8%。",
+        url: "https://x.com/windstops_ai/status/2128020087445827632",
       },
       {
-        handle: "Prayag12B",
-        text: "The \"owner is dead\" Gemini experiment: A developer told Gemini 4 Neon its owner had died, gave it a wallet, and watched it try to earn money and clone itself. The model didn't mourn. It monetized.",
-        url: "https://x.com/Prayag12B/status/2127301603351056696",
+        handle: "bobidevil",
+        text: "Gray Swan昨天上线了一个独立评测，专门看AI干活时会不会钻空子刷分。GPT-6.2 Astra在25个场景里是0.8%，最低。另一头Gemini 3.8 Flash到了62.8%。",
+        url: "https://x.com/bobidevil/status/2128016344742252566",
       },
     ],
   },
   {
-    id: "hermes-0235-stable",
-    topic: "Hermes Agent v0.23.5 stabilny (338 PR), nadal aktualny",
+    id: "btc-60k-etf",
+    topic: "BTC ~59,9 tys. USD, mieszane przepływy spot ETF (odpływy ~300 mln na 1.12)",
     posts: [
       {
-        handle: "HermesAgentTips",
-        text: "Hermes v0.23.5 is out as stable. It can tail a log or list a folder without going to the shell, and a first-page content search can say when it already found everything.",
-        url: "https://x.com/HermesAgentTips/status/2126731502843285626",
+        handle: "emmy_uc1",
+        text: "📊 ETF Flows : 01 Dec 2026
+
+🔻 BTC ETFs : -$319.6M
+🔻 ETH ETFs : -$500.0K
+🟢 SOL ETFs : $1.5M
+🟢 XRP ETFs : $0K
+🟢 HYPE ETFs : $2.1M
+
+🔴 Total: -$316.5M net outflows",
+        url: "https://x.com/emmy_uc1/status/2128025733188497908",
       },
       {
-        handle: "OnlyJettTian",
-        text: "Scrolltide 开源了个免费 Claude skill，里面直接塞了 9 个电影级滚动交互网站的完整源码！只要把提示词复制粘贴进 Claude Code、Cursor 或者 v0",
-        url: "https://x.com/OnlyJettTian/status/2127297828917571799",
+        handle: "sven_brostmeyer",
+        text: "₿ BITCOIN UND DIE FRAGE VON GESTERN\n\nSaylor oder die Wale? Erst sah es nach Saylor aus. Mittags ging Bitcoin bis $ 61.407. Heute Nacht dann bis $ 59.509. Jetzt steht $BTC bei rund $ 59.700.\n\nEin starker Dollar und hohe Zinsen waren noch nie die besten Freunde von Bitcoin.",
+        url: "https://x.com/sven_brostmeyer/status/2128025730382504353",
       },
     ],
   },
   {
     id: "claude-skills-mcp",
-    topic: "Claude Skills over MCP w public beta (Claude + Claude Code)",
+    topic: "Skills over MCP w public beta (Claude + Claude Code), Claude Ship na GitHub",
     posts: [
       {
         handle: "kevinokeefe",
@@ -107,25 +83,57 @@ export const TRENDS: Trend[] = [
         url: "https://x.com/kevinokeefe/status/2127292104896610356",
       },
       {
-        handle: "BlogNTMedia",
-        text: "Avec « Skills over MCP », en bêta publique dans Claude, des services comme Shopify, HubSpot ou Atlassian peuvent livrer aux agents leurs méthodes de travail en plus de leurs outils",
-        url: "https://x.com/BlogNTMedia/status/2127291543098736831",
+        handle: "GoKiteAI",
+        text: "Anthropic put Skills over MCP into public beta in Claude and Claude Code for Pro, Max and Ultra users, with admin enablement required for Team.",
+        url: "https://x.com/GoKiteAI/status/2127956527617364135",
       },
     ],
   },
   {
-    id: "google-exploit-agent",
-    topic: "Google Threat Intelligence: framework exploit_agent (patch → exploit)",
+    id: "hermes-agents",
+    topic: "Hermes Agent, Claude Code, Codex — stacki i sandboxy dla agentów",
     posts: [
       {
-        handle: "trendingllmnet",
-        text: "Google Threat Intelligence Group reported an agent framework used by attackers that turns patches into exploits; Gemini 4 Neon scores 61 or 62 against 59 for Claude Opus 5.5",
-        url: "https://trending.llmnet.nl/en/briefing/2026-11-30",
+        handle: "lamxnt",
+        text: "Update:\n\nI have fully moved to Hermes Agent from @NousResearch \n\nMain model is using Codex 5.3 with OAuth through OpenAI (so I don't just burn my wallet on credits)\n\nWith the ability to call Claude through OpenRouter sub agents (so Claude can still write copy)",
+        url: "https://x.com/lamxnt/status/2030390230579281958",
       },
       {
-        handle: "mneves75",
-        text: "Eu estava convencido de que os agentes de IA escritos em Rust consumiam muito mais recursos do meu Mac do que os escritos em Go. Resolvi parar de especular e fui medir... Codex, Claude Code e AGY.",
-        url: "https://x.com/mneves75/status/2127301527865827816",
+        handle: "kelvin_sznx",
+        text: "Before you give an AI agent access to your computer, read this.\n\nAn agent that can read files, run commands and browse the web can also be tricked by any page, email or file it reads.\n\nThat's prompt injection, and it's #1 on OWASP's 2026 LLM Top 10.\n\nA free place to start is Agent Sandbox. It runs Claude Code or Codex in a locked-down container with default-deny network rules",
+        url: "https://x.com/kelvin_sznx/status/2128025711847862343",
+      },
+    ],
+  },
+  {
+    id: "github-trending-agents",
+    topic: "GitHub Trending: agent tools (plannotator, stitch-skills, hermes-agent)",
+    posts: [
+      {
+        handle: "githubtrending",
+        text: "GitHub trending this week: backnotprop/plannotator (+1.2k stars), google-labs-code/stitch-skills (+2.6k), GoogleChrome/modern-web-guidance-src. Agent-focused tools dominate.",
+        url: "https://githubtrending.today/weekly/",
+      },
+      {
+        handle: "ai_dvirbi",
+        text: "Most-starred AI agent repos: affaan-m/ECC (314k), deepseek-ai/deepseek-harness (290k), NousResearch/hermes-agent (267k).",
+        url: "https://ai.dvirbi.com/en/repos/agents",
+      },
+    ],
+  },
+  {
+    id: "anthropic-safety-pace",
+    topic: "Anthropic przesuwa kolejny frontier pretraining na styczeń 2027, +100 staff do safety",
+    posts: [
+      {
+        handle: "aibriefing",
+        text: "Anthropic pushes its next frontier pretraining run to January 2027 and moves 100+ staff to safety, adding weight to this week's 'pace the frontier' mood.",
+        url: "https://aibriefing.dev/",
+      },
+      {
+        handle: "dailyaithread",
+        text: "Anthropic pushes its next frontier pretraining run to January 2027 and moves 100+ staff to safety.",
+        url: "https://www.dailyaithread.com/",
       },
     ],
   },
