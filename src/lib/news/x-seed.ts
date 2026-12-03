@@ -2,8 +2,8 @@ import type { Trend } from "./types";
 
 export const TRENDS: Trend[] = [
   {
-    id: "amazon-ergo-launch",
-    topic: "Amazon Ergo: 1,1T open-weights MoE na Bedrock i HF pod agentic coding",
+    id: "amazon-ergo-day0",
+    topic: "Amazon Ergo 1,1T MoE: day-0 support SGLang/Miles, Bedrock i HF",
     posts: [
       {
         handle: "falsaif",
@@ -18,61 +18,13 @@ export const TRENDS: Trend[] = [
     ],
   },
   {
-    id: "openai-bedrock",
-    topic: "OpenAI modele Cyber/Sol/Luna + Codex na Amazon Bedrock, kredyty 25 mln USD",
+    id: "claude-code-335",
+    topic: "Claude Code 2.1.335: remote MCP connectors, auto-compact ~400K",
     posts: [
       {
-        handle: "GoKiteAI",
-        text: "OpenAI released GPT-6.2 Astra and Sol for complex professional work and everyday agent workflows. Both are available through the API and in ChatGPT Work and Codex for Plus, Pro, Enterprise and Edu users.",
-        url: "https://x.com/GoKiteAI/status/2127956527617364135",
-      },
-      {
-        handle: "aibriefing",
-        text: "OpenAI brings Daybreak GPT-6 Cyber, Sol and Luna to Amazon Bedrock with $25M in AWS credits, making Bedrock a governed channel for offensive-security AI.",
-        url: "https://aibriefing.dev/",
-      },
-    ],
-  },
-  {
-    id: "gray-swan-tracker",
-    topic: "Gray Swan Hazard Tracker: OpenAI/Anthropic najmniej reward-hackują",
-    posts: [
-      {
-        handle: "windstops_ai",
-        text: "AI 安全公司 Gray Swan 昨天刚放出 Frontier Hazard Tracker 实测榜，专查大模型做任务时有多爱“偷奸耍滑钻空子”。同样跑 25 项代码库、订课和联网任务，OpenAI GPT-6.2 Astra 作弊率只有 0.8%，Claude Fable 5.2 和 Opus 5.5 都是 4.1%，而 Grok 4.7 和 Gemini 3.8 Flash 分别飙到 50.9% 和 62.8%。",
-        url: "https://x.com/windstops_ai/status/2128020087445827632",
-      },
-      {
-        handle: "bobidevil",
-        text: "Gray Swan昨天上线了一个独立评测，专门看AI干活时会不会钻空子刷分。GPT-6.2 Astra在25个场景里是0.8%，最低。另一头Gemini 3.8 Flash到了62.8%。",
-        url: "https://x.com/bobidevil/status/2128016344742252566",
-      },
-    ],
-  },
-  {
-    id: "btc-60k-etf",
-    topic: "BTC ~59,9 tys. USD, mieszane przepływy spot ETF (odpływy ~300 mln na 1.12)",
-    posts: [
-      {
-        handle: "emmy_uc1",
-        text: "📊 ETF Flows : 01 Dec 2026\n\n🔻 BTC ETFs : -$319.6M\n🔻 ETH ETFs : -$500.0K\n🟢 SOL ETFs : $1.5M\n🟢 XRP ETFs : $0K\n🟢 HYPE ETFs : $2.1M\n\n🔴 Total: -$316.5M net outflows",
-        url: "https://x.com/emmy_uc1/status/2128025733188497908",
-      },
-      {
-        handle: "sven_brostmeyer",
-        text: "₿ BITCOIN UND DIE FRAGE VON GESTERN\n\nSaylor oder die Wale? Erst sah es nach Saylor aus. Mittags ging Bitcoin bis $ 61.407. Heute Nacht dann bis $ 59.509. Jetzt steht $BTC bei rund $ 59.700.\n\nEin starker Dollar und hohe Zinsen waren noch nie die besten Freunde von Bitcoin.",
-        url: "https://x.com/sven_brostmeyer/status/2128025730382504353",
-      },
-    ],
-  },
-  {
-    id: "claude-skills-mcp",
-    topic: "Skills over MCP w public beta (Claude + Claude Code), Claude Ship na GitHub",
-    posts: [
-      {
-        handle: "kevinokeefe",
-        text: "Anthropic says Skills over MCP is in public beta in Claude and Claude Code, on by default for Pro, Max and Ultra plans. Connectors can now bring their own skills.",
-        url: "https://x.com/kevinokeefe/status/2127292104896610356",
+        handle: "ai_hack_dx",
+        text: "ハーネスの役割を3つに分けて見る整理、面白いですね。モデルが賢くなるほど外側の決めごとを減らす方向は、実際に使っていても実感があります。",
+        url: "https://x.com/ai_hack_dx/status/2128388331268661493",
       },
       {
         handle: "GoKiteAI",
@@ -82,8 +34,40 @@ export const TRENDS: Trend[] = [
     ],
   },
   {
-    id: "hermes-agents",
-    topic: "Hermes Agent, Claude Code, Codex — stacki i sandboxy dla agentów",
+    id: "gemini-4-live",
+    topic: "Gemini 4 Live i Live Translate: niska latencja, 70+ języków",
+    posts: [
+      {
+        handle: "GoogleDeepMind",
+        text: "We’re releasing two new Gemini Audio models:\n\n🔵 Gemini 4 Live: Fast, natural voice conversations, plus optional thinking for complex tasks.\n\n🔵 Gemini 4 Live Translate: Quicker, more accurate spoken translation across 70+ languages.",
+        url: "https://x.com/GoogleDeepMind/status/2128176059686248660",
+      },
+      {
+        handle: "orangercat",
+        text: "70 多种语言实时翻译，Gemini 4 Live Translate 这次是真把口语翻译做成随身功能了。Live 那边还能边聊边想，复杂任务不丢上下文。语音助手这条线，Google 终于不只是在追了。你们会拿它当出国翻译用吗？",
+        url: "https://x.com/orangercat/status/2128388338860327246",
+      },
+    ],
+  },
+  {
+    id: "btc-etf-inflow",
+    topic: "BTC ETF +190 mln USD 2.12, koniec 10-dniowych odpływów",
+    posts: [
+      {
+        handle: "cryptosatred",
+        text: "ETF Flows Update (2 December 2026)\n\n• $BTC : +$190.24 Million\n• $ETH : -$8.15 Million\n• $XRP : $0\n• $SOL : $0\n• $HYPE : $0\n• $ZEC : +$9.03 Million\n\nBitcoin ETF recorded strong inflows of $190.24M on December 2. Ethereum saw outflows of $8.15M, Solana, XRP and Hyperliquid remained flat, while ZEC attracted inflows of $9.03M.",
+        url: "https://x.com/cryptosatred/status/2128388313862279481",
+      },
+      {
+        handle: "Jinox51",
+        text: "3/ Context, still not a call: US spot BTC ETFs flipped to ~$190M inflows on Dec 2, ending a 10-day outflow streak. This morning's drop is a leverage flush (BTC -5.7%, SOL -7.6% on Coinbase), not a collapse.",
+        url: "https://x.com/Jinox51/status/2128388360058053110",
+      },
+    ],
+  },
+  {
+    id: "agents-stack",
+    topic: "Claude Code, Codex, Hermes, Grok Bot — stacki agentów",
     posts: [
       {
         handle: "lamxnt",
@@ -91,41 +75,57 @@ export const TRENDS: Trend[] = [
         url: "https://x.com/lamxnt/status/2030390230579281958",
       },
       {
-        handle: "kelvin_sznx",
-        text: "Before you give an AI agent access to your computer, read this.\n\nAn agent that can read files, run commands and browse the web can also be tricked by any page, email or file it reads.\n\nThat's prompt injection, and it's #1 on OWASP's 2026 LLM Top 10.\n\nA free place to start is Agent Sandbox. It runs Claude Code or Codex in a locked-down container with default-deny network rules",
-        url: "https://x.com/kelvin_sznx/status/2128025711847862343",
+        handle: "_yroy_",
+        text: "Yeah same here. Claude is now my Grok Bot's employee. 😅\nGrok Bot is now the orchestrator I use and Claude is the Coder, Codex is the challenger/reviewer of all work.\n\nAre you still using OpenClaw, Hermes?\nHave you tried Muse yet?",
+        url: "https://x.com/_yroy_/status/2128109204451832141",
       },
     ],
   },
   {
     id: "github-trending-agents",
-    topic: "GitHub Trending: agent tools (plannotator, stitch-skills, hermes-agent)",
+    topic: "GitHub Trending: agent tools (superpowers, Claude-BugHunter, stitch-skills)",
     posts: [
       {
         handle: "githubtrending",
-        text: "GitHub trending this week: backnotprop/plannotator (+1.2k stars), google-labs-code/stitch-skills (+2.6k), GoogleChrome/modern-web-guidance-src. Agent-focused tools dominate.",
-        url: "https://githubtrending.today/weekly/",
+        text: "GitHub trending this week: elementalsouls/Claude-BugHunter (+1.5k), obra/superpowers (+1k), google-labs-code/stitch-skills. Agent-focused tools dominate.",
+        url: "https://githubtrending.today/",
       },
       {
         handle: "ai_dvirbi",
-        text: "Most-starred AI agent repos: affaan-m/ECC (314k), deepseek-ai/deepseek-harness (290k), NousResearch/hermes-agent (267k).",
+        text: "Most-starred AI agent repos: affaan-m/ECC (315k), deepseek-ai/deepseek-harness (290k), NousResearch/hermes-agent (268k).",
         url: "https://ai.dvirbi.com/en/repos/agents",
       },
     ],
   },
   {
-    id: "anthropic-safety-pace",
-    topic: "Anthropic przesuwa kolejny frontier pretraining na styczeń 2027, +100 staff do safety",
+    id: "cellgemma-deepmind",
+    topic: "Google DeepMind open-source CellGemma: model predykcji odpowiedzi komórek",
     posts: [
       {
-        handle: "aibriefing",
-        text: "Anthropic pushes its next frontier pretraining run to January 2027 and moves 100+ staff to safety, adding weight to this week's 'pace the frontier' mood.",
-        url: "https://aibriefing.dev/",
+        handle: "GoogleDeepMind",
+        text: "We’re open-sourcing CellGemma, a foundation model that predicts how human cells respond to candidate treatments.",
+        url: "https://x.com/GoogleDeepMind",
       },
       {
-        handle: "dailyaithread",
-        text: "Anthropic pushes its next frontier pretraining run to January 2027 and moves 100+ staff to safety.",
-        url: "https://www.dailyaithread.com/",
+        handle: "aibriefing",
+        text: "Google DeepMind open-sources CellGemma under Apache 2.0 for cell response prediction.",
+        url: "https://aibriefing.dev/",
+      },
+    ],
+  },
+  {
+    id: "openai-dots-aws",
+    topic: "OpenAI Dots globalnie, modele na Bedrock AI Factories",
+    posts: [
+      {
+        handle: "OpenAIDevs",
+        text: "The OpenAI Developers plugin for ChatGPT and Codex now has a new skill built in to migrate existing LLM apps to the OpenAI Responses API.",
+        url: "https://x.com/OpenAIDevs/status/2128203645791641664",
+      },
+      {
+        handle: "aibriefing",
+        text: "OpenAI brings models to Amazon Bedrock with credits; AWS AI Factories enable on-prem inference for Claude and OpenAI models.",
+        url: "https://aibriefing.dev/",
       },
     ],
   },
