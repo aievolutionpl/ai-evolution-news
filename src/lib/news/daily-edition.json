@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-03",
-  "kicker": "Wydanie 3 grudnia",
-  "lead": "Amazon Ergo pozostaje głównym tematem: 1,1T-parametrowy model open-weights (MoE, 55B aktywnych) przeznaczony do agentowego kodowania i długich workflow. Dostępny na Amazon Bedrock ($1/$3 za milion tokenów, ponad 400 tok/s) i Hugging Face. SGLang oraz Miles dodały wsparcie day-0. Claude Code 2.1.335 wprowadza remote MCP connectors. Spot BTC ETF odnotowały +190 mln USD napływu 2 grudnia, kończąc 10-dniową serię odpływów.",
+  "date": "2026-12-04",
+  "kicker": "Wydanie 4 grudnia",
+  "lead": "Po jednodniowym napływie z 2 grudnia amerykańskie spot BTC ETF odnotowały 3 grudnia odpływ 715,6 mln USD, a cena bitcoina spadła w okolice dwuletniego minimum poniżej 53 tys. USD. Google wypuściło MedGemma 2 — otwarty model medyczny na bazie Gemma 4 z wariantem offline — oraz CellGemma do predykcji odpowiedzi komórek. OpenAI utrzymało dostęp swoich modeli w Grok Build (dawniej Cursor) dzięki nowej umowie ze SpaceX.",
   "bullets": [
-    "Amazon Ergo (1,1T MoE, open-weights) na Bedrock i HF: najsilniejszy amerykański open-weights model pod coding agents; minimalny download ok. 626 GB.",
-    "Claude Code 2.1.335: remote MCP connectors i ładowanie skilli z chmury; auto-compact na modelach z 1M kontekstem blisko 400K tokenów.",
-    "BTC spot ETF +190,2 mln USD (IBIT +221,5 mln) 2.12 — koniec 10-dniowych odpływów. Cena BTC w okolicach 58–60 tys. USD. Google wypuściło Gemini 4 Live i Live Translate."
+    "Spot BTC ETF: −715,6 mln USD 3.12 (IBIT −420 mln); BTC w okolicach 51–53 tys. USD, odpływy 7-dniowe ponad 2 mld.",
+    "Google: MedGemma 2 (26B MoE + E4B offline) dla healthcare i CellGemma (Apache 2.0) do odpowiedzi komórek na leczenie.",
+    "OpenAI zostaje w Grok Build; Cognition (Devin) zebrało ponad 3 mld USD przy wycenie 78 mld, ARR powyżej 1,4 mld."
   ]
 }
