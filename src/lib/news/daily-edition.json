@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-04",
-  "kicker": "Wydanie 4 grudnia",
-  "lead": "Po jednodniowym napływie z 2 grudnia amerykańskie spot BTC ETF odnotowały 3 grudnia odpływ 715,6 mln USD, a cena bitcoina spadła w okolice dwuletniego minimum poniżej 53 tys. USD. Google wypuściło MedGemma 2 — otwarty model medyczny na bazie Gemma 4 z wariantem offline — oraz CellGemma do predykcji odpowiedzi komórek. OpenAI utrzymało dostęp swoich modeli w Grok Build (dawniej Cursor) dzięki nowej umowie ze SpaceX.",
+  "date": "2026-12-06",
+  "kicker": "Wydanie 6 grudnia",
+  "lead": "OpenAI i Anthropic przyspieszyły migrację swoich systemów do kryptografii postkwantowej na pierwszą połowę 2027 roku po tym, jak niepublikowane modele odkryły słabości w używanych obecnie standardach szyfrowania. Alibaba opublikowała wagi Qwen4-35B-A3B — otwartego modelu MoE z ok. 3 mld aktywnych parametrów, oknem 1 mln tokenów i obsługą tekstu, obrazów oraz wideo. Bitcoin oscyluje w okolicach 43–44 tys. USD przy indeksie strachu w skrajnej strefie, po wcześniejszych dużych odpływach z ETF.",
   "bullets": [
-    "Spot BTC ETF: −715,6 mln USD 3.12 (IBIT −420 mln); BTC w okolicach 51–53 tys. USD, odpływy 7-dniowe ponad 2 mld.",
-    "Google: MedGemma 2 (26B MoE + E4B offline) dla healthcare i CellGemma (Apache 2.0) do odpowiedzi komórek na leczenie.",
-    "OpenAI zostaje w Grok Build; Cognition (Devin) zebrało ponad 3 mld USD przy wycenie 78 mld, ARR powyżej 1,4 mld."
+    "OpenAI i Anthropic: migracja do PQC do połowy 2027 po odkryciach modeli; NSA wezwała do przyspieszenia przejścia.",
+    "Qwen4-35B-A3B (Apache 2.0): multimodalny MoE, ~3B aktywne, 1M kontekstu, dostępny na Hugging Face z day-one supportem.",
+    "Cognition (Devin): ponad 3 mld USD przy wycenie 78 mld, ARR powyżej 1,4 mld; Citi wdrożyło agenta na 14 tys. inżynierów."
   ]
 }

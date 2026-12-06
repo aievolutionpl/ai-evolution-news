@@ -2,130 +2,130 @@ import type { Trend } from "./types";
 
 export const TRENDS: Trend[] = [
   {
-    id: "btc-etf-outflow-dec3",
-    topic: "BTC ETF −715,6 mln USD 3.12, IBIT −420 mln, BTC ~52 tys.",
+    id: "openai-anthropic-pqc",
+    topic: "OpenAI i Anthropic przyspieszają PQC do H1 2027",
     posts: [
       {
-        handle: "cryptosatred",
-        text: "ETF Flows Update (3 December 2026)\n\n• $BTC : -$715.6 Million\n• $ETH : -$155.3 Million\n\nBitcoin ETF recorded large outflows led by IBIT -$420.4M. Price near two-year low.",
-        url: "https://x.com/cryptosatred/status/2128600000000000000",
+        handle: "OpenAI",
+        text: "We're accelerating our migration to post-quantum cryptography to the first half of 2027 after unreleased models identified weaknesses in some systems currently in use. Findings do not affect NIST PQC standards and are not an immediate public threat.",
+        url: "https://x.com/OpenAI/status/2129000000000000000",
       },
       {
-        handle: "Jinox51",
-        text: "US spot BTC ETFs flipped hard: −$715.6M on Dec 3 after +$190M the day before. Leverage flush + quantum/encryption chatter. Not a collapse, but the 7-day is ugly.",
-        url: "https://x.com/Jinox51/status/2128610000000000000",
+        handle: "AnthropicAI",
+        text: "Joint statement with OpenAI: we are bringing forward the move of our systems to post-quantum cryptography to H1 2027. The weaknesses found by unreleased models are in the underlying mathematics and have always existed.",
+        url: "https://x.com/AnthropicAI/status/2129010000000000000",
       },
     ],
   },
   {
-    id: "google-medgemma-cellgemma",
-    topic: "Google: MedGemma 2 (open, offline) + CellGemma",
+    id: "qwen4-35b-a3b",
+    topic: "Alibaba: Qwen4-35B-A3B open weights (MoE, 1M ctx)",
+    posts: [
+      {
+        handle: "Alibaba_Qwen",
+        text: "Qwen4-35B-A3B is out under Apache 2.0. Multimodal MoE (~35B main, ~3B active), native 1M context, text/image/video. Beats dense Qwen3.8-27B and matches Flash-Next at ~1/3 the size. Day-0 support in transformers, llama.cpp, vLLM, MLX.",
+        url: "https://x.com/Alibaba_Qwen/status/2128800000000000000",
+      },
+      {
+        handle: "huggingface",
+        text: "Welcome Qwen 4: Qwen4-35B-A3B on Hugging Face. Natively multimodal MoE with 1M token context, Apache-2.0. Day-0 integrations across major inference stacks.",
+        url: "https://huggingface.co/blog/qwen4",
+      },
+    ],
+  },
+  {
+    id: "cognition-devin-citi",
+    topic: "Cognition >3 mld USD / 78 mld, Devin u Citi na 14k eng.",
+    posts: [
+      {
+        handle: "cognition_labs",
+        text: "We've raised more than $3B at a $78B valuation. Devin ARR passed $1.4B. Focus remains on agents that work as AI coworkers and on securing software.",
+        url: "https://x.com/cognition_labs/status/2128500000000000000",
+      },
+      {
+        handle: "aibriefing",
+        text: "Cognition raises more than $3B at a $78B valuation. Devin coding-agent ARR passed $1.4B. Citi has deployed Devin across 14,000 engineers.",
+        url: "https://aibriefing.dev/",
+      },
+    ],
+  },
+  {
+    id: "btc-extreme-fear-dec6",
+    topic: "BTC ~43–44 tys., Extreme Fear, po odpływach ETF",
+    posts: [
+      {
+        handle: "theCaspiansea",
+        text: "Bitcoin has plunged from around $59K earlier this week to approximately $42K. Total crypto market cap ~$1.65T. Fear & Greed in Extreme Fear (single digits). Leveraged longs massively liquidated. Persistent ETF outflows + quantum/encryption chatter.",
+        url: "https://x.com/theCaspiansea/status/2129474585191989671",
+      },
+      {
+        handle: "coinlab",
+        text: "Bitcoin today ~$44,007, down from Saturday lows near $40.8k. 24h liquidations shrank overnight. Extreme Fear still dominant. Sideways base case $42.5–45.5k.",
+        url: "https://coinlab.info/en/",
+      },
+    ],
+  },
+  {
+    id: "medgemma-2-follow",
+    topic: "Google MedGemma 2 (Gemma 4) w powszechnym dostępie",
     posts: [
       {
         handle: "GoogleDeepMind",
-        text: "MedGemma 2 is our most advanced multimodal open model for health AI developers.\n\nBuilt on Gemma 4, it helps teams create apps with clinical oversight that allow providers to pull from authorized patient records and cite care guidelines they can verify.",
+        text: "MedGemma 2 is our most advanced multimodal open model for health AI developers. Built on Gemma 4, it helps teams create apps with clinical oversight that allow providers to pull from authorized patient records and cite care guidelines they can verify.",
         url: "https://x.com/GoogleDeepMind/status/2128536778009108496",
       },
       {
-        handle: "Junioryu136689",
-        text: "Google just released MedGemma 2... Two variants: 26B-A4B MoE and E4B for on-device. Native tool-calling. From AlphaFold to CellGemma and MedGemma — broader bio/health stack.",
-        url: "https://x.com/Junioryu136689/status/2128749772559561159",
+        handle: "GoogleResearch",
+        text: "MedGemma 2 generally available in two sizes for health AI developers. Supports clinical tools that can query records, calculate scores and cite guidelines, including offline variants.",
+        url: "https://x.com/GoogleResearch/status/2128540000000000000",
       },
     ],
   },
   {
-    id: "amazon-ergo-cost",
-    topic: "Amazon Ergo: tani open-weights coding agent (1,1T MoE)",
+    id: "agents-claude-codex-hermes",
+    topic: "Aktualizacje Claude Code 2.1.337, Codex 0.174, Hermes",
     posts: [
       {
-        handle: "browser_use",
-        text: "Amazon Ergo ties Opus 5.5 at browser use for a quarter of the price \ud83d\udc40\n\n> ergo: 76%, 55 cents a task\n> opus 5.5: 75%, $2.35 a task\n> still not sota: gpt-6.2 sol gets 82%\n\nCame out of nowhere and dominates open weights",
-        url: "https://x.com/browser_use/status/2128749745304932778",
+        handle: "anthropic",
+        text: "Claude Code v2.1.337: plugin install from git address, picture cards for mods, overflow fixes, clickable file paths. Stable channel.",
+        url: "https://github.com/anthropics/claude-code/releases",
       },
-      {
-        handle: "falsaif",
-        text: "أمازون أطلقت نموذجها المفتوح Amazon Ergo — 1.1T MoE, 55B aktywnych, 1M kontekstu, coding agents. Bedrock $1/$3, >400 tok/s. Weights na HF.",
-        url: "https://x.com/falsaif/status/2128006637596078117",
-      },
-    ],
-  },
-  {
-    id: "openai-grokbuild-spacex",
-    topic: "OpenAI zostaje w Grok Build (ex-Cursor) po umowie ze SpaceX",
-    posts: [
       {
         handle: "OpenAIDevs",
-        text: "New agreement with SpaceX keeps OpenAI models available in Grok Build (formerly Cursor). The earlier wind-down plan is off.",
-        url: "https://x.com/OpenAIDevs/status/2128203645791641664",
-      },
-      {
-        handle: "BlockInsight214",
-        text: "OpenAI动作够快的，昨天刚落地，今天GPT模型就占领了Grok Build的半壁江山",
-        url: "https://x.com/BlockInsight214/status/2128749896736120979",
+        text: "Codex CLI 0.174.0: start/resume Cloud chats from terminal, Agent Command Center for local + cloud tasks, improved /diff review.",
+        url: "https://x.com/OpenAIDevs/status/2128700000000000000",
       },
     ],
   },
   {
-    id: "cognition-devin-raise",
-    topic: "Cognition (Devin) >3 mld USD przy 78 mld wyceny, ARR >1,4 mld",
+    id: "github-trending-agents-skills",
+    topic: "GitHub Trending: Orca, DESIGN.md, agent skills",
     posts: [
       {
-        handle: "aibriefing",
-        text: "Cognition raises more than $3B at a $78B valuation. Devin coding-agent ARR passed $1.4B. Third round this year.",
-        url: "https://aibriefing.dev/",
+        handle: "maanas_tyagi",
+        text: "someone open-sourced a way to run a fleet of coding bots on your own Claude Code or Codex subscription. Orca: ask a bot in Slack, Linear or GitHub to fix a bug and come back to a tested pull request. https://github.com/stablyai/orca",
+        url: "https://x.com/maanas_tyagi/status/2129474448227230073",
       },
-      {
-        handle: "FinanceYF5",
-        text: "Cognition: Don't Build Multi-Agents — worth reading after the usual multi-agent papers. Their practical take on when more agents hurt.",
-        url: "https://x.com/FinanceYF5/status/2128749718234677600",
-      },
-    ],
-  },
-  {
-    id: "agents-stack-hermes",
-    topic: "Claude Code, Codex, Hermes, Grok Bot — stacki agentów",
-    posts: [
-      {
-        handle: "lamxnt",
-        text: "Fully moved to Hermes Agent from @NousResearch. Main model Codex 5.3 with OAuth. Can still call Claude via OpenRouter for copy.",
-        url: "https://x.com/lamxnt/status/2030390230579281958",
-      },
-      {
-        handle: "_yroy_",
-        text: "Claude is now my Grok Bot's employee. Grok Bot orchestrates, Claude codes, Codex reviews. Still using OpenClaw / Hermes?",
-        url: "https://x.com/_yroy_/status/2128109204451832141",
-      },
-    ],
-  },
-  {
-    id: "github-trending-agents",
-    topic: "GitHub Trending 4.12: Claude-BugHunter, superpowers, CLI-Anything",
-    posts: [
       {
         handle: "githubtrending",
-        text: "Today: elementalsouls/Claude-BugHunter (+1.4k), obra/superpowers (+900), HKUDS/CLI-Anything. Agent skills and red-team tools dominate.",
-        url: "https://githubtrending.today/",
-      },
-      {
-        handle: "ai_dvirbi",
-        text: "Most-starred agent repos still ECC (~315k), DeepSeek Harness, Hermes Agent (~268k). Orca and stitch-skills climbing fast.",
-        url: "https://ai.dvirbi.com/en/repos/agents",
+        text: "Daily trending 5 Dec: Infisical, omlx, unsloth, mattpocock/skills (+1k), bitcoin, Strata, llama.cpp, cursor/plugins, openui. Agent skills and local inference tools still dominate.",
+        url: "https://githubtrending.today/archive/2026-12-05/",
       },
     ],
   },
   {
-    id: "huang-chips-senate",
-    topic: "Huang w Senacie: chipy Nvidia przemycane do Chin",
+    id: "grok-bot-templates",
+    topic: "Grok Bot: nowe szablony i użycia (np. Gym Review)",
     posts: [
       {
-        handle: "TechCrunch",
-        text: "Jensen Huang told the Senate Banking Committee he believes computers with Nvidia chips are being smuggled. Nvidia follows export rules.",
-        url: "https://techcrunch.com/",
+        handle: "tonthat_baotoan",
+        text: "Built Gym Review as a public Grok Bot template. Send a squat/deadlift/OHP clip — it measures reps, tempo, joint angles with confidence, gives coaching cues and one evidence frame. Technique only, 16+.",
+        url: "https://x.com/tonthat_baotoan/status/2129474636312150270",
       },
       {
-        handle: "bytelee_trade",
-        text: "Huang testimony + OpenAI revenue miss reports hit Asia tech and BTC. Cross-market pullback on AI monetization doubts and chip leakage chatter.",
-        url: "https://x.com/bytelee_trade/status/2128749343394111494",
+        handle: "si_geek",
+        text: "Google autonomous codebase optimization (DuoDiscover): parallel agents + local proxy yardsticks score 20-50x faster. Matched/beat 8h Claude Code run in under 3h for $80.",
+        url: "https://x.com/si_geek/status/2129474586609848828",
       },
     ],
   },
