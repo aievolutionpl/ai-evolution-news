@@ -2,120 +2,120 @@ import type { Trend } from "./types";
 
 export const TRENDS: Trend[] = [
   {
-    id: "openai-anthropic-pqc",
-    topic: "OpenAI i Anthropic przyspieszają PQC do H1 2027",
+    id: "openai-anthropic-pqc-2026-12",
+    topic: "OpenAI i Anthropic przyspieszają PQC do H1 2027 po odkryciach modeli",
     posts: [
       {
         handle: "OpenAI",
-        text: "We're accelerating our migration to post-quantum cryptography to the first half of 2027 after unreleased models identified weaknesses in some systems currently in use. Findings do not affect NIST PQC standards and are not an immediate public threat.",
-        url: "https://x.com/OpenAI/status/2129000000000000000",
+        text: "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography: We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible.",
+        url: "https://x.com/OpenAI/status/2128337212819357795",
       },
       {
         handle: "AnthropicAI",
-        text: "Joint statement with OpenAI: we are bringing forward the move of our systems to post-quantum cryptography to H1 2027. The weaknesses found by unreleased models are in the underlying mathematics and have always existed.",
-        url: "https://x.com/AnthropicAI/status/2129010000000000000",
+        text: "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography: We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the NIST PQC standards and to accelerate the migration as soon as possible.",
+        url: "https://x.com/AnthropicAI/status/2128328091781226844",
       },
     ],
   },
   {
-    id: "qwen4-35b-a3b",
-    topic: "Alibaba: Qwen4-35B-A3B open weights (MoE, 1M ctx)",
+    id: "openai-poincare-4d",
+    topic: "OpenAI: twierdzenie o obaleniu gładkiej 4D Poincaré (egzotyczne sfery)",
     posts: [
       {
-        handle: "Alibaba_Qwen",
-        text: "Qwen4-35B-A3B is out under Apache 2.0. Multimodal MoE (~35B main, ~3B active), native 1M context, text/image/video. Beats dense Qwen3.8-27B and matches Flash-Next at ~1/3 the size. Day-0 support in transformers, llama.cpp, vLLM, MLX.",
-        url: "https://x.com/Alibaba_Qwen/status/2128800000000000000",
+        handle: "danintheory",
+        text: "We made an exotic update to our math repo. https://github.com/openai/math/blob/main/CONTENTS.md#family-381",
+        url: "https://x.com/danintheory/status/2129019545725829150",
       },
       {
-        handle: "huggingface",
-        text: "Welcome Qwen 4: Qwen4-35B-A3B on Hugging Face. Natively multimodal MoE with 1M token context, Apache-2.0. Day-0 integrations across major inference stacks.",
-        url: "https://huggingface.co/blog/qwen4",
+        handle: "TheTuringPost",
+        text: "Another big AI math claim. @OpenAI posted six manuscripts from an unreleased internal model to its openai/math GitHub repo, claiming the smooth 4D Poincaré conjecture is false: infinitely many exotic four-spheres exist. Lean proof targets one, using different argument; expert review pending.",
+        url: "https://x.com/TheTuringPost/status/2129418276879171709",
       },
     ],
   },
   {
-    id: "cognition-devin-citi",
-    topic: "Cognition >3 mld USD / 78 mld, Devin u Citi na 14k eng.",
+    id: "amazon-ergo-open-weights",
+    topic: "Amazon Ergo: otwarte wagi 1,1T MoE (55B aktywne) do agentów",
     posts: [
       {
-        handle: "cognition_labs",
-        text: "We've raised more than $3B at a $78B valuation. Devin ARR passed $1.4B. Focus remains on agents that work as AI coworkers and on securing software.",
-        url: "https://x.com/cognition_labs/status/2128500000000000000",
+        handle: "AmitEyalGovrin",
+        text: "Amazon Web Services (AWS) released #Ergo, a 1.1T-parameter open-weight model. The same day, @nvidia announced its next #Nemotron family. In the U.S.–China race for open AI, that’s a serious counterpunch.",
+        url: "https://x.com/AmitEyalGovrin/status/2129836249858888043",
       },
       {
-        handle: "aibriefing",
-        text: "Cognition raises more than $3B at a $78B valuation. Devin coding-agent ARR passed $1.4B. Citi has deployed Devin across 14,000 engineers.",
-        url: "https://aibriefing.dev/",
+        handle: "GauravPatel__01",
+        text: "Amazon just dropped Ergo, a 1.1 trillion parameter model. For free. Open weights. Commercial use allowed. 1M context. The open-source AI war just got a new heavyweight.",
+        url: "https://x.com/GauravPatel__01/status/2129824989990007283",
       },
     ],
   },
   {
-    id: "btc-extreme-fear-dec6",
-    topic: "BTC ~43–44 tys., Extreme Fear, po odpływach ETF",
+    id: "btc-rebound-etf-outflows",
+    topic: "BTC ~47–48 tys. po spadku, odpływy ETF $1,8 mld",
     posts: [
       {
-        handle: "theCaspiansea",
-        text: "Bitcoin has plunged from around $59K earlier this week to approximately $42K. Total crypto market cap ~$1.65T. Fear & Greed in Extreme Fear (single digits). Leveraged longs massively liquidated. Persistent ETF outflows + quantum/encryption chatter.",
-        url: "https://x.com/theCaspiansea/status/2129474585191989671",
+        handle: "vistword",
+        text: "ETF 的钱，跑得比价格还快 上周美国现货 $BTC ETF 一周净流出 18 亿美元，史上第二大，仅次于今年 2 月最后一周的 26 亿。 周四一天就跑了 7.156 亿，5 月以来单日最大。贝莱德的 IBIT 一周流出 15.4 亿，创了它自己的纪录。",
+        url: "https://x.com/vistword/status/2129837800950522067",
       },
       {
-        handle: "coinlab",
-        text: "Bitcoin today ~$44,007, down from Saturday lows near $40.8k. 24h liquidations shrank overnight. Extreme Fear still dominant. Sideways base case $42.5–45.5k.",
-        url: "https://coinlab.info/en/",
+        handle: "TheMoonShow",
+        text: "Bitcoin just bounced after its worst week since June 2022, squeezing short sellers along the way. What did OpenAI and Anthropic say over the weekend that helped calm the market?",
+        url: "https://x.com/TheMoonShow/status/2129837607416955049",
       },
     ],
   },
   {
-    id: "medgemma-2-follow",
-    topic: "Google MedGemma 2 (Gemma 4) w powszechnym dostępie",
+    id: "qwen4-35b-a3b-follow",
+    topic: "Qwen4-35B-A3B: otwarte wagi MoE, 1M kontekstu, Apache 2.0",
     posts: [
       {
-        handle: "GoogleDeepMind",
-        text: "MedGemma 2 is our most advanced multimodal open model for health AI developers. Built on Gemma 4, it helps teams create apps with clinical oversight that allow providers to pull from authorized patient records and cite care guidelines they can verify.",
-        url: "https://x.com/GoogleDeepMind/status/2128536778009108496",
+        handle: "bryce456663",
+        text: "都在吹Qwen4-35B-A3B 这个模型什么水平？ 什么配置能跑？ 能力接近chatgpt的哪个正代模型？",
+        url: "https://x.com/bryce456663/status/2129837777554665894",
       },
       {
-        handle: "GoogleResearch",
-        text: "MedGemma 2 generally available in two sizes for health AI developers. Supports clinical tools that can query records, calculate scores and cite guidelines, including offline variants.",
-        url: "https://x.com/GoogleResearch/status/2128540000000000000",
+        handle: "Lychee988",
+        text: "How the hell are you managing to have to spend 10k just to run qwen4 35b? I have a friend running it on 32gb of ddr4 ram with a 1660ti and holding 20-30tps. Thats like a $300 build",
+        url: "https://x.com/Lychee988/status/2129837776682021080",
       },
     ],
   },
   {
-    id: "agents-claude-codex-hermes",
-    topic: "Aktualizacje Claude Code 2.1.337, Codex 0.174, Hermes",
+    id: "github-trending-orca-strata",
+    topic: "GitHub Trending: Orca, Strata, Infisical, agent skills",
     posts: [
       {
-        handle: "anthropic",
-        text: "Claude Code v2.1.337: plugin install from git address, picture cards for mods, overflow fixes, clickable file paths. Stable channel.",
-        url: "https://github.com/anthropics/claude-code/releases",
+        handle: "a2agent_ai",
+        text: "Shipping — GitHub trending • RinDig/icm-architect — an agent skill that turns a process or idea into a workspace where the folder structure is the agent architecture. +2,810 today. • Still climbing: Niko1221/Strata +1,171, thesysdev/openui +1,055, Infisical +702. Local inference is the clear theme.",
+        url: "https://x.com/a2agent_ai/status/2129604029659636060",
       },
-      {
-        handle: "OpenAIDevs",
-        text: "Codex CLI 0.174.0: start/resume Cloud chats from terminal, Agent Command Center for local + cloud tasks, improved /diff review.",
-        url: "https://x.com/OpenAIDevs/status/2128700000000000000",
-      },
-    ],
-  },
-  {
-    id: "github-trending-agents-skills",
-    topic: "GitHub Trending: Orca, DESIGN.md, agent skills",
-    posts: [
       {
         handle: "maanas_tyagi",
         text: "someone open-sourced a way to run a fleet of coding bots on your own Claude Code or Codex subscription. Orca: ask a bot in Slack, Linear or GitHub to fix a bug and come back to a tested pull request. https://github.com/stablyai/orca",
         url: "https://x.com/maanas_tyagi/status/2129474448227230073",
       },
+    ],
+  },
+  {
+    id: "agents-claude-codex-hermes-grok",
+    topic: "Agenci: Claude Code, Codex, Hermes, Grok Build / OpenClaw",
+    posts: [
       {
-        handle: "githubtrending",
-        text: "Daily trending 5 Dec: Infisical, omlx, unsloth, mattpocock/skills (+1k), bitcoin, Strata, llama.cpp, cursor/plugins, openui. Agent skills and local inference tools still dominate.",
-        url: "https://githubtrending.today/archive/2026-12-05/",
+        handle: "jestinfon",
+        text: "Passing tests is not the same as ready to merge. MergeReady-Bench ran 6 coding agents (Claude Code and Codex) on 50 real fixes. Of 900 attempts: 400 passed tests, only 172 were merge-ready. Invest in your harness, not just the model.",
+        url: "https://x.com/jestinfon/status/2129837684356960653",
+      },
+      {
+        handle: "TemptedTech",
+        text: "给 AI 塞一大堆规则，可能真是在帮倒忙 微软刚开源了个写代码的 Agent，叫 Freehand 系统提示词就 200 来个英文词，只给一个 bash，记忆让模型自己删自己改",
+        url: "https://x.com/TemptedTech/status/2129837478647345635",
       },
     ],
   },
   {
-    id: "grok-bot-templates",
-    topic: "Grok Bot: nowe szablony i użycia (np. Gym Review)",
+    id: "grok-bot-templates-agents",
+    topic: "Grok Bot i szablony agentów (np. Gym Review, multiplayer)",
     posts: [
       {
         handle: "tonthat_baotoan",

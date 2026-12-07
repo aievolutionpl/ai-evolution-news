@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-06",
-  "kicker": "Wydanie 6 grudnia",
-  "lead": "OpenAI i Anthropic przyspieszyły migrację swoich systemów do kryptografii postkwantowej na pierwszą połowę 2027 roku po tym, jak niepublikowane modele odkryły słabości w używanych obecnie standardach szyfrowania. Alibaba opublikowała wagi Qwen4-35B-A3B — otwartego modelu MoE z ok. 3 mld aktywnych parametrów, oknem 1 mln tokenów i obsługą tekstu, obrazów oraz wideo. Bitcoin oscyluje w okolicach 43–44 tys. USD przy indeksie strachu w skrajnej strefie, po wcześniejszych dużych odpływach z ETF.",
+  "date": "2026-12-07",
+  "kicker": "Wydanie 7 grudnia",
+  "lead": "OpenAI i Anthropic potwierdziły, że niepublikowane modele odkryły matematyczne słabości w części kryptografii internetowej i przyspieszyły migrację własnych systemów do standardów postkwantowych na pierwszą połowę 2027 roku. OpenAI opublikowało sześć manuskryptów oraz formalizację Lean twierdzących o obaleniu gładkiej hipotezy Poincarégo w wymiarze 4 przez egzotyczne 4-sfery. Bitcoin odbił do okolic 47–48 tys. USD po spadku do ~41 tys., po wyjaśnieniach laboratoriów AI i przy rekordowych odpływach z ETF.",
   "bullets": [
-    "OpenAI i Anthropic: migracja do PQC do połowy 2027 po odkryciach modeli; NSA wezwała do przyspieszenia przejścia.",
-    "Qwen4-35B-A3B (Apache 2.0): multimodalny MoE, ~3B aktywne, 1M kontekstu, dostępny na Hugging Face z day-one supportem.",
-    "Cognition (Devin): ponad 3 mld USD przy wycenie 78 mld, ARR powyżej 1,4 mld; Citi wdrożyło agenta na 14 tys. inżynierów."
+    "OpenAI i Anthropic: migracja do PQC do H1 2027; słabości nie dotyczą standardów NIST PQC i nie stanowią natychmiastowego zagrożenia publicznego.",
+    "OpenAI: twierdzenie o obaleniu gładkiej 4D Poincaré (egzotyczne 4-sfery), Lean formalizacja częściowa, oczekuje pełnej niezależnej weryfikacji.",
+    "Amazon Ergo: otwarte wagi modelu MoE 1,1T (55B aktywne), 1M kontekstu, do agentów kodujących; na Hugging Face i Bedrock ($1/$3)."
   ]
 }
