@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-07",
-  "kicker": "Wydanie 7 grudnia",
-  "lead": "OpenAI i Anthropic potwierdziły, że niepublikowane modele odkryły matematyczne słabości w części kryptografii internetowej i przyspieszyły migrację własnych systemów do standardów postkwantowych na pierwszą połowę 2027 roku. OpenAI opublikowało sześć manuskryptów oraz formalizację Lean twierdzących o obaleniu gładkiej hipotezy Poincarégo w wymiarze 4 przez egzotyczne 4-sfery. Bitcoin odbił do okolic 47–48 tys. USD po spadku do ~41 tys., po wyjaśnieniach laboratoriów AI i przy rekordowych odpływach z ETF.",
+  "date": "2026-12-10",
+  "kicker": "Wydanie 10 grudnia",
+  "lead": "Google uruchomiło globalny rollout agenta Gemini w Workspace dla firm: administratorzy mogą już włączyć modele Claude Opus 5.5 i Sonnet 5.5, a modele OpenAI wejdą w preview w przyszłym tygodniu. Wprowadzono też „minis” — specjalistyczne agenty współpracowników z własnymi kontami Workspace. Bitcoin trzyma się okolic 48,7–48,8 tys. USD po podwyżce stóp Fed o 25 pb.",
   "bullets": [
-    "OpenAI i Anthropic: migracja do PQC do H1 2027; słabości nie dotyczą standardów NIST PQC i nie stanowią natychmiastowego zagrożenia publicznego.",
-    "OpenAI: twierdzenie o obaleniu gładkiej 4D Poincaré (egzotyczne 4-sfery), Lean formalizacja częściowa, oczekuje pełnej niezależnej weryfikacji.",
-    "Amazon Ergo: otwarte wagi modelu MoE 1,1T (55B aktywne), 1M kontekstu, do agentów kodujących; na Hugging Face i Bedrock ($1/$3)."
+    "Agent Gemini dla biznesu: routing między Gemini 4, Claude i wkrótce OpenAI; minis z własnym mailem, Drive i kalendarzem.",
+    "Google AI Ultra: osobny limit Gemini 4 w siedmiu zewnętrznych agentach kodujących (OpenClaw, Hermes Agent, OpenCode i in.) do 9 stycznia 2027.",
+    "Orca (stablyai/orca) dominuje GitHub Trending: flota botów na własnych subskrypcjach Claude Code, Codex, Grok i innych CLI agentów."
   ]
 }
