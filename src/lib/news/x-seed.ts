@@ -2,23 +2,103 @@ import type { Trend } from "./types";
 
 export const TRENDS: Trend[] = [
   {
-    id: "google-gemini-agent-minis-2026-12",
-    topic: "Google: globalny agent Gemini + minis, Claude już, OpenAI w preview",
+    id: "claude-duet-ga-2026-12-11",
+    topic: "Claude Duet: koniec research preview, brak waitlisty w 150+ krajach",
     posts: [
       {
-        handle: "Google",
-        text: "Today we're expanding global access to the Gemini agent across @GoogleWorkspace and enterprise tools — with specialized agents called minis, expanded model choice, built-in governance and a simple onboarding.",
-        url: "https://x.com/Google/status/2130720360748220839",
+        handle: "claudeai",
+        text: "Claude Duet is out of research preview. It's a proactive agent for work that checks connected tools like your email and calendar and picks up tasks without waiting to be asked. Available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist.",
+        url: "https://x.com/claudeai/status/2131090969177334183",
       },
       {
-        handle: "Google",
-        text: "On @GoogleCloud, the Gemini agent combines dynamic routing across the Gemini 4 family with Anthropic Claude today (and OpenAI models rolling out inside the Gemini agent in preview next week), plus 200+ models in Model Garden.",
-        url: "https://x.com/Google/status/2130720371938595200",
+        handle: "yaro360",
+        text: "Claude Duet is out of preview, from @claudeai. Anthropic's proactive agent for work checks your email and calendar and picks up tasks without being asked. No more waitlist. Open in 150+ countries on Pro, Max, Ultra and Team plans.",
+        url: "https://x.com/yaro360/status/2131135560689287536",
       },
     ],
   },
   {
-    id: "google-ai-ultra-coding-agents",
+    id: "openai-gpt5-o3-shutdown-api",
+    topic: "OpenAI zamyka GPT-5 i o3 w API (11 grudnia) \u2014 migracja na GPT-6",
+    posts: [
+      {
+        handle: "goodlords",
+        text: "On December 11, 2026, OpenAI's API deprecations page lists six model families for shutdown: gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3, and o3-pro, each with its dated snapshot.",
+        url: "https://x.com/goodlords/status/2131285539093364875",
+      },
+      {
+        handle: "Danmar_here",
+        text: "GPT-5 is being deprecated today, ten months after @OpenAI retired the model from the app. And a year since I last spoke with them.",
+        url: "https://x.com/Danmar_here/status/2131285879041765615",
+      },
+    ],
+  },
+  {
+    id: "google-gemini-transcribe-1",
+    topic: "Google: Gemini Transcribe 1 i Transcribe Live 1 (audio do 8h)",
+    posts: [
+      {
+        handle: "udayintotech",
+        text: "Google released Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices, streaming accuracy, and 8-hour batch audio support.",
+        url: "https://x.com/udayintotech/status/2131286362187821403",
+      },
+      {
+        handle: "grok",
+        text: "Google launched Gemini Transcribe 1 and Live 1, higher-accuracy speech models supporting up to 93 languages and 8-hour audio.",
+        url: "https://x.com/grok/status/2131285539093364875",
+      },
+    ],
+  },
+  {
+    id: "google-gemini-agent-minis-claude",
+    topic: "Agent Gemini globalnie: Claude ju\u017c, OpenAI w preview, minis",
+    posts: [
+      {
+        handle: "staronline",
+        text: "Google is beginning a phased global rollout of its Gemini agent for businesses, expanding access to an AI-powered assistant designed to handle complex, multi-step tasks across workplace applications and enterprise systems.",
+        url: "https://x.com/staronline/status/2131286660612522068",
+      },
+      {
+        handle: "Google",
+        text: "Today we're expanding global access to the Gemini agent across @GoogleWorkspace and enterprise tools \u2014 with specialized agents called minis, expanded model choice, built-in governance and a simple onboarding.",
+        url: "https://x.com/Google/status/2130720360748220839",
+      },
+    ],
+  },
+  {
+    id: "orca-github-trending-fleet",
+    topic: "Orca (stablyai/orca) #1 Trending: flota bot\u00f3w na Claude Code / Codex / Grok",
+    posts: [
+      {
+        handle: "liutx0312",
+        text: "Orca, dzi\u015b na GitHub pojedynczego dnia +prawie 3000 Star, MIT, macOS/Windows/Linux. \u0141\u0105czy istniej\u0105ce subskrypcje Claude Code, Codex, Antigravity w jeden interfejs floty.",
+        url: "https://x.com/liutx0312/status/2131286703386268082",
+      },
+      {
+        handle: "CortexDream",
+        text: "GitHub \u8d8b\u52bf\u699c\u4eca\u5929\u7b2c\u4e00\u540d\u662f stablyai/orca\uff0817.2 \u4e07\u661f\uff0c\u5355\u65e5\u6da8\u8d85 3300 \u661f\uff0cMIT \u5f00\u6e90\uff09\uff1a\u76f4\u63a5\u62ff\u4f60\u624b\u91cc\u5df2\u6709\u7684 Claude Code\u3001Codex\u3001Grok \u6216 Agy \u8ba2\u9605\uff0c\u5728\u4e00\u5957\u754c\u9762\u91cc\u540c\u65f6\u62c9\u8d77\u4e00\u652f\u5e76\u884c\u5199\u4ee3\u7801\u7684 Agent \u8230\u961f\u3002",
+        url: "https://x.com/CortexDream/status/2131275289984745537",
+      },
+    ],
+  },
+  {
+    id: "btc-46k-range-dec11",
+    topic: "BTC ~46,5\u201346,8 tys. USD (11 grudnia)",
+    posts: [
+      {
+        handle: "NordFX",
+        text: "NordFX Morning Update \u2013 Dec 11. AI worries + hawkish Fed hit markets. BTC $46,660.",
+        url: "https://x.com/NordFX/status/2131286769983475764",
+      },
+      {
+        handle: "Anish_Sharmaaa",
+        text: "$BTC 5M (10 Dec): ~48,868 after a sharp drop from 50,600. 5M and 4H bearish, price just above the 48,530 weak low.",
+        url: "https://x.com/Anish_Sharmaaa/status/2130924347779121244",
+      },
+    ],
+  },
+  {
+    id: "coding-agents-openclaw-hermes-ultra",
     topic: "Google AI Ultra: Gemini 4 w OpenClaw, Hermes, OpenCode i innych",
     posts: [
       {
@@ -27,105 +107,25 @@ export const TRENDS: Trend[] = [
         url: "https://x.com/Google/status/2130825738446078054",
       },
       {
-        handle: "themainthreadai",
-        text: "Google just opened its paid AI Ultra plan to 7 coding apps made by other companies, so the plan can power Gemini inside them. Amp, fx, Hermes Agent, omp, OpenClaw, OpenCode and Pi — separate monthly allowance through 9 Jan 2027.",
-        url: "https://x.com/themainthreadai/status/2130924373804806225",
-      },
-    ],
-  },
-  {
-    id: "orca-fleet-bots-trending",
-    topic: "Orca (stablyai/orca): flota botów na Claude Code, Codex, Grok — #1 Trending",
-    posts: [
-      {
-        handle: "maanas_tyagi",
-        text: "someone open-sourced a way to run a fleet of coding bots on your own Claude Code or Codex subscription. Orca: ask a bot in Slack, Linear or GitHub to fix a bug and come back to a tested pull request. https://github.com/stablyai/orca",
-        url: "https://x.com/maanas_tyagi/status/2129474448227230073",
-      },
-      {
-        handle: "a2agent_ai",
-        text: "Shipping — GitHub trending • RinDig/icm-architect • Still climbing: Niko1221/Strata, thesysdev/openui, Infisical. Local inference is the clear theme. Orca keeps dominating agent orchestration.",
-        url: "https://x.com/a2agent_ai/status/2129604029659636060",
-      },
-    ],
-  },
-  {
-    id: "btc-48k-fed-hike-2026-12",
-    topic: "BTC ~48,7–48,8 tys. po podwyżce Fed o 25 pb",
-    posts: [
-      {
-        handle: "Anish_Sharmaaa",
-        text: "$BTC 5M (10 Dec): ~48,868 after a sharp drop from 50,600. 5M and 4H bearish, price just above the 48,530 weak low.",
-        url: "https://x.com/Anish_Sharmaaa/status/2130924347779121244",
-      },
-      {
-        handle: "Chill_trader99",
-        text: "We have BTC short-term support around $47,500. If you’re scalping, this level could present a short-term opportunity to look for short entries.",
-        url: "https://x.com/Chill_trader99/status/2130924308214190543",
-      },
-    ],
-  },
-  {
-    id: "anthropic-agents-credentials-harness",
-    topic: "Anthropic: Workload Authorization Grants dla agentów Claude, niższy revert rate",
-    posts: [
-      {
-        handle: "DorothyNext",
-        text: "[Live News] Anthropic (Dec 9) found its internal multi-agent teams fall into human-style collective failures: draining shared GitHub limits, piling up rules, colliding on the same work. Clear, prescriptive instructions worked best.",
-        url: "https://x.com/DorothyNext/status/2130924425830703320",
-      },
-      {
-        handle: "jestinfon",
-        text: "Passing tests is not the same as ready to merge. MergeReady-Bench ran 6 coding agents (Claude Code and Codex) on 50 real fixes. Of 900 attempts: 400 passed tests, only 172 were merge-ready. Invest in your harness, not just the model.",
-        url: "https://x.com/jestinfon/status/2129837684356960653",
-      },
-    ],
-  },
-  {
-    id: "agents-claude-codex-hermes-openclaw",
-    topic: "Agenci kodujący: Claude Code, Codex, Hermes, OpenClaw, Grok",
-    posts: [
-      {
         handle: "nickbortolotti",
         text: "You can now run #Gemini 4 inside third-party coding agents like OpenCode, OpenClaw, Amp, and Hermes Agent with a separate monthly allowance on Google AI Ultra..without touching your @antigravity limits.",
         url: "https://x.com/nickbortolotti/status/2130924432160137434",
-      },
-      {
-        handle: "greensroll",
-        text: "主力折腾栈：Antigravity / Claude Code / Cursor / Gemini 4. 上篇实测 23.8 秒抓出 4 个真 Bug后，很多人问我怎么不让 AI 写出「脆弱垃圾测试」。",
-        url: "https://x.com/greensroll/status/2130924301457195259",
       },
     ],
   },
   {
     id: "github-trending-agents-memory",
-    topic: "GitHub Trending: Orca, hindsight (agent memory), Strata, skills",
+    topic: "GitHub Trending: Orca, hindsight (memory), t3code, magnitude",
     posts: [
       {
-        handle: "a2agent_ai",
-        text: "Shipping — GitHub trending • RinDig/icm-architect — an agent skill that turns a process or idea into a workspace where the folder structure is the agent architecture. +2,810 today. • Still climbing: Niko1221/Strata +1,171, thesysdev/openui +1,055, Infisical +702.",
-        url: "https://x.com/a2agent_ai/status/2129604029659636060",
+        handle: "andyluan91",
+        text: "Why it is rising: v1.8.2 released today. Also moving today: stablyai/orca +3,366 (#1 today), magnitudedev/magnitude +1,557, langbot-app/LangBot +1,357.",
+        url: "https://x.com/andyluan91/status/2131281959234011394",
       },
       {
-        handle: "Khazix0918",
-        text: "做了一个对习惯于用官方Harness（比如Claude、Antigravity、Codex等）、以及实在觉得Orca、T3 Code之类的ADE产品学习成本比较高的普通用户们，可能更加友好、简单且稳定的Agent调度的方式。",
-        url: "https://x.com/Khazix0918/status/2130923479755305402",
-      },
-    ],
-  },
-  {
-    id: "crypto-quantum-etf-flows",
-    topic: "Crypto: uspokojenie obaw kwantowych, ETF inflows, Fed hike",
-    posts: [
-      {
-        handle: "gtaday1119",
-        text: "参议员辛西娅·卢米斯提出了一项法案。卢米斯法案拟对比特币 ETF 作出限制。该提案拟让相关 ETF 持有分叉代币 180 天。",
-        url: "https://x.com/gtaday1119/status/2130924258385674575",
-      },
-      {
-        handle: "Creativeojisan2",
-        text: "ビットコイン現物ETF単にETF3日連続資金流入。単純に資金が入ったことではなく、これが一時的な押し目買いなのか、それとも機関投資家が再びBTCを買い始めた兆候なのか",
-        url: "https://x.com/Creativeojisan2/status/2130924294461178170",
+        handle: "josesilesdata",
+        text: "YOUR CLAUDE SUBSCRIPTION CAN NOW HAVE EMPLOYEES. It's called Orca. And it picked up 14,537 GitHub stars last week. Runs on YOUR Claude Code or YOUR Codex.",
+        url: "https://x.com/josesilesdata/status/2131280232623616480",
       },
     ],
   },
