@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-10",
-  "kicker": "Wydanie 10 grudnia",
-  "lead": "Google uruchomiło globalny rollout agenta Gemini w Workspace dla firm: administratorzy mogą już włączyć modele Claude Opus 5.5 i Sonnet 5.5, a modele OpenAI wejdą w preview w przyszłym tygodniu. Wprowadzono też „minis” — specjalistyczne agenty współpracowników z własnymi kontami Workspace. Bitcoin trzyma się okolic 48,7–48,8 tys. USD po podwyżce stóp Fed o 25 pb.",
+  "date": "2026-12-11",
+  "kicker": "Wydanie 11 grudnia",
+  "lead": "Anthropic wyłączyło waitlistę dla Claude Duet: proaktywny agent pracy (Opus 5.5) jest dostępny w ponad 150 krajach na planach Pro, Max, Ultra i Team, z wyjątkiem EEA, UK i Szwajcarii. OpenAI zamyka dziś w API snapshoty GPT-5 i o3 — rekomendowane zamienniki to modele z rodziny GPT-6. Bitcoin trzyma się okolic 46,5–46,8 tys. USD.",
   "bullets": [
-    "Agent Gemini dla biznesu: routing między Gemini 4, Claude i wkrótce OpenAI; minis z własnym mailem, Drive i kalendarzem.",
-    "Google AI Ultra: osobny limit Gemini 4 w siedmiu zewnętrznych agentach kodujących (OpenClaw, Hermes Agent, OpenCode i in.) do 9 stycznia 2027.",
-    "Orca (stablyai/orca) dominuje GitHub Trending: flota botów na własnych subskrypcjach Claude Code, Codex, Grok i innych CLI agentów."
+    "Claude Duet: koniec research preview, brak waitlisty, własny cloud computer/browser, poranne briefy z maila i kalendarza.",
+    "OpenAI API: shutdown GPT-5 / o3 (i wariantów) 11 grudnia; migracja na gpt-6.2-sol, gpt-6.1-terra, gpt-6-luna.",
+    "Orca (stablyai/orca) nadal #1 na GitHub Trending: flota agentów na własnych subskrypcjach Claude Code, Codex, Grok."
   ]
 }
