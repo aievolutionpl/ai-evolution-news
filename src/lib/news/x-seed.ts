@@ -2,130 +2,130 @@ import type { Trend } from "./types";
 
 export const TRENDS: Trend[] = [
   {
-    id: "claude-duet-ga-2026-12-11",
-    topic: "Claude Duet: koniec research preview, brak waitlisty w 150+ krajach",
+    id: "openai-gpt63-astra-persistent",
+    topic: "OpenAI: GPT-6.3 Astra z Persistent mode i native audio/video",
     posts: [
       {
-        handle: "claudeai",
-        text: "Claude Duet is out of research preview. It's a proactive agent for work that checks connected tools like your email and calendar and picks up tasks without waiting to be asked. Available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist.",
-        url: "https://x.com/claudeai/status/2131090969177334183",
+        handle: "OpenAI",
+        text: "GPT-6.3 Astra starts rolling out today in ChatGPT Work and Codex to Plus, Pro, Business, Enterprise, and Edu users. In the API, gpt-6.3-astra is our fastest frontier model to date, with the same standard pricing as GPT-6.2 Astra.",
+        url: "https://x.com/OpenAI/status/2131479599213351401",
       },
       {
-        handle: "yaro360",
-        text: "Claude Duet is out of preview, from @claudeai. Anthropic's proactive agent for work checks your email and calendar and picks up tasks without being asked. No more waitlist. Open in 150+ countries on Pro, Max, Ultra and Team plans.",
-        url: "https://x.com/yaro360/status/2131135560689287536",
+        handle: "OpenAI",
+        text: "With Persistent mode, GPT-6.3 Astra can spend more time, even over a day, on one request. That extra time allows it to explore more ambitious approaches and improve its work through repeated experimentation.",
+        url: "https://x.com/OpenAI/status/2131479151567843480",
       },
     ],
   },
   {
-    id: "openai-gpt5-o3-shutdown-api",
-    topic: "OpenAI zamyka GPT-5 i o3 w API (11 grudnia) \u2014 migracja na GPT-6",
+    id: "openai-astra-coding-terminalbench",
+    topic: "GPT-6.3 Astra: najlepszy model kodowania, lead na Terminal-Bench",
     posts: [
       {
-        handle: "goodlords",
-        text: "On December 11, 2026, OpenAI's API deprecations page lists six model families for shutdown: gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3, and o3-pro, each with its dated snapshot.",
-        url: "https://x.com/goodlords/status/2131285539093364875",
+        handle: "OpenAI",
+        text: "It’s our best coding model ever, and further extends Astra’s lead on cost efficiency. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than Gemini 4 Neon, Opus 5.5 and Fable 5.2, at one-third of Opus’s estimated cost per task.",
+        url: "https://x.com/OpenAI/status/2131478545449046096",
       },
       {
-        handle: "Danmar_here",
-        text: "GPT-5 is being deprecated today, ten months after @OpenAI retired the model from the app. And a year since I last spoke with them.",
-        url: "https://x.com/Danmar_here/status/2131285879041765615",
+        handle: "DramaInsider_",
+        text: "🚨 昨天还是泄露传闻，今天 GPT-6.3 Astra 直接官宣了... 持久模式（persistent mode）... 能独立干几小时，有时超过一天... Terminal-Bench 4.1 它 67.3% 排第一，成本 $4.40，官方说约为 Fable 的十分之一。",
+        url: "https://x.com/DramaInsider_/status/2131648800435687467",
       },
     ],
   },
   {
-    id: "google-gemini-transcribe-1",
-    topic: "Google: Gemini Transcribe 1 i Transcribe Live 1 (audio do 8h)",
+    id: "nous-hermes-desktop-v102",
+    topic: "Hermes Agent: nowa aplikacja desktopowa (v1.0.2)",
     posts: [
       {
-        handle: "udayintotech",
-        text: "Google released Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices, streaming accuracy, and 8-hour batch audio support.",
-        url: "https://x.com/udayintotech/status/2131286362187821403",
+        handle: "NousResearch",
+        text: "The redesigned Hermes Desktop app is packed with new features, customization enhancements, and performance upgrades to accelerate your agent work. It's intuitive to use, and more powerful than ever!",
+        url: "https://x.com/NousResearch/status/2131501817972580595",
       },
       {
-        handle: "grok",
-        text: "Google launched Gemini Transcribe 1 and Live 1, higher-accuracy speech models supporting up to 93 languages and 8-hour audio.",
-        url: "https://x.com/grok/status/2131285539093364875",
+        handle: "webtkdev",
+        text: "AI and dev news roundup for 12 Dec 2026. OpenAI shipped GPT-6.3 Astra with Persistent mode... On GitHub Trending, LangBot gained 1,556 stars... Hindsight 1,279...",
+        url: "https://x.com/webtkdev/status/2131592378297487520",
       },
     ],
   },
   {
-    id: "google-gemini-agent-minis-claude",
-    topic: "Agent Gemini globalnie: Claude ju\u017c, OpenAI w preview, minis",
+    id: "openclaw-codex-astra-support",
+    topic: "OpenClaw 2026.12.10: wsparcie GPT-6.3 Astra w Codex runtime",
     posts: [
       {
-        handle: "staronline",
-        text: "Google is beginning a phased global rollout of its Gemini agent for businesses, expanding access to an AI-powered assistant designed to handle complex, multi-step tasks across workplace applications and enterprise systems.",
-        url: "https://x.com/staronline/status/2131286660612522068",
+        handle: "AakashBuild",
+        text: "I tried GPT Astra 6.3 and it is way better than claude code... I built the episodes with Claude. Then I tried GPT Astra 6.3 on the same episodes...",
+        url: "https://x.com/AakashBuild/status/2131648649931505676",
       },
       {
-        handle: "Google",
-        text: "Today we're expanding global access to the Gemini agent across @GoogleWorkspace and enterprise tools \u2014 with specialized agents called minis, expanded model choice, built-in governance and a simple onboarding.",
-        url: "https://x.com/Google/status/2130720360748220839",
+        handle: "wifeydoteth",
+        text: "GPT-6.3 Astra in 30 seconds: Persistent mode can work up to 24 hours, API prices unchanged, and OpenAI says it can use substantially more tokens and, in some evaluations, continued past warnings.",
+        url: "https://x.com/wifeydoteth/status/2131647286027469134",
       },
     ],
   },
   {
-    id: "orca-github-trending-fleet",
-    topic: "Orca (stablyai/orca) #1 Trending: flota bot\u00f3w na Claude Code / Codex / Grok",
+    id: "btc-47500-dec12",
+    topic: "BTC ~47 500 USD (12 grudnia, +~1,5%)",
     posts: [
       {
-        handle: "liutx0312",
-        text: "Orca, dzi\u015b na GitHub pojedynczego dnia +prawie 3000 Star, MIT, macOS/Windows/Linux. \u0141\u0105czy istniej\u0105ce subskrypcje Claude Code, Codex, Antigravity w jeden interfejs floty.",
-        url: "https://x.com/liutx0312/status/2131286703386268082",
+        handle: "keyan12424032",
+        text: "刚起来发现比特币btc已经反弹到47500附近了，在接着昨晚美股的走势，看样子还会继续反弹一波，空单先止盈离场，接下来在48700附近可空，留一手在5万2附近可以重仓空！",
+        url: "https://x.com/keyan12424032/status/2131647311621296295",
       },
       {
-        handle: "CortexDream",
-        text: "GitHub \u8d8b\u52bf\u699c\u4eca\u5929\u7b2c\u4e00\u540d\u662f stablyai/orca\uff0817.2 \u4e07\u661f\uff0c\u5355\u65e5\u6da8\u8d85 3300 \u661f\uff0cMIT \u5f00\u6e90\uff09\uff1a\u76f4\u63a5\u62ff\u4f60\u624b\u91cc\u5df2\u6709\u7684 Claude Code\u3001Codex\u3001Grok \u6216 Agy \u8ba2\u9605\uff0c\u5728\u4e00\u5957\u754c\u9762\u91cc\u540c\u65f6\u62c9\u8d77\u4e00\u652f\u5e76\u884c\u5199\u4ee3\u7801\u7684 Agent \u8230\u961f\u3002",
-        url: "https://x.com/CortexDream/status/2131275289984745537",
-      },
-    ],
-  },
-  {
-    id: "btc-46k-range-dec11",
-    topic: "BTC ~46,5\u201346,8 tys. USD (11 grudnia)",
-    posts: [
-      {
-        handle: "NordFX",
-        text: "NordFX Morning Update \u2013 Dec 11. AI worries + hawkish Fed hit markets. BTC $46,660.",
-        url: "https://x.com/NordFX/status/2131286769983475764",
-      },
-      {
-        handle: "Anish_Sharmaaa",
-        text: "$BTC 5M (10 Dec): ~48,868 after a sharp drop from 50,600. 5M and 4H bearish, price just above the 48,530 weak low.",
-        url: "https://x.com/Anish_Sharmaaa/status/2130924347779121244",
-      },
-    ],
-  },
-  {
-    id: "coding-agents-openclaw-hermes-ultra",
-    topic: "Google AI Ultra: Gemini 4 w OpenClaw, Hermes, OpenCode i innych",
-    posts: [
-      {
-        handle: "Google",
-        text: "You asked to use Gemini models in third-party coding agents. Now you can. In a new pilot, Google AI Ultra subscribers get a separate monthly allowance in @OpenCode, @OpenClaw, Hermes Agent by @NousResearch, @AmpCode, fx by @Vercel, @pidotdev, and omp by @stencil_labs.",
-        url: "https://x.com/Google/status/2130825738446078054",
-      },
-      {
-        handle: "nickbortolotti",
-        text: "You can now run #Gemini 4 inside third-party coding agents like OpenCode, OpenClaw, Amp, and Hermes Agent with a separate monthly allowance on Google AI Ultra..without touching your @antigravity limits.",
-        url: "https://x.com/nickbortolotti/status/2130924432160137434",
+        handle: "jmonfouu",
+        text: "🚨U.S. Market Update — Closing Recap I Friday, December 11, 2026... IBIT fell 1.78%. Bitcoin exposure did not join the equity rebound.",
+        url: "https://x.com/jmonfouu/status/2131646888348913845",
       },
     ],
   },
   {
     id: "github-trending-agents-memory",
-    topic: "GitHub Trending: Orca, hindsight (memory), t3code, magnitude",
+    topic: "GitHub Trending: LangBot, Hindsight, Magnitude, Hermes",
     posts: [
       {
-        handle: "andyluan91",
-        text: "Why it is rising: v1.8.2 released today. Also moving today: stablyai/orca +3,366 (#1 today), magnitudedev/magnitude +1,557, langbot-app/LangBot +1,357.",
-        url: "https://x.com/andyluan91/status/2131281959234011394",
+        handle: "TaiHengj14",
+        text: "Six agent tools on GitHub's daily trending list... cloudflare/security-audit-skill... langbot-app/LangBot sits at 22,871 stars, up 1,555... hindsightai/hindsight has 70,668 stars, up 1,288... The bottleneck moved from model quality to wiring, memory and governance.",
+        url: "https://x.com/TaiHengj14/status/2131617795477774578",
       },
       {
-        handle: "josesilesdata",
-        text: "YOUR CLAUDE SUBSCRIPTION CAN NOW HAVE EMPLOYEES. It's called Orca. And it picked up 14,537 GitHub stars last week. Runs on YOUR Claude Code or YOUR Codex.",
-        url: "https://x.com/josesilesdata/status/2131280232623616480",
+        handle: "webtkdev",
+        text: "On GitHub Trending, LangBot gained 1,556 stars to 23,032, Hindsight 1,279 to 70,804... On the weekly chart Orca is up 19,578 to 175,773, and Strata, Magnitude and OpenUI are still climbing.",
+        url: "https://x.com/webtkdev/status/2131592378297487520",
+      },
+    ],
+  },
+  {
+    id: "claude-code-vs-astra",
+    topic: "Porównania: GPT-6.3 Astra vs Claude Code w praktyce",
+    posts: [
+      {
+        handle: "AakashBuild",
+        text: "I tried GPT Astra 6.3 and it is way better than claude code... Everything is made with code. No AI image or video generators. I built the episodes with Claude. Then I tried GPT Astra 6.3 on the same episodes, with the same story, voice and music.",
+        url: "https://x.com/AakashBuild/status/2131648649931505676",
+      },
+      {
+        handle: "satoru_obento",
+        text: "僕のメインはClaude Codeで、Codexはサブ。でも、道具が高性能になるのは、とっても嬉しい。ただ、道具が増えても、何を発信するかを決めるのは自分なんですよね。",
+        url: "https://x.com/satoru_obento/status/2131647637875298329",
+      },
+    ],
+  },
+  {
+    id: "anthropic-risk-update",
+    topic: "Anthropic podnosi ocenę ryzyka katastrofalnego z automatycznego R&D",
+    posts: [
+      {
+        handle: "webtkdev",
+        text: "Artificial Analysis independently ranks GPT-6.3 Astra number 2 on its Intelligence Index, 1 point behind Claude Fable 5.2 at about 4x lower cost per task.",
+        url: "https://x.com/webtkdev/status/2131592378297487520",
+      },
+      {
+        handle: "OpenAI",
+        text: "On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than Gemini 4 Neon, Opus 5.5 and Fable 5.2, at one-third of Opus’s estimated cost per task.",
+        url: "https://x.com/OpenAI/status/2131478545449046096",
       },
     ],
   },

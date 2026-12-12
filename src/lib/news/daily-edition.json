@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-11",
-  "kicker": "Wydanie 11 grudnia",
-  "lead": "Anthropic wyłączyło waitlistę dla Claude Duet: proaktywny agent pracy (Opus 5.5) jest dostępny w ponad 150 krajach na planach Pro, Max, Ultra i Team, z wyjątkiem EEA, UK i Szwajcarii. OpenAI zamyka dziś w API snapshoty GPT-5 i o3 — rekomendowane zamienniki to modele z rodziny GPT-6. Bitcoin trzyma się okolic 46,5–46,8 tys. USD.",
+  "date": "2026-12-12",
+  "kicker": "Wydanie 12 grudnia",
+  "lead": "OpenAI wypuściło GPT-6.3 Astra — flagowy model z natywnym przetwarzaniem audio i wideo oraz trybem Persistent, który pozwala pracować nad jednym zadaniem nawet ponad dzień. Model jest dostępny w ChatGPT i Codex dla użytkowników Plus/Pro/Business, z potrójnymi limitami i niezmienionymi cenami API. Bitcoin oscyluje wokół 47,5 tys. USD.",
   "bullets": [
-    "Claude Duet: koniec research preview, brak waitlisty, własny cloud computer/browser, poranne briefy z maila i kalendarza.",
-    "OpenAI API: shutdown GPT-5 / o3 (i wariantów) 11 grudnia; migracja na gpt-6.2-sol, gpt-6.1-terra, gpt-6-luna.",
-    "Orca (stablyai/orca) nadal #1 na GitHub Trending: flota agentów na własnych subskrypcjach Claude Code, Codex, Grok."
+    "GPT-6.3 Astra: Persistent mode do ~24h, native audio/video, wyższe wyniki na Terminal-Bench 4.1 przy niższych kosztach niż konkurencja; domyślny w Codex 0.177.3.",
+    "OpenClaw 2026.12.10 dodaje wsparcie dla GPT-6.3 Astra w runtime Codex; Hermes Agent v1.0.2 dostarcza aplikacje desktopowe.",
+    "BTC ~47 500 USD (+ok. 1,5% w 24h); Fear & Greed na poziomie ekstremalnego strachu."
   ]
 }
