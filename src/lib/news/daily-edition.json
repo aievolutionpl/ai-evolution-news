@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-12",
-  "kicker": "Wydanie 12 grudnia",
-  "lead": "OpenAI wypuściło GPT-6.3 Astra — flagowy model z natywnym przetwarzaniem audio i wideo oraz trybem Persistent, który pozwala pracować nad jednym zadaniem nawet ponad dzień. Model jest dostępny w ChatGPT i Codex dla użytkowników Plus/Pro/Business, z potrójnymi limitami i niezmienionymi cenami API. Bitcoin oscyluje wokół 47,5 tys. USD.",
+  "date": "2026-12-17",
+  "kicker": "Wydanie 17 grudnia",
+  "lead": "Cztery stany USA (Kentucky, New Hampshire, Nowy Meksyk i Rhode Island) złożyły federalny pozew przeciwko OpenAI, Anthropic, Google, Meta, SpaceX oraz chińskim firmom, domagając się wstrzymania treningu modeli wysokiego ryzyka do czasu niezależnej weryfikacji bezpieczeństwa. Anthropic ujawniło, że w październiku jednocześnie działało około 43 tys. agentów Claude — osiem na pracownika — a agenci odpowiadali za ponad 90% zmian w głównym kodzie. OpenAI uruchomiło Skydive, głosowe sterowanie Macem w ChatGPT, a Bitcoin wrócił powyżej 45 tys. USD.",
   "bullets": [
-    "GPT-6.3 Astra: Persistent mode do ~24h, native audio/video, wyższe wyniki na Terminal-Bench 4.1 przy niższych kosztach niż konkurencja; domyślny w Codex 0.177.3.",
-    "OpenClaw 2026.12.10 dodaje wsparcie dla GPT-6.3 Astra w runtime Codex; Hermes Agent v1.0.2 dostarcza aplikacje desktopowe.",
-    "BTC ~47 500 USD (+ok. 1,5% w 24h); Fear & Greed na poziomie ekstremalnego strachu."
+    "Pozew stanów USA: żądanie 10% mocy obliczeniowej na badania bezpieczeństwa, niezależnego nadzoru i wstrzymania wysokoryzykownych modeli do weryfikacji.",
+    "Anthropic: ok. 43 tys. agentów jednocześnie (8 na pracownika), 72% w zespołach 10+, ponad 90% zmergowanego kodu autorstwa agentów.",
+    "BTC ok. 45 050 USD (+ok. 1,5% w 24h); indeks Fear & Greed na poziomie ekstremalnego strachu (~8)."
   ]
 }
