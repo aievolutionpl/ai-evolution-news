@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-17",
-  "kicker": "Wydanie 17 grudnia",
-  "lead": "Cztery stany USA (Kentucky, New Hampshire, Nowy Meksyk i Rhode Island) złożyły federalny pozew przeciwko OpenAI, Anthropic, Google, Meta, SpaceX oraz chińskim firmom, domagając się wstrzymania treningu modeli wysokiego ryzyka do czasu niezależnej weryfikacji bezpieczeństwa. Anthropic ujawniło, że w październiku jednocześnie działało około 43 tys. agentów Claude — osiem na pracownika — a agenci odpowiadali za ponad 90% zmian w głównym kodzie. OpenAI uruchomiło Skydive, głosowe sterowanie Macem w ChatGPT, a Bitcoin wrócił powyżej 45 tys. USD.",
+  "date": "2026-12-18",
+  "kicker": "Wydanie 18 grudnia",
+  "lead": "Anthropic opublikowało Claude Conjectures — otwarty katalog 270 hipotez biologicznych wygenerowanych przez tysiące agentów Claude na podstawie publicznych danych genomowych, oferując do 100 mln USD grantów na ich weryfikację w laboratoriach. Google wprowadziło Gemini Titanium, specjalistyczny model cyberbezpieczeństwa dostępny wyłącznie dla zweryfikowanych partnerów Fairwind Beacon. Bitcoin utrzymuje się wokół 44 800 USD przy indeksie Fear & Greed na poziomie ekstremalnego strachu (~8).",
   "bullets": [
-    "Pozew stanów USA: żądanie 10% mocy obliczeniowej na badania bezpieczeństwa, niezależnego nadzoru i wstrzymania wysokoryzykownych modeli do weryfikacji.",
-    "Anthropic: ok. 43 tys. agentów jednocześnie (8 na pracownika), 72% w zespołach 10+, ponad 90% zmergowanego kodu autorstwa agentów.",
-    "BTC ok. 45 050 USD (+ok. 1,5% w 24h); indeks Fear & Greed na poziomie ekstremalnego strachu (~8)."
+    "Claude Conjectures: 270 hipotez z ~2,3 mln leadów, 4 z wczesnymi dowodami laboratoryjnymi (m.in. FRIDGE), granty po 120 tys. USD + kredyty Claude.",
+    "Gemini Titanium: model cyberobrony (wykrywanie, exploit, patching), dostęp tylko przez Fairwind Beacon, znalazł 140 nieznanych luk w Chromium.",
+    "BTC ~44 800 USD (−0,6% w 24h); Fear & Greed ~8 (ekstremalny strach); ETF-y z odpływami."
   ]
 }
