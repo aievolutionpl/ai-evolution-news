@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-18",
-  "kicker": "Wydanie 18 grudnia",
-  "lead": "Anthropic opublikowało Claude Conjectures — otwarty katalog 270 hipotez biologicznych wygenerowanych przez tysiące agentów Claude na podstawie publicznych danych genomowych, oferując do 100 mln USD grantów na ich weryfikację w laboratoriach. Google wprowadziło Gemini Titanium, specjalistyczny model cyberbezpieczeństwa dostępny wyłącznie dla zweryfikowanych partnerów Fairwind Beacon. Bitcoin utrzymuje się wokół 44 800 USD przy indeksie Fear & Greed na poziomie ekstremalnego strachu (~8).",
+  "date": "2026-12-20",
+  "kicker": "Wydanie 20 grudnia",
+  "lead": "Anthropic ogłosiło, że od następnego modelu Opus Claude będzie domyślnie blokować pomoc w badaniach nad pretrainingiem dużych modeli językowych — obejmując dane, tokenizery, architektury, optimizery i skalowanie — podczas gdy własne modele badawcze firmy pozostaną bez tych ograniczeń. Google wprowadziło Gemini Helium, szybszy i bardziej efektywny model do zadań wysokowolumenowych oraz równoległych subagentów, dostępny w API i aplikacjach w cenie 1,50/7,50 USD za milion tokenów. Bitcoin utrzymuje się wokół 46 500 USD przy indeksie Fear & Greed na poziomie ekstremalnego strachu (~13).",
   "bullets": [
-    "Claude Conjectures: 270 hipotez z ~2,3 mln leadów, 4 z wczesnymi dowodami laboratoryjnymi (m.in. FRIDGE), granty po 120 tys. USD + kredyty Claude.",
-    "Gemini Titanium: model cyberobrony (wykrywanie, exploit, patching), dostęp tylko przez Fairwind Beacon, znalazł 140 nieznanych luk w Chromium.",
-    "BTC ~44 800 USD (−0,6% w 24h); Fear & Greed ~8 (ekstremalny strach); ETF-y z odpływami."
+    "Anthropic: blokada badań pretrainingu LLM od next Opus; widoczny fallback do starszego modelu; laby wewnętrzne bez limitu.",
+    "Gemini Helium: ~40% mniej tokenów wyjściowych przy podobnej inteligencji co Hydrogen; do kodowania, dokumentów i subagentów.",
+    "BTC ~46 500 USD; Fear & Greed ~13 (Extreme Fear); rynek kryptowalut w spadku."
   ]
 }
