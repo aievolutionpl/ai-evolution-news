@@ -1087,6 +1087,126 @@ html .tabbar,html[data-theme="light"] .tabbar{background:var(--n-card);-webkit-b
   .adslot strong{display:none}
 }
 html .masthead,html[data-theme="light"] .masthead,html .pages,html[data-theme="light"] .pages{background:var(--n-bg);-webkit-backdrop-filter:none;backdrop-filter:none}
+
+/* ============================================================
+   v11 — Liquid Glass 3D: szkło, światło, głębia
+   ============================================================ */
+:root{
+  --n-line:#CBD3D1;--n-line2:#DFE6E4;
+  --edge-hi:rgba(255,255,255,.95);
+  --n-shadow:0 1px 2px rgba(16,24,40,.06),0 18px 42px -30px rgba(16,24,40,.45);
+}
+html[data-theme="dark"]{
+  --n-line:#323D49;--n-line2:#26303B;
+  --edge-hi:rgba(255,255,255,.08);
+}
+/* delikatne ziarno pod całą treścią — tło przestaje być płaską plamą */
+body{background-image:
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.07'/%3E%3C/svg%3E"),
+  radial-gradient(1100px 420px at 50% -180px,color-mix(in srgb,var(--n-acc) 10%,transparent),transparent 72%),
+  linear-gradient(var(--n-bg),var(--n-bg))!important;background-color:var(--n-bg)!important}
+
+/* szkło na belkach: delikatne rozmycie, nie mleczna zasłona */
+html .masthead,html[data-theme="light"] .masthead{background:color-mix(in srgb,var(--n-bg) 78%,transparent)!important;
+  -webkit-backdrop-filter:blur(20px) saturate(1.6);backdrop-filter:blur(20px) saturate(1.6);
+  box-shadow:inset 0 -1px 0 var(--edge-hi)}
+html .pages,html[data-theme="light"] .pages{background:color-mix(in srgb,var(--n-bg) 76%,transparent)!important;
+  -webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5)}
+html .ticker{background:color-mix(in srgb,var(--n-bg) 86%,transparent)!important;
+  -webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);border-bottom:1px solid var(--n-line)}
+html .tabbar,html[data-theme="light"] .tabbar{background:color-mix(in srgb,var(--n-card) 93%,transparent)!important;
+  -webkit-backdrop-filter:blur(22px) saturate(1.7);backdrop-filter:blur(22px) saturate(1.7);border-top:1px solid var(--n-line);
+  overflow:visible;box-shadow:0 -10px 30px -18px rgba(0,0,0,.55),inset 0 1px 0 var(--edge-hi)}
+
+/* ramki czytelne na tle + świetlna krawędź u góry karty */
+#feed .post,.feat,.panel,.benchcard,.catnav,.adslot{
+  border-color:var(--n-line)!important;
+  box-shadow:inset 0 1px 0 var(--edge-hi),var(--n-shadow)!important}
+.benchcard{border-color:color-mix(in srgb,var(--n-acc) 34%,var(--n-line))!important;
+  box-shadow:inset 0 1px 0 var(--edge-hi),0 16px 36px -26px rgba(0,0,0,.85),0 0 0 1px color-mix(in srgb,var(--n-acc) 12%,transparent)!important}
+.adslot{border-color:color-mix(in srgb,var(--n-acc) 55%,var(--n-line))!important;
+  background:linear-gradient(180deg,color-mix(in srgb,var(--n-acc) 8%,var(--n-card)),var(--n-card) 70%)!important;box-shadow:inset 0 1px 0 var(--edge-hi)!important}
+
+/* --- ZŁOTE GUZIKI 3D --- */
+.model-door,#models-slot .model-door,.adslot-cta,.ip-txt b,.tab-bench{
+  position:relative;border:1px solid rgba(255,240,190,.75)!important;color:#1B1203!important;
+  background:
+    radial-gradient(120% 85% at 28% 0%,rgba(255,255,255,.92),rgba(255,255,255,0) 58%),
+    linear-gradient(180deg,#FFF2C8 0%,#FFD96B 20%,#F7BE24 52%,#E3A40E 84%,#C88A05 100%)!important;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.95),
+    inset 0 -3px 5px rgba(120,74,0,.42),
+    inset 0 0 0 1px rgba(255,255,255,.18),
+    0 1px 0 rgba(255,255,255,.20),
+    0 8px 16px -6px rgba(0,0,0,.55),
+    0 16px 30px -14px rgba(247,193,59,.75)!important;
+  text-shadow:0 1px 0 rgba(255,255,255,.50);
+  transition:transform .16s cubic-bezier(.2,.8,.2,1),box-shadow .18s,filter .18s}
+.model-door:hover,#models-slot .model-door:hover,.adslot-cta:hover,.ip-txt b:hover,.tab-bench:hover{
+  transform:translateY(-1px);filter:brightness(1.04) saturate(1.04);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.98),
+    inset 0 -3px 5px rgba(120,74,0,.38),
+    0 10px 20px -6px rgba(0,0,0,.55),
+    0 20px 34px -14px rgba(247,193,59,.85)!important}
+.model-door:active,#models-slot .model-door:active,.adslot-cta:active,.ip-txt b:active,.tab-bench:active{
+  transform:translateY(2px);
+  box-shadow:
+    inset 0 2px 5px rgba(120,74,0,.55),
+    inset 0 -1px 0 rgba(255,255,255,.35),
+    0 3px 8px -4px rgba(0,0,0,.55)!important}
+.model-door:focus-visible,#models-slot .model-door:focus-visible,.adslot-cta:focus-visible,.tab-bench:focus-visible{
+  outline:2px solid var(--n-ink);outline-offset:3px}
+
+/* przyciski narzędzi w nagłówku: szklane krążki z wypukłością */
+.mast-tools button{background:linear-gradient(180deg,color-mix(in srgb,var(--n-card) 88%,#fff 12%),var(--n-card))!important;
+  border:1px solid var(--n-line)!important;
+  box-shadow:inset 0 1px 0 var(--edge-hi),0 4px 10px -6px rgba(0,0,0,.55)!important}
+.mast-tools button:hover{transform:translateY(-1px)}
+.mast-tools button:active{transform:translateY(1px);box-shadow:inset 0 2px 4px rgba(0,0,0,.35)!important}
+
+/* mobilny pasek: złoty przycisk AI Benchmarks unosi się nad paskiem */
+#tabbarIn{align-items:flex-end}
+#tabbar .tab-bench{flex:1.35;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+  min-width:0;min-height:54px;margin:-15px 3px 0;padding:7px 6px 6px;border-radius:17px;
+  font:700 10.5px/1.05 var(--font-body);letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
+#tabbar .tab-bench svg{width:20px;height:20px;flex:none}
+#tabbar .tab-bench span{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+
+/* aktywna pozycja w kanałach: wypukła pigułka */
+.cn-item.on{background:linear-gradient(180deg,color-mix(in srgb,var(--n-acc) 20%,var(--n-card)),color-mix(in srgb,var(--n-acc) 10%,var(--n-card)))!important;
+  box-shadow:inset 0 1px 0 var(--edge-hi),0 3px 8px -5px rgba(0,0,0,.5)!important}
+
+/* „więcej depesz" jako szklany guzik 3D */
+.more-btn{background:linear-gradient(180deg,var(--n-card),var(--n-soft))!important;color:var(--n-ink)!important;
+  border:1px solid var(--n-line)!important;border-radius:14px!important;
+  box-shadow:inset 0 1px 0 var(--edge-hi),0 8px 18px -12px rgba(0,0,0,.55)!important}
+.more-btn:hover,.more-btn:focus-visible{border-color:var(--n-acc)!important;color:var(--n-ink)!important;transform:translateY(-1px)}
+.more-btn:active{transform:translateY(1px)}
+
+/* mobilny pasek modeli: pełny, tłusty przycisk 3D */
+@media(max-width:1079px){
+  #models-slot .model-door{min-height:56px!important;border-radius:18px!important;padding:0 18px!important;
+    font:700 16px/1 var(--font-body)!important;letter-spacing:-.01em}
+  #models-slot .model-door::after{content:'Porównaj modele →'!important;font-weight:700;font-size:13px;opacity:.85}
+}
+@media(prefers-reduced-motion:reduce){
+  .model-door,#models-slot .model-door,.adslot-cta,.ip-txt b,.tab-bench,.more-btn{transition:none!important}
+}
+
+/* v11b: czytelne szkło, brak nachodzenia przycisku „do góry” */
+html .masthead,html[data-theme="light"] .masthead{background:color-mix(in srgb,var(--n-bg) 70%,transparent)!important;
+  -webkit-backdrop-filter:blur(24px) saturate(1.7);backdrop-filter:blur(24px) saturate(1.7)}
+@media(min-width:1100px){#toTop{display:none!important}}
+@media(max-width:1099px){.termfoot{padding-right:62px}}
+#tabbar .tab-bench{overflow:hidden}
+#tabbar .tab-bench::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background:linear-gradient(115deg,transparent 34%,rgba(255,255,255,.62) 48%,transparent 62%);
+  transform:translateX(-130%);animation:lgSweep 5s cubic-bezier(.4,0,.2,1) infinite}
+@keyframes lgSweep{0%,74%{transform:translateX(-130%)}100%{transform:translateX(130%)}}
+@media(prefers-reduced-motion:reduce){#tabbar .tab-bench::after{display:none}}
+
+html .tabbar,html[data-theme="light"] .tabbar{-webkit-backdrop-filter:blur(26px) saturate(1.8);backdrop-filter:blur(26px) saturate(1.8)}
 </style>
 </head></head></head></head></head></head>
 <body>
@@ -1574,7 +1694,8 @@ function buildRail(){
   buildSideCats(counts,pracN);
   syncRail();
   if(!$('tabbarIn').hasChildNodes()){
-    $('tabbarIn').innerHTML=[['home','luc-grid','Start'],['viral','luc-flame','Virale'],['find','luc-search','Szukaj'],['saved','luc-bookmark','Zapisane'],['categories','luc-list','Kategorie']].map(function(x){
+    $('tabbarIn').innerHTML=[['home','luc-grid','Start'],['bench','','AI Benchmarks'],['find','luc-search','Szukaj'],['saved','luc-bookmark','Zapisane'],['categories','luc-list','Kategorie']].map(function(x){
+      if(x[0]==='bench')return '<a class="tab-bench" href="/aibenchmarks/" aria-label="AI Benchmarks — porównaj modele i ceny"><svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 16v-5m6 5V7m6 9V3"/></svg><span>AI Benchmarks</span></a>';
       return '<button type="button" data-mobile="'+x[0]+'"'+(x[0]==='categories'?' aria-haspopup="dialog" aria-controls="categorySheet"':' aria-pressed="false"')+'>'+ico(x[1])+'<span>'+x[2]+'</span></button>';
     }).join('');
   }
@@ -1892,10 +2013,11 @@ function render(){
   var per=window.innerWidth<760?15:20;
   var shown=list.slice(0,PAGE*per);
   var html=intro+(hotOnly?ranges:''),lastDay='',idx=0;
-  var featN=(home&&PAGE===1&&list.length>3)?3:0;
-  if(featN)html+=topThree(list.slice(0,featN));
 
-  shown.slice(featN).forEach(function(n){
+  var featPicks=[];
+  if(home&&PAGE===1&&shown.length>3){featPicks=topPicks(shown,3);html+=topThree(featPicks);}
+  shown.forEach(function(n){
+    if(featPicks.indexOf(n)>=0)return;
     idx++;
     if(home&&idx===4)html+=inlinePromo('aiep');
     if(home&&idx===10)html+=inlinePromo('ad');
@@ -1940,6 +2062,16 @@ function inlinePromo(kind){
     +'<strong>'+(own?'Rozwijaj biznes z AI':'Miejsce dla Twojej marki')+'</strong>'
     +'<span>'+(own?'Kursy, szkolenia i wdrożenia AI w praktyce.':'Baner lub wpis sponsorowany na portalu o AI.')+'</span>'
     +'<b>'+(own?'Sprawdź ofertę':'Zarezerwuj miejsce')+' →</b></span></a></aside>';
+}
+/* Trzy tematy na górze: wśród najnowszych wybieramy najciekawsze (gorące, z grafiką, duże marki),
+   a nie tylko pierwsze z brzegu. Reszta listy zostaje bez zmian. */
+function topPicks(list,k){
+  return list.map(function(n,i){
+    var s=(currentHot(n)?5:0)+(n.image?2:0)+(n.excerpt?1:0)
+      +(/OpenAI|Anthropic|Google|DeepMind|Nvidia|Meta|Apple|Microsoft|Claude|GPT|Gemini|Grok|DeepSeek/i.test(String(n.title||''))?1.5:0)
+      +Math.max(0,14-i)*1.2;
+    return {n:n,s:s};
+  }).sort(function(a,b){return b.s-a.s;}).slice(0,k).map(function(o){return o.n;});
 }
 function topThree(picks){
   if(!picks||picks.length<2)return '';
