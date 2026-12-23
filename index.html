@@ -988,8 +988,57 @@ html[data-theme="dark"] .feat .p-title:hover{color:var(--n-acc)}
 /* drobne korekty */
 .feat .p-meta .cat-tag .icon{display:none}
 .feat .p-meta .cat-tag b{letter-spacing:.06em}
+
+/* ---------- v9: szyny pełnym przepływem + slot reklamowy ---------- */
+@media(min-width:1100px){
+  main{grid-template-columns:224px minmax(0,1fr) 300px!important}
+  .rail-right{position:static!important;max-height:none!important;overflow:visible!important;padding-right:0!important}
+  .catnav{top:104px;max-height:calc(100vh - 120px)}
+}
+#extras{display:flex;flex-direction:column;gap:14px}
+
+.adf{margin:0;display:flex;flex-direction:column;gap:8px}
+.adf-cap,.adslot-top{display:flex;align-items:center;justify-content:space-between;gap:8px;
+  font:600 9.5px/1 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--n-mut);padding:2px 2px 0}
+.adf-cap span,.adslot-top span{display:inline-flex;align-items:center;height:20px;padding:0 7px;border-radius:5px;
+  background:var(--n-soft);border:1px solid var(--n-line);color:var(--n-mut);letter-spacing:.1em;font-size:9px}
+.adf .side-card{transition:border-color .2s,box-shadow .2s,transform .2s}
+.adf:hover .side-card{border-color:color-mix(in srgb,var(--n-acc) 60%,var(--n-line))!important;box-shadow:0 16px 34px -22px rgba(0,0,0,.7);transform:translateY(-1px)}
+.adf .side-cap{display:block;padding:9px 6px 4px;font:600 9.5px/1.4 var(--font-mono);letter-spacing:.06em;text-align:center;color:var(--n-mut)}
+.adf .side-card{position:relative}
+.adf .side-card::after{content:'→';position:absolute;right:14px;bottom:40px;width:30px;height:30px;border-radius:50%;
+  display:grid;place-items:center;background:var(--n-acc);color:var(--n-acc-ink);font:700 15px/1 var(--font-body);
+  opacity:0;transform:translateY(4px);transition:opacity .2s,transform .2s}
+.adf:hover .side-card::after{opacity:1;transform:none}
+
+.adslot{display:flex;flex-direction:column;gap:8px;padding:16px 16px 14px;border-radius:16px;
+  border:1px dashed color-mix(in srgb,var(--n-acc) 55%,var(--n-line))!important;
+  background:linear-gradient(180deg,color-mix(in srgb,var(--n-acc) 7%,var(--n-card)),var(--n-card) 62%);
+  box-shadow:none}
+.adslot-top em{font-style:normal;letter-spacing:.08em}
+.adslot strong{display:block;font:700 19px/1.2 var(--font-display);letter-spacing:-.02em;color:var(--n-ink)}
+.adslot p{margin:0;font:400 13.5px/1.5 var(--font-body);color:var(--n-mut)}
+.adslot p b{color:var(--n-ink);font-weight:600}
+.adslot-facts{list-style:none;margin:2px 0 4px;padding:0;display:flex;flex-direction:column;gap:4px}
+.adslot-facts li{font:500 12px/1.4 var(--font-mono);letter-spacing:.01em;color:var(--n-mut);display:flex;gap:7px;align-items:center}
+.adslot-facts li::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--n-acc);flex:none}
+.adslot-cta{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 14px;margin-top:2px;
+  border-radius:11px;background:var(--n-acc);color:var(--n-acc-ink);font:700 13.5px/1 var(--font-body);text-decoration:none;
+  transition:filter .2s}
+.adslot-cta:hover{filter:brightness(1.05)}
+
+@media(max-width:1099px){
+  #extras2{margin-top:14px}
+  .adslot{margin-top:14px}
+  .adf{margin-top:14px}
+}
+
+.adslot-box{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;height:92px;border-radius:10px;
+  background:var(--n-soft);border:1px solid var(--n-line);color:var(--n-mut);letter-spacing:.06em}
+.adslot-box span{font:700 12px/1 var(--font-mono);color:var(--n-ink)}
+.adslot-box em{font:500 10.5px/1 var(--font-mono);font-style:normal;color:var(--n-mut);text-transform:uppercase;letter-spacing:.12em}
 </style>
-</head></head>
+</head></head></head></head></head>
 <body>
 
 <!-- TICKER — Bloomberg-style running headlines -->
@@ -1036,10 +1085,13 @@ html[data-theme="dark"] .feat .p-title:hover{color:var(--n-acc)}
 <main>
   <aside class="rail-left" aria-label="Kanały i promocje">
     <nav class="catnav" id="sideCats" aria-label="Kanały tematyczne"></nav>
+    <figure class="adf adf-aiep">
+    <figcaption class="adf-cap"><span>REKLAMA</span><em>Nasi partnerzy</em></figcaption>
     <a class="side-card" href="https://aievolutionpolska.pl" target="_blank" rel="noopener" aria-label="AI Evolution Polska — kursy, szkolenia, wdrożenia AI">
       <img src="/images/panel-aiep.webp" alt="AI Evolution Polska — Sztuczna inteligencja w praktyce. Kursy, szkolenia, wdrożenia AI. Rozwijaj się z AI z nami — aievolutionpolska.pl" width="941" height="1672" loading="lazy" decoding="async">
       <span class="side-cap">AI EVOLUTION POLSKA · aievolutionpolska.pl</span>
     </a>
+    </figure>
   </aside>
   <div class="col-center">
     <div class="statusbar" id="metaLine"><span>ładowanie depesz…</span></div>
@@ -1056,11 +1108,22 @@ html[data-theme="dark"] .feat .p-title:hover{color:var(--n-acc)}
       <ol class="bw-list" id="benchWidget"><li class="bw-empty">Ładowanie rankingu…</li></ol>
       <a class="bw-link" href="/aibenchmarks/">Porównaj modele i ceny →</a>
     </section>
+    <aside class="adslot" aria-label="Miejsce na reklamę">
+      <div class="adslot-top"><span>REKLAMA</span><em>wolny termin</em></div>
+      <strong>Miejsce dla Twojej marki</strong>
+      <p>Baner <b>300 × 250</b> lub <b>300 × 600</b>, albo wpis sponsorowany w feedzie.</p>
+      <div class="adslot-box" aria-hidden="true"><span>300 × 250</span><em>Twój baner</em></div>
+      <ul class="adslot-facts"><li>ok. 1 000 depesz w bazie</li><li>nowe wydanie codziennie</li></ul>
+      <a class="adslot-cta" href="mailto:kontakt@aievolutionpolska.pl?subject=Reklama%20na%20AI%20Evolution%20News">Zarezerwuj termin →</a>
+    </aside>
     <div id="extras"></div>
+    <figure class="adf adf-kontakt">
+    <figcaption class="adf-cap"><span>REKLAMA</span><em>Ogłoszenie</em></figcaption>
     <a class="side-card" href="mailto:kontakt@aievolutionpolska.pl?subject=Reklama%20na%20AI%20Evolution%20News" aria-label="Twoja reklama tutaj — skontaktuj się z nami">
       <img src="/images/panel-kontakt.webp" alt="Twoja reklama tutaj! Dotrzyj do społeczności, która napędza przyszłość. Skontaktuj się: kontakt@aievolutionpolska.pl" width="941" height="1672" loading="lazy" decoding="async">
       <span class="side-cap">REKLAMA · kontakt@aievolutionpolska.pl</span>
     </a>
+    </figure>
   </aside>
 </main>
 
