@@ -716,11 +716,13 @@ html[data-theme="dark"]{
   --n-ink:#EDF0F3;--n-mut:#9AA4AF;--n-shadow:0 1px 2px rgba(0,0,0,.45),0 18px 40px -26px rgba(0,0,0,.85);
   --n-acc:#F7C13B;
 }
-html{overflow:auto!important}
+/* Jeden kontener przewijania: okno. overflow:auto na html i body psuł sticky i dotyk. */
+html{overflow:visible!important;height:auto!important}
 body{background:
   radial-gradient(1100px 420px at 50% -180px,color-mix(in srgb,var(--n-acc) 9%,transparent),transparent 72%),
   var(--n-bg)!important;
-  padding-top:144px!important;padding-bottom:0!important;height:auto!important;overflow-y:auto!important}
+  padding-top:144px!important;padding-bottom:0!important;height:auto!important}
+body:not(.legal-open){overflow-x:clip!important;overflow-y:visible!important}
 
 /* ---------- HEADER ---------- */
 .ticker{height:32px}
@@ -764,7 +766,7 @@ main{display:block;max-width:1440px;margin:0 auto;padding:0 24px 48px;height:aut
   .rail-left,.rail-right{display:flex;flex-direction:column;gap:14px}
   .rail-left{grid-column:1;grid-row:1;align-self:start;min-width:0}
   .col-center{grid-column:2;grid-row:1;min-width:0}
-  .rail-right{grid-column:3;grid-row:1;position:sticky;top:112px;max-height:calc(100vh - 126px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:var(--n-line) transparent;padding-right:2px}
+  .rail-right{grid-column:3;grid-row:1;min-width:0}
   .rail-left .side-card,.rail-right .side-card{display:flex;width:100%;max-width:none;margin:0;position:static;background:var(--n-card);border:1px solid var(--n-line2);border-radius:16px;padding:8px;box-shadow:var(--n-shadow)}
   .side-card img{border-radius:10px;border:0;box-shadow:none}
   .termfoot{position:static!important;height:auto!important;overflow:visible!important}
@@ -774,7 +776,6 @@ main{display:block;max-width:1440px;margin:0 auto;padding:0 24px 48px;height:aut
   #extras{display:flex!important;flex-direction:column;gap:14px}
   #extras .panel{margin-top:0}
   .statusbar{padding:0 2px 12px}
-  #feed .day{top:96px}
 }
 .col-center>.statusbar{padding:14px 2px 6px}
 #feed{background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:0!important;
@@ -787,7 +788,7 @@ main{display:block;max-width:1440px;margin:0 auto;padding:0 24px 48px;height:aut
 .catnav{display:none}
 @media(min-width:1100px){
   .catnav{display:flex;flex-direction:column;background:var(--n-card);border:1px solid var(--n-line2);border-radius:16px;
-    padding:8px 8px 10px;box-shadow:var(--n-shadow);position:sticky;top:112px;max-height:calc(100vh - 128px);overflow-y:auto;scrollbar-width:none}
+    padding:8px 8px 10px;box-shadow:var(--n-shadow);overflow-y:auto;scrollbar-width:none}
   .catnav::-webkit-scrollbar{display:none}
 }
 .catnav h2{font:700 10px/1 var(--font-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--n-mut);padding:10px 10px 8px;display:flex;justify-content:space-between;align-items:center}
@@ -807,13 +808,18 @@ main{display:block;max-width:1440px;margin:0 auto;padding:0 24px 48px;height:aut
 /* ---------- HERO: TRZY TEMATY DNIA (dzieci #feed, bez wrappera) ---------- */
 #feed{display:grid!important;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);column-gap:14px;row-gap:10px;align-items:stretch}
 #feed>*{grid-column:1/-1;min-width:0}
-#feed>.feat-lead{grid-column:1;grid-row:span 2}
-#feed>.feat-side{grid-column:2}
+@media(min-width:1100px){
+  #feed>.feat-lead:not(.open){grid-column:1;grid-row:span 2}
+  #feed>.feat-side:not(.open){grid-column:2}
+}
 #feed>.post{margin-bottom:0!important}
 .feat{overflow:hidden;border-radius:18px!important;border:1px solid var(--n-line)!important;background:var(--n-card)!important;box-shadow:var(--n-shadow)!important}
 .feat::before{display:none}
 .feat-lead{display:flex;flex-direction:column}
-.feat .post-head{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:0;width:100%;height:100%;background:transparent!important}
+.feat.open{display:block}
+.feat.open .post-head{height:auto}
+.feat.open .feat-media{max-height:420px}
+.feat .post-head{display:flex;flex-direction:column;align-items:stretch;gap:0!important;padding:0!important;width:100%;height:100%;background:transparent!important}
 .feat-lead .post-head{flex:1 1 auto}
 .feat-media{display:block;position:relative;overflow:hidden;background:var(--n-soft)}
 .feat-lead .feat-media{flex:1 1 auto;min-height:250px}
@@ -824,7 +830,7 @@ main{display:block;max-width:1440px;margin:0 auto;padding:0 24px 48px;height:aut
 .feat .p-body{min-width:0}
 .feat .p-title{display:block;font-family:var(--font-display);font-weight:700;letter-spacing:-.02em;color:var(--n-ink);
   text-decoration:none;overflow-wrap:break-word;word-break:normal}
-.feat-lead .p-title{font-size:clamp(23px,2.35vw,32px);line-height:1.12}
+.feat-lead .p-title{font-size:clamp(23px,2vw,29px)!important;line-height:1.14!important}
 .feat .p-title:hover{text-decoration:none}
 html[data-theme="light"] .feat .p-title:hover{color:var(--n-acc-ink)}
 html[data-theme="dark"] .feat .p-title:hover{color:var(--n-acc)}
@@ -838,8 +844,8 @@ html[data-theme="dark"] .feat .p-title:hover{color:var(--n-acc)}
 .feat-side{display:flex}
 .feat-side .post-head{flex:1 1 auto;flex-direction:row;align-items:stretch}
 .feat-side .feat-media{flex:0 0 42%;width:42%}
-.feat-side .p-body{padding:14px 16px 14px 0;justify-content:center}
-.feat-side .p-title{font-size:16.5px;line-height:1.26;font-weight:650}
+.feat-side .p-body{padding:14px 14px 14px 16px;justify-content:center}
+.feat-side .p-title{font-size:16.5px!important;line-height:1.26!important}
 .feat-side .p-excerpt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13px;line-height:1.45}
 @media(max-width:1099px){
   #feed{grid-template-columns:1fr}
@@ -847,17 +853,17 @@ html[data-theme="dark"] .feat .p-title:hover{color:var(--n-acc)}
   .feat-side .post-head{flex-direction:column}
   .feat-side .feat-media{flex:none;width:100%;aspect-ratio:16/9}
   .feat-side .p-body{padding:14px 16px 16px}
-  .feat-side .p-title{font-size:17px}
+  .feat-side .p-title{font-size:18px!important}
 }
 @media(max-width:719px){
   #feed{column-gap:0;row-gap:10px}
   .feat-side .post-head{flex-direction:row}
   .feat-side .feat-media{flex:0 0 104px;width:104px;aspect-ratio:auto}
-  .feat-side .p-body{padding:13px 14px 13px 0}
+  .feat-side .p-body{padding:13px 12px 13px 14px}
   .feat-side .p-excerpt{display:none}
-  .feat-side .p-title{font-size:15.5px}
+  .feat-side .p-title{font-size:16px!important}
   .feat-lead .p-body{padding:14px 16px 16px}
-  .feat-lead .p-title{font-size:21px}
+  .feat-lead .p-title{font-size:22px!important;-webkit-line-clamp:5}
   .feat-lead .p-excerpt{font-size:14px}
 }
 
@@ -883,7 +889,7 @@ html[data-theme="dark"] .feat .p-title:hover{color:var(--n-acc)}
 .post:hover .p-right .act,.post:focus-within .p-right .act,.post.open .p-right .act{opacity:1}
 .p-right .act:hover{background:var(--n-soft);color:var(--n-ink)}
 .p-right .act.on{background:var(--n-acc);color:var(--n-acc-ink)}
-#feed .day{top:96px;background:transparent;box-shadow:none;padding:15px 2px 9px;margin:0;gap:10px;
+#feed .day{position:static;background:transparent;box-shadow:none;padding:15px 2px 9px;margin:0;gap:10px;
   font:700 10.5px/1 var(--font-mono);letter-spacing:.16em;color:var(--n-mut);backdrop-filter:none}
 #feed .day>b:first-child{background:var(--n-acc);color:var(--n-acc-ink);border:0;border-radius:6px;padding:6px 10px;font-size:10px;box-shadow:none}
 #feed .day::after{height:1px;opacity:1;background:linear-gradient(90deg,var(--n-line),transparent)}
@@ -972,7 +978,7 @@ html[data-theme="dark"] .feat .p-title:hover{color:var(--n-acc)}
   #feed .p-excerpt{-webkit-line-clamp:2;font-size:13.5px;margin-top:5px}
   .p-meta{font-size:10.5px!important}
   .p-meta .src{display:none}
-  #feed .day{top:128px;padding:12px 2px 8px}
+  #feed .day{padding:12px 2px 8px}
   .panel{padding:14px 14px 6px!important}
   .hero{margin:2px 0 12px}
   main{padding:0 12px 36px}
@@ -988,54 +994,99 @@ html[data-theme="dark"] .feat .p-title:hover{color:var(--n-acc)}
 .feat .p-meta .cat-tag .icon{display:none}
 .feat .p-meta .cat-tag b{letter-spacing:.06em}
 
-/* ---------- v9: szyny pełnym przepływem + slot reklamowy ---------- */
+/* ---------- v10: szyny stoją na ekranie, promocje także w feedzie ---------- */
 @media(min-width:1100px){
   main{grid-template-columns:224px minmax(0,1fr) 300px!important}
-  .rail-right{position:static!important;max-height:none!important;overflow:visible!important;padding-right:0!important}
-  .catnav{top:104px;max-height:calc(100vh - 120px)}
+  .rail-left,.rail-right{position:sticky;top:112px;height:calc(100vh - 128px);height:calc(100dvh - 128px)}
+  .rail-left>*,.rail-right>*{margin:0!important}
+  .catnav{flex:0 1 auto;min-height:0}
+  .catnav>*{flex:none}
+  .cn-item{min-height:31px;padding:5px 10px;font-size:13.5px}
+  .cn-lab{padding:10px 10px 5px;margin-top:3px}
+  .catnav h2{padding:8px 10px 7px}
+  .benchcard,.adslot{flex:none}
+  .inpromo{display:none!important}
 }
-#extras{display:flex;flex-direction:column;gap:14px}
+@media(min-width:1100px) and (pointer:coarse){.cn-item{min-height:44px}}
+#extras{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:20px;align-items:start}
+#extras .panel{margin-top:0}
+#extras>.panel:nth-child(2){grid-row:span 2}
+#extras2{margin-top:14px;align-items:start}
+@media(max-width:860px){#extras,#extras2{grid-template-columns:minmax(0,1fr)}#extras>.panel:nth-child(2){grid-row:auto}}
 
-.adf{margin:0;display:flex;flex-direction:column;gap:8px}
-.adf-cap,.adslot-top{display:flex;align-items:center;justify-content:space-between;gap:8px;
-  font:600 9.5px/1 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--n-mut);padding:2px 2px 0}
-.adf-cap span,.adslot-top span{display:inline-flex;align-items:center;height:20px;padding:0 7px;border-radius:5px;
-  background:var(--n-soft);border:1px solid var(--n-line);color:var(--n-mut);letter-spacing:.1em;font-size:9px}
-.adf .side-card{transition:border-color .2s,box-shadow .2s,transform .2s}
-.adf:hover .side-card{border-color:color-mix(in srgb,var(--n-acc) 60%,var(--n-line))!important;box-shadow:0 16px 34px -22px rgba(0,0,0,.7);transform:translateY(-1px)}
-.adf .side-cap{display:block;padding:9px 6px 4px;font:600 9.5px/1.4 var(--font-mono);letter-spacing:.06em;text-align:center;color:var(--n-mut)}
-.adf .side-card{position:relative}
-.adf .side-card::after{content:'→';position:absolute;right:14px;bottom:40px;width:30px;height:30px;border-radius:50%;
-  display:grid;place-items:center;background:var(--n-acc);color:var(--n-acc-ink);font:700 15px/1 var(--font-body);
-  opacity:0;transform:translateY(4px);transition:opacity .2s,transform .2s}
-.adf:hover .side-card::after{opacity:1;transform:none}
+/* własny baner: cała grafika zawsze widoczna, skaluje się do wolnej wysokości */
+.adf{margin:0;display:flex;flex-direction:column;gap:8px;flex:0 1 auto;min-height:0}
+.adf-cap,.adslot-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex:none;
+  font:600 11px/1.2 var(--font-body);color:var(--n-mut)}
+.adf-cap{padding:0 2px}
+.adf-cap span,.adslot-top span{font-weight:700;color:var(--n-ink)}
+.adf-cap em,.adslot-top em{font-style:normal}
+.adf .side-card{flex:0 1 auto;min-height:0;align-items:center;transition:border-color .2s}
+.adf .side-card img{width:auto;height:auto;max-width:100%;min-height:0;flex:0 1 auto;object-fit:contain}
+.adf .side-card:hover{border-color:var(--n-acc)!important}
+.adf .side-card:hover img{transform:none;box-shadow:none}
+.adf .side-cap{display:none}
 
-.adslot{display:flex;flex-direction:column;gap:8px;padding:16px 16px 14px;border-radius:16px;
-  border:1px dashed color-mix(in srgb,var(--n-acc) 55%,var(--n-line))!important;
-  background:linear-gradient(180deg,color-mix(in srgb,var(--n-acc) 7%,var(--n-card)),var(--n-card) 62%);
-  box-shadow:none}
-.adslot-top em{font-style:normal;letter-spacing:.08em}
-.adslot strong{display:block;font:700 19px/1.2 var(--font-display);letter-spacing:-.02em;color:var(--n-ink)}
-.adslot p{margin:0;font:400 13.5px/1.5 var(--font-body);color:var(--n-mut)}
-.adslot p b{color:var(--n-ink);font-weight:600}
-.adslot-facts{list-style:none;margin:2px 0 4px;padding:0;display:flex;flex-direction:column;gap:4px}
-.adslot-facts li{font:500 12px/1.4 var(--font-mono);letter-spacing:.01em;color:var(--n-mut);display:flex;gap:7px;align-items:center}
-.adslot-facts li::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--n-acc);flex:none}
-.adslot-cta{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 14px;margin-top:2px;
-  border-radius:11px;background:var(--n-acc);color:var(--n-acc-ink);font:700 13.5px/1 var(--font-body);text-decoration:none;
-  transition:filter .2s}
+.adslot{display:flex;flex-direction:column;gap:8px;padding:12px;border-radius:16px;
+  border:1px dashed color-mix(in srgb,var(--n-acc) 60%,var(--n-line));background:var(--n-card)}
+.adslot strong{font:700 15px/1.2 var(--font-display);letter-spacing:-.01em;color:var(--n-ink)}
+.adslot-cta{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;
+  background:var(--n-acc);color:var(--n-acc-ink);font:700 13.5px/1 var(--font-body);text-decoration:none}
 .adslot-cta:hover{filter:brightness(1.05)}
 
-@media(max-width:1099px){
-  #extras2{margin-top:14px}
-  .adslot{margin-top:14px}
-  .adf{margin-top:14px}
+.inpromo a{display:flex;align-items:stretch;gap:16px;padding:12px;border-radius:15px;text-decoration:none;
+  background:var(--n-card);border:1px solid color-mix(in srgb,var(--n-acc) 45%,var(--n-line))}
+.inpromo img{width:112px;height:auto;aspect-ratio:941/1672;object-fit:contain;border-radius:9px;flex:none}
+.ip-txt{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:8px;min-width:0;
+  font:400 14.5px/1.45 var(--font-body);color:var(--n-mut)}
+.ip-txt em{font:600 12px/1.2 var(--font-body);color:var(--n-mut)}
+.ip-txt strong{font:700 20px/1.18 var(--font-display);letter-spacing:-.02em;color:var(--n-ink)}
+.ip-txt b{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;margin-top:2px;border-radius:10px;
+  background:var(--n-acc);color:var(--n-acc-ink);font:700 14px/1 var(--font-body)}
+
+/* wejście do porównywarki poza desktopem: podpisany pasek zamiast samej ikony */
+@media(max-width:1079px){
+  #models-slot:not(:empty){display:block;width:auto;max-width:1440px;margin:0 auto;padding:12px 24px}
+  #models-slot::before,#models-slot::after{display:none!important}
+  #models-slot .model-door{display:flex;width:100%;min-width:0;min-height:48px!important;margin:0!important;padding:0 16px!important;
+    border-radius:12px!important;justify-content:flex-start;gap:10px!important;font-size:15px!important;box-shadow:none}
+  #models-slot .model-door::before{content:none}
+  #models-slot .model-door svg:first-child{display:block}
+  #models-slot .model-door::after{display:block;content:'Porównaj modele →';margin-left:auto;font-size:13px;font-weight:600;opacity:1}
+}
+@media(max-width:719px){
+  .ticker{height:28px}
+  #models-slot:not(:empty){padding:10px 12px}
+  .mast-tools button{min-width:44px;height:44px}
+}
+@media(max-width:720px){
+  body{padding-bottom:calc(56px + env(safe-area-inset-bottom))!important}
 }
 
-.adslot-box{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;height:92px;border-radius:10px;
-  background:var(--n-soft);border:1px solid var(--n-line);color:var(--n-mut);letter-spacing:.06em}
-.adslot-box span{font:700 12px/1 var(--font-mono);color:var(--n-ink)}
-.adslot-box em{font:500 10.5px/1 var(--font-mono);font-style:normal;color:var(--n-mut);text-transform:uppercase;letter-spacing:.12em}
+/* węższe laptopy: więcej miejsca dla wiadomości, hero jedno pod drugim */
+@media(min-width:1100px) and (max-width:1279px){
+  main{grid-template-columns:200px minmax(0,1fr) 248px!important;gap:18px}
+  #feed>.feat-lead:not(.open),#feed>.feat-side:not(.open){grid-column:1/-1;grid-row:auto}
+  .feat-lead .feat-media{aspect-ratio:16/9;min-height:0;flex:none}
+  .feat-side .feat-media{flex-basis:34%;width:34%}
+}
+/* niskie ekrany: ranking zwięźlej, żeby baner pozostał duży */
+@media(min-width:1100px) and (max-height:840px){
+  .bw-sub,.bw-meta{display:none}
+  .bw-list li{padding:7px 0}
+  .bw-link{margin-top:2px}
+}
+html .tabbar,html[data-theme="light"] .tabbar{background:var(--n-card);-webkit-backdrop-filter:none;backdrop-filter:none}
+
+/* niski laptop: cała lista kanałów mieści się nad reklamą */
+@media(min-width:1100px) and (max-height:840px) and (pointer:fine){
+  .cn-item{min-height:25px;padding:2px 10px;font-size:13px}
+  .cn-lab{padding:5px 10px 2px;margin-top:0}
+  .catnav h2{padding:4px 10px}
+  .adslot{padding:10px;gap:6px}
+  .adslot strong{display:none}
+}
+html .masthead,html[data-theme="light"] .masthead,html .pages,html[data-theme="light"] .pages{background:var(--n-bg);-webkit-backdrop-filter:none;backdrop-filter:none}
 </style>
 </head></head></head></head></head></head>
 <body>
@@ -1084,20 +1135,19 @@ html[data-theme="dark"] .feat .p-title:hover{color:var(--n-acc)}
 <main>
   <aside class="rail-left" aria-label="Kanały i promocje">
     <nav class="catnav" id="sideCats" aria-label="Kanały tematyczne"></nav>
-    <figure class="adf adf-aiep">
-    <figcaption class="adf-cap"><span>REKLAMA</span><em>Nasi partnerzy</em></figcaption>
-    <a class="side-card" href="https://aievolutionpolska.pl" target="_blank" rel="noopener" aria-label="AI Evolution Polska — kursy, szkolenia, wdrożenia AI">
-      <img src="/images/panel-aiep.webp" alt="AI Evolution Polska — Sztuczna inteligencja w praktyce. Kursy, szkolenia, wdrożenia AI. Rozwijaj się z AI z nami — aievolutionpolska.pl" width="941" height="1672" loading="lazy" decoding="async">
-      <span class="side-cap">AI EVOLUTION POLSKA · aievolutionpolska.pl</span>
-    </a>
-    </figure>
+    <section class="adslot" aria-label="Miejsce na reklamę">
+      <div class="adslot-top"><span>Reklama</span><em>wolne miejsce</em></div>
+      <strong>Miejsce dla Twojej marki</strong>
+      <a class="adslot-cta" href="mailto:kontakt@aievolutionpolska.pl?subject=Reklama%20na%20AI%20Evolution%20News">Zarezerwuj →</a>
+    </section>
   </aside>
   <div class="col-center">
     <div class="statusbar" id="metaLine"><span>ładowanie depesz…</span></div>
     <div id="feed">
     <div class="day skel-day"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="day skel-day"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div>
   </div>
-  <div id="extras2"></div>
+  <div id="extras"></div>
+    <div id="extras2"></div>
     <noscript id="seo-fallback"><!--SEO:NOSCRIPT--><div class="seo-fallback"><h2>Najnowsze depesze</h2><ul><li><a href="/news/1043-robot-zlozyl-koszulke-w-18-z-20-prob-obie-porazki-mialy-cos-wspolnego/">Robot złożył koszulkę w 18 z 20 prób. Obie porażki miały coś wspólnego</a></li><li><a href="/news/1042-openai-pokazalo-jak-z-animacji-critterz-powstala-gra/">OpenAI pokazało, jak z animacji CRITTERZ powstała gra</a></li><li><a href="/news/1041-google-w-indiach-zamienia-link-do-przepisu-w-koszyk-zakupow/">Google w Indiach zamienia link do przepisu w koszyk zakupów</a></li><li><a href="/news/1040-alarm-soia-juz-do-pobrania-przy-najpilniejszym-ostrzezeniu-telefon-wlaczy-latarke/">ALARM.SOiA już do pobrania. Przy najpilniejszym ostrzeżeniu telefon włączy latarkę</a></li><li><a href="/news/1039-chatgpt-dla-instytucji-finansowych-filtruje-spolki-i-wskazuje-zrodla-wzrostu-przychodow/">ChatGPT dla instytucji finansowych filtruje spółki i wskazuje źródła wzrostu przychodów</a></li><li><a href="/news/1032-claude-opus-5-6-i-sonnet-5-6-w-swieta-claude-code-zuzywa-limit-dwa-razy-wolniej/">Claude Opus 5.6 i Sonnet 5.6: w święta Claude Code zużywa limit dwa razy wolniej</a></li><li><a href="/news/1031-claude-opus-5-6-i-sonnet-5-6-juz-w-aws-na-liscie-profili-bedrock-brakuje-ue/">Claude Opus 5.6 i Sonnet 5.6 już w AWS. Na liście profili Bedrock brakuje UE</a></li><li><a href="/news/1030-jak-chronic-ludzi-przed-deepfakeami-do-konca-stycznia-mozna-zorganizowac-lokalna-narade/">Jak chronić ludzi przed deepfake’ami? Do końca stycznia można zorganizować lokalną naradę</a></li><li><a href="/news/1029-claude-zaprojektuje-przedmiot-do-druku-3d-sonnet-5-6-jest-domyslnym-modelem-na-darmowych-k/">Claude zaprojektuje przedmiot do druku 3D. Sonnet 5.6 jest domyślnym modelem na darmowych kontach</a></li><li><a href="/news/1035-santa-mouse-na-tiktoku-z-zapowiedzi-czytania-bajki-powstal-swiateczny-remiks/">„Santa Mouse” na TikToku. Z zapowiedzi czytania bajki powstał świąteczny remiks</a></li><li><a href="/news/1034-sniezka-za-przejazd-i-ciastko-pod-gora-kremu-dwa-rodzinne-zarty-w-pierwszej-piatce-scrolls/">Śnieżka za przejazd i ciastko pod górą kremu. Dwa rodzinne żarty w pierwszej piątce ScrollSonar</a></li><li><a href="/news/1028-zus-wydal-ponad-1-7-mln-zaswiadczen-do-przeliczenia-stazu-pracy/">ZUS wydał ponad 1,7 mln zaświadczeń do przeliczenia stażu pracy</a></li><li><a href="/news/1027-martin-casado-dal-agentowi-ai-budzet-20-tys-dolarow-na-wyposazenie-domu/">Martin Casado dał agentowi AI budżet 20 tys. dolarów na wyposażenie domu</a></li><li><a href="/news/1026-szef-kodiak-ai-o-dostawach-dla-ikea-bez-kierowcy-najtrudniej-bylo-wykazac-bezpieczenstwo/">Szef Kodiak AI o dostawach dla IKEA bez kierowcy: najtrudniej było wykazać bezpieczeństwo</a></li><li><a href="/news/1025-qwen4-w-agencie-pi-mniej-tokenow-przy-tym-samym-wyniku-w-tescie-napraw-kodu/">Qwen4 w agencie Pi: mniej tokenów przy tym samym wyniku w teście napraw kodu</a></li><li><a href="/news/1024-jedna-osoba-zginela-w-strzelaninie-po-demonstracji-hezbollahu-w-bejrucie/">Jedna osoba zginęła w strzelaninie po demonstracji Hezbollahu w Bejrucie</a></li><li><a href="/news/1023-nikkei-zyskuje-1-5-proc-przed-tygodniem-waznych-danych-o-inflacji-w-usa/">Nikkei zyskuje 1,5 proc. przed tygodniem ważnych danych o inflacji w USA</a></li><li><a href="/news/1022-polska-ponownie-otworzyla-ambasade-w-damaszku-po-14-latach-przerwy/">Polska ponownie otworzyła ambasadę w Damaszku po 14 latach przerwy</a></li><li><a href="/news/1021-spacex-przerywa-tankowanie-starshipa-kolejna-proba-startu-w-poniedzialek/">SpaceX przerywa tankowanie Starshipa. Kolejna próba startu w poniedziałek</a></li><li><a href="/news/1020-leon-xiv-apeluje-o-przestrzeganie-trzech-swiatecznych-rozejmow-w-ukrainie/">Leon XIV apeluje o przestrzeganie trzech świątecznych rozejmów w Ukrainie</a></li><li><a href="/news/1036-in-this-town-na-tiktoku-cale-krolestwo-musi-uwazac-zeby-nie-obudzic-olbrzymki/">„In This Town”: na TikToku całe królestwo musi uważać, żeby nie obudzić olbrzymki</a></li><li><a href="/news/1019-chatgpt-for-marketing-jak-zamienic-pytania-klientow-w-kampanie-malej-firmy/">ChatGPT for Marketing: jak zamienić pytania klientów w kampanię małej firmy</a></li><li><a href="/news/1018-sejm-uchwalil-ustawe-o-cyfrowym-portfelu-co-pokazesz-zamiast-calego-dowodu/">Sejm uchwalił ustawę o cyfrowym portfelu. Co pokażesz zamiast całego dowodu?</a></li><li><a href="/news/1017-github-copilot-wycofal-dwa-modele-co-wybrac-zamiast-kimi-k3-i-mai-code-1-1-flash/">GitHub Copilot wycofał dwa modele. Co wybrać zamiast Kimi K3 i MAI-Code-1.1-Flash?</a></li><li><a href="/news/1016-imgw-ostrzega-przed-mgla-na-polnocy-polski-do-godziny-10-w-niedziele/">IMGW ostrzega przed mgłą na północy Polski do godziny 10 w niedzielę</a></li><li><a href="/news/1015-psl-i-polska-2050-zapowiadaja-styczniowe-porozumienie-o-wspolnych-projektach-ustaw/">PSL i Polska 2050 zapowiadają styczniowe porozumienie o wspólnych projektach ustaw</a></li><li><a href="/news/1014-zderzenia-powstajacych-planet-moga-uzupelniac-pierscien-pylu-wokol-pds-70/">Zderzenia powstających planet mogą uzupełniać pierścień pyłu wokół PDS 70</a></li><li><a href="/news/1013-w-symulacji-dwuwarstwowego-grafenu-pojawila-sie-graniczna-predkosc-wzbudzen-elektronowych/">W symulacji dwuwarstwowego grafenu pojawiła się graniczna prędkość wzbudzeń elektronowych</a></li><li><a href="/news/1012-obserwacje-zacmienia-wskazuja-ze-fale-dzwiekowe-pomagaja-rozpedzac-wiatr-sloneczny/">Obserwacje zaćmienia wskazują, że fale dźwiękowe pomagają rozpędzać wiatr słoneczny</a></li><li><a href="/news/1011-google-testuje-model-specializer-w-76-proc-prob-system-poprawil-wynik-modelu/">Google testuje Model Specializer. W 76 proc. prób system poprawił wynik modelu</a></li></ul><p><a href="https://aievolutionnews.live/archiwum/">Pełne archiwum depesz</a></p></div><!--/SEO:NOSCRIPT--></noscript>
   </div>
   <aside class="rail-right" aria-label="Rankingi i aktualności">
@@ -1107,20 +1157,11 @@ html[data-theme="dark"] .feat .p-title:hover{color:var(--n-acc)}
       <ol class="bw-list" id="benchWidget"><li class="bw-empty">Ładowanie rankingu…</li></ol>
       <a class="bw-link" href="/aibenchmarks/">Porównaj modele i ceny →</a>
     </section>
-    <aside class="adslot" aria-label="Miejsce na reklamę">
-      <div class="adslot-top"><span>REKLAMA</span><em>wolny termin</em></div>
-      <strong>Miejsce dla Twojej marki</strong>
-      <p>Baner <b>300 × 250</b> lub <b>300 × 600</b>, albo wpis sponsorowany w feedzie.</p>
-      <div class="adslot-box" aria-hidden="true"><span>300 × 250</span><em>Twój baner</em></div>
-      <ul class="adslot-facts"><li>ok. 1 000 depesz w bazie</li><li>nowe wydanie codziennie</li></ul>
-      <a class="adslot-cta" href="mailto:kontakt@aievolutionpolska.pl?subject=Reklama%20na%20AI%20Evolution%20News">Zarezerwuj termin →</a>
-    </aside>
-    <div id="extras"></div>
-    <figure class="adf adf-kontakt">
-    <figcaption class="adf-cap"><span>REKLAMA</span><em>Ogłoszenie</em></figcaption>
-    <a class="side-card" href="mailto:kontakt@aievolutionpolska.pl?subject=Reklama%20na%20AI%20Evolution%20News" aria-label="Twoja reklama tutaj — skontaktuj się z nami">
-      <img src="/images/panel-kontakt.webp" alt="Twoja reklama tutaj! Dotrzyj do społeczności, która napędza przyszłość. Skontaktuj się: kontakt@aievolutionpolska.pl" width="941" height="1672" loading="lazy" decoding="async">
-      <span class="side-cap">REKLAMA · kontakt@aievolutionpolska.pl</span>
+    <figure class="adf adf-aiep">
+    <figcaption class="adf-cap"><span>AI Evolution Polska</span><em>Kursy i wdrożenia</em></figcaption>
+    <a class="side-card" href="https://aievolutionpolska.pl" target="_blank" rel="noopener" aria-label="AI Evolution Polska — kursy, szkolenia, wdrożenia AI">
+      <img src="/images/panel-aiep.webp" alt="AI Evolution Polska — Sztuczna inteligencja w praktyce. Kursy, szkolenia, wdrożenia AI. Rozwijaj się z AI z nami — aievolutionpolska.pl" width="941" height="1672" loading="lazy" decoding="async">
+      <span class="side-cap">AI EVOLUTION POLSKA · aievolutionpolska.pl</span>
     </a>
     </figure>
   </aside>
@@ -1653,7 +1694,7 @@ function buildPopular(){
     var n=o.n,c=cat(n.category);
     return '<a class="pop-row" data-pop="'+n.id+'" href="#news-'+n.id+'" style="--c:'+c.color+'">'
       +'<span class="pop-rank">'+(i+1)+'</span>'
-      +'<span class="pop-t"><b>'+esc(n.title)+'</b><em>'+esc(c.label)+' · '+esc(n.source||relDays(n.date)||'AI Evolution News')+'</em></span>'
+      +'<span class="pop-t"><b>'+esc(n.title)+'</b><em>'+esc(c.label)+' · '+esc(String(n.source||'').split(/\s*·\s*/)[0].trim()||relDays(n.date)||'AI Evolution News')+'</em></span>'
       +'<span class="pop-meta">'+(currentHot(n)?'🔥 ':'')+esc(relDays(n.date))+'</span></a>';
   }).join('');
   return sectionPanel('POPULARNE','luc-flame',
@@ -1856,6 +1897,8 @@ function render(){
 
   shown.slice(featN).forEach(function(n){
     idx++;
+    if(home&&idx===4)html+=inlinePromo('aiep');
+    if(home&&idx===10)html+=inlinePromo('ad');
     if(n.date!==lastDay){lastDay=n.date;html+='<div class="day"><b>◆</b>'+dayLabel(n.date)+'</div>';}
     var cc=cat(n.category);
     html+='<article class="post" data-news="'+n.id+'" id="news-'+n.id+'" tabindex="0" style="--c:'+cc.color+'">'
@@ -1887,6 +1930,17 @@ function featureHTML(n,cls,rank){
 }
 /* Trzy tematy dnia: duży lead + dwa mniejsze. Te same wpisy są pierwszymi pozycjami feedu
    (bez duplikowania listy), więc licznik wierszy i najnowsza depesza pozostają bez zmian. */
+/* Baner i miejsce reklamowe w feedzie — widoczne tam, gdzie nie ma bocznych szyn (<1100 px) */
+function inlinePromo(kind){
+  var own=kind==='aiep';
+  return '<aside class="inpromo" aria-label="'+(own?'AI Evolution Polska':'Miejsce na reklamę')+'">'
+    +'<a href="'+(own?'https://aievolutionpolska.pl" target="_blank" rel="noopener':'mailto:kontakt@aievolutionpolska.pl?subject=Reklama%20na%20AI%20Evolution%20News')+'">'
+    +'<img src="/images/'+(own?'panel-aiep':'panel-kontakt')+'.webp" alt="" width="941" height="1672" loading="lazy" decoding="async">'
+    +'<span class="ip-txt"><em>'+(own?'AI Evolution Polska':'Reklama')+'</em>'
+    +'<strong>'+(own?'Rozwijaj biznes z AI':'Miejsce dla Twojej marki')+'</strong>'
+    +'<span>'+(own?'Kursy, szkolenia i wdrożenia AI w praktyce.':'Baner lub wpis sponsorowany na portalu o AI.')+'</span>'
+    +'<b>'+(own?'Sprawdź ofertę':'Zarezerwuj miejsce')+' →</b></span></a></aside>';
+}
 function topThree(picks){
   if(!picks||picks.length<2)return '';
   return featureHTML(picks[0],'feat-lead',1)
