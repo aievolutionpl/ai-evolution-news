@@ -1,0 +1,206 @@
+{
+  "day": "2026-12-23",
+  "coding": [
+    {
+      "name": "Claude Code",
+      "variant": "Claude Opus 5.6 (Max, Default Fallback)",
+      "logo": "logos/claude.svg",
+      "score": 59.7972770717932,
+      "price": 10.923574164270978,
+      "time": 65.22359354431417,
+      "tests": [
+        53.17808080808079,
+        68.68686868686869,
+        57.5268817204301
+      ]
+    },
+    {
+      "name": "Antigravity CLI",
+      "variant": "Gemini 4 Neon (Xhigh)",
+      "logo": "logos/gemini.svg",
+      "score": 58.8079094710547,
+      "price": 6.864887618650215,
+      "time": 30.479308728413166,
+      "tests": [
+        43.0252272727273,
+        65.6565656565657,
+        67.741935483871
+      ]
+    },
+    {
+      "name": "Codex",
+      "variant": "GPT-6.3 Astra (Max)",
+      "logo": "logos/openai.svg",
+      "score": 55.2875931356577,
+      "price": 6.19719049464992,
+      "time": 22.6715441742695,
+      "tests": [
+        44.5936363636364,
+        66.1616161616162,
+        55.1075268817204
+      ]
+    },
+    {
+      "name": "DeepSeek Harness",
+      "variant": "DeepSeek V4.1 Flash 1214 (Max)",
+      "logo": "logos/deepseek.svg",
+      "score": 48.9892345497991,
+      "price": 0.4341931151733205,
+      "time": 19.378939278990668,
+      "tests": [
+        29.4864393939394,
+        54.040404040404,
+        63.440860215053796
+      ]
+    },
+    {
+      "name": "Kimi Code CLI",
+      "variant": "Kimi K3.1 Pro (Max)",
+      "logo": "logos/kimi.svg",
+      "score": 48.638030574562805,
+      "price": 2.9446441852492624,
+      "time": 41.808818499963834,
+      "tests": [
+        22.0219444444444,
+        67.1717171717172,
+        56.720430107526894
+      ]
+    },
+    {
+      "name": "Mistral Vibe",
+      "variant": "Mistral 5 Flash (Max)",
+      "logo": "logos/mistral.svg",
+      "score": 43.0699790919952,
+      "price": 0.6653048809756505,
+      "time": 30.251225133050998,
+      "tests": [
+        24.7133585858586,
+        46.969696969697,
+        57.5268817204301
+      ]
+    },
+    {
+      "name": "Grok Build",
+      "variant": "Grok 4.7 (Xhigh)",
+      "logo": "logos/grok.svg",
+      "score": 41.6396947974367,
+      "price": 15.3499017442707,
+      "time": 36.63264487391834,
+      "tests": [
+        29.6926262626263,
+        32.3232323232323,
+        62.9032258064516
+      ]
+    }
+  ],
+  "images": [
+    {
+      "name": "GPT Image 2.6 Sunburst (max)",
+      "logo": "logos/openai.svg",
+      "score": 1265,
+      "low": 1252,
+      "high": 1278,
+      "samples": 6327,
+      "price": 0.21072
+    },
+    {
+      "name": "GPT Image 2.6 Flare (max)",
+      "logo": "logos/openai.svg",
+      "score": 1228,
+      "low": 1217,
+      "high": 1239,
+      "samples": 8230,
+      "price": 0.21072
+    },
+    {
+      "name": "GPT Image 2.5 Sunburst (max)",
+      "logo": "logos/openai.svg",
+      "score": 1227,
+      "low": 1217,
+      "high": 1237,
+      "samples": 14655,
+      "price": 0.21072
+    },
+    {
+      "name": "GPT Image 2.5 Flare (max)",
+      "logo": "logos/openai.svg",
+      "score": 1214,
+      "low": 1204,
+      "high": 1224,
+      "samples": 14046,
+      "price": 0.21072
+    },
+    {
+      "name": "Nano Banana 3",
+      "logo": "logos/gemini.svg",
+      "score": 1213,
+      "low": 1200,
+      "high": 1226,
+      "samples": 5427,
+      "price": 0.033600000000000005
+    },
+    {
+      "name": "MAI-Image-2.7",
+      "logo": "logos/microsoft.svg",
+      "score": 1206,
+      "low": 1194,
+      "high": 1218,
+      "samples": 6446,
+      "price": 0.034820000000000004
+    },
+    {
+      "name": "GPT Image 2 (high)",
+      "logo": "logos/openai.svg",
+      "score": 1199,
+      "low": 1188,
+      "high": 1210,
+      "samples": 14537,
+      "price": 0.211
+    },
+    {
+      "name": "FLUX 3.1 Image (Fast)",
+      "logo": "logos/flux.svg",
+      "score": 1185,
+      "low": 1173,
+      "high": 1197,
+      "samples": 6640,
+      "price": 0.015
+    },
+    {
+      "name": "Muse Image 2",
+      "logo": "logos/meta.svg",
+      "score": 1185,
+      "low": 1170,
+      "high": 1200,
+      "samples": 3147,
+      "price": 0.01
+    },
+    {
+      "name": "FLUX 3.1 Image (Quality)",
+      "logo": "logos/flux.svg",
+      "score": 1182,
+      "low": 1170,
+      "high": 1194,
+      "samples": 6709,
+      "price": 0.03
+    },
+    {
+      "name": "Kling Image 4.0",
+      "logo": "logos/kling.svg",
+      "score": 1177,
+      "low": 1165,
+      "high": 1189,
+      "samples": 6545,
+      "price": 0.063
+    },
+    {
+      "name": "Nano Banana 2.1",
+      "logo": "logos/gemini.svg",
+      "score": 1170,
+      "low": 1159,
+      "high": 1181,
+      "samples": 7762,
+      "price": 0.033600000000000005
+    }
+  ]
+}

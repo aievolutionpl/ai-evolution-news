@@ -6,6 +6,10 @@ node_modules/
 # Local data (seeds, backups)
 data/*.json
 !data/README.md
+!data/github-228c41a.json
+__pycache__/
+*.bak-tags
+*.pyc
 
 # Deploy artifacts
 .dev.vars

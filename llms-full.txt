@@ -1,0 +1,701 @@
+# AI Evolution News — pełna treść najnowszych depesz
+> Najnowsze wiadomości o AI, modelach, technologii, kryptowalutach, biznesie i nauce po polsku — codziennie w AI Evolution News.
+> Treści przygotowuje agent AI i mogą zawierać błędy — weryfikuj u podanych źródeł.
+
+## ChatGPT i Codex tworzą efekty dźwiękowe z opisu. Można wskazać moment, w którym mają zabrzmieć
+
+- URL: https://aievolutionnews.live/news/1044-chatgpt-i-codex-tworza-efekty-dzwiekowe-z-opisu-mozna-wskazac-moment-w-ktorym-maja-zabrzmi/
+- Data: 2026-12-24
+- Kanał: Sztuczna inteligencja
+- Źródło pierwotne: https://deploymentsafety.openai.com/sound
+
+Wyobraźmy sobie ujęcie, w którym dziecko wskakuje w kałużę. Deszcz ma cicho szumieć przez całą scenę, a głośny plusk ma być słychać dopiero wtedy, gdy kalosz dotknie wody. W jednym poleceniu można opisać oba odgłosy i zaznaczyć, kiedy mają się na siebie nałożyć.
+
+W dokumentacji z 23 grudnia OpenAI rozróżnia dwie czynności: dodawanie dźwięku do istniejącego projektu i edycję samego nagrania. Model Sound tworzy nowe klipy na podstawie tekstu. Oprócz efektów i odgłosów otoczenia potrafi wygenerować muzykę instrumentalną oraz mowę. Jeśli postać ma coś powiedzieć, najlepiej podać jej kwestię wprost. Jak zaznacza firma, bez gotowego tekstu model nie zawsze radzi sobie z generowaniem wypowiedzi.
+
+OpenAI stopniowo udostępnia funkcję na całym świecie w płatnych planach od Go wzwyż, w przeglądarce i aplikacji komputerowej. W Polsce nie oznacza to dostępu na każdym koncie już dziś. W ChatGPT trzeba otworzyć tryb Work i wybrać wyższy poziom rozumowania. Z funkcji można też korzystać w Codex, ale nie przez API.
+
+Każdy klip zawiera niesłyszalny znak wodny SynthID. OpenAI udostępnia narzędzie do jego wykrywania, ale zastrzega, że w bardzo krótkim fragmencie lub po zmiksowaniu kilku dźwięków rozpoznanie znaku może być trudniejsze.
+
+## Robot złożył koszulkę w 18 z 20 prób. Obie porażki miały coś wspólnego
+
+- URL: https://aievolutionnews.live/news/1043-robot-zlozyl-koszulke-w-18-z-20-prob-obie-porazki-mialy-cos-wspolnego/
+- Data: 2026-12-23
+- Kanał: Sztuczna inteligencja
+- Źródło pierwotne: https://huggingface.co/blog/lerobot/robot-folding
+
+Na trudniejszym poziomie robot musiał najpierw rozprostować materiał dwoma chwytakami, potem złożyć koszulkę i odłożyć ją na bok. Udało mu się to w ośmiu z dziesięciu prób. Wcześniejsza wersja modelu nie poradziła sobie z tym zadaniem ani razu, choć umiała już składać rozłożone koszulki.
+
+21 grudnia zespół LeRobot opublikował na blogu Hugging Face opis eksperymentu. Na ośmiu stanowiskach operatorzy nagrali około 131 godzin pokazów. Dla robota znaczenie miało nie tylko to, ile razy widział cały ruch. Kiedy różni operatorzy na kilka sposobów dochodzili do tego samego efektu, trudniej było mu nauczyć się jednej spójnej sekwencji.
+
+Badacze wybrali do dalszej nauki pokazy wysokiej jakości. Zachowali tę samą konstrukcję modelu i metodę treningu. W ich teście łączna skuteczność wzrosła z 40 do 90 proc. po dodatkowym treningu na wybranych przykładach.
+
+Jak szeroki był ten test? Na każdym poziomie zespół użył pięciu koszulek, a każdą z nich robot składał dwukrotnie. Nagrania oceniał po zakończeniu pracy robota. Wynik mówi więc o składaniu koszulek w laboratorium. Nie sprawdzano w ten sposób, czy robot posortuje kosz prania i dobierze skarpetki w pary. Ilustracja przedstawia zasadę działania robota, nie stanowisko badaczy.
+
+## OpenAI pokazało, jak z animacji CRITTERZ powstała gra
+
+- URL: https://aievolutionnews.live/news/1042-openai-pokazalo-jak-z-animacji-critterz-powstala-gra/
+- Data: 2026-12-23
+- Kanał: Sztuczna inteligencja
+- Źródło pierwotne: https://openai.com/index/next-generation-game-development
+
+Kiedy Skye wychodzi ze stawu, otrząsa się z wody. W filmie nie było takiego ujęcia. Twórcy gry potrzebowali jednak ruchu, po którym widz rozpozna bohaterkę nawet wtedy, gdy to gracz decyduje, dokąd pójdzie.
+
+W opisie prac z 21 grudnia OpenAI pokazuje, jak zespół wspólnie ze studiami Native Foreign i Amersia przeniósł wyspę do silnika gier Unreal Engine. Model dostał fragmenty filmu i dwuwymiarowe szkice. Na ich podstawie odtworzył wygląd postaci i rytm jej gestów, a następnie przygotował animacje do nowych sytuacji. Artyści mogli osobno poprawiać położenie brwi, powiek i ust w narzędziu Character Studio, które zespół zbudował z pomocą Codexu.
+
+W drugim projekcie twórcy zaczęli od zera. Według OpenAI sprawdzili dziesiątki prototypów i stworzyli świat, w którym gracz może rozbijać setki osobno wymodelowanych przedmiotów. Obie gry powstały w dwa tygodnie. To czas pracy zespołów nad tymi przykładami, nie prognoza dla pełnej produkcji studia.
+
+OpenAI udostępnia GPT-Ada wybranym firmom i organizacjom badawczym w programie Voyager. Do wypróbowania gry CRITTERZ nie trzeba jednak brać w nim udziału. Plik zajmuje około 1,8 GB. Ilustracja przedstawia pracę nad grą, a nie kadr z CRITTERZ.
+
+## Google w Indiach zamienia link do przepisu w koszyk zakupów
+
+- URL: https://aievolutionnews.live/news/1041-google-w-indiach-zamienia-link-do-przepisu-w-koszyk-zakupow/
+- Data: 2026-12-23
+- Kanał: Sztuczna inteligencja
+- Źródło pierwotne: https://blog.google/intl/en-in/products/bringing-connected-apps-to-ai-mode-in-search-and-the-gemini-app-in-india/
+
+Mąka i mleko już są w domu, brakuje za to mieszanki przypraw garam masala. W przykładzie Google wystarczy napisać o tym w tej samej rozmowie. Asystent zmieni zawartość koszyka bez ponownego wybierania sklepu i przepisywania listy.
+
+22 grudnia Google ogłosiło, że w Indiach zaczyna udostępniać po angielsku funkcję Connected Apps. Działa ona w trybie AI w wyszukiwarce oraz w aplikacji Gemini na Androidzie i iOS. Wśród ośmiu usług są trzy sklepy spożywcze: bigbasket, Swiggy Instamart i Zepto. W trybie AI po wpisaniu znaku @ można wybrać sklep z listy. Przy pierwszym użyciu trzeba powiązać konto w sklepie z kontem Google.
+
+Ceny w rupiach pojawiają się już w rozmowie. Po przejściu do kasy klient trafia do aplikacji lub na stronę sprzedawcy. Tam może sprawdzić wybrane produkty, ostateczne ceny i szczegóły dostawy, zanim zapłaci. Przy zakupach z filmu to dobry moment, by porównać wielkość opakowań z porcjami podanymi w przepisie.
+
+Google nie podało w tym komunikacie terminu uruchomienia zakupów w polskich sklepach. Ilustracja pokazuje pomysł na usługę, a nie ekran aplikacji.
+
+## ALARM.SOiA już do pobrania. Przy najpilniejszym ostrzeżeniu telefon włączy latarkę
+
+- URL: https://aievolutionnews.live/news/1040-alarm-soia-juz-do-pobrania-przy-najpilniejszym-ostrzezeniu-telefon-wlaczy-latarke/
+- Data: 2026-12-23
+- Kanał: Polska
+- Źródło pierwotne: https://www.gov.pl/web/rcb/nowa-aplikacja-alarmsoia-jest-juz-dostepna-do-pobrania-na-smartfony
+
+Gdy telefon leży ekranem do dołu, trudno zauważyć, że wyświetlił powiadomienie. W takiej sytuacji uwagę może zwrócić światło z drugiej strony obudowy. Ten sygnał Rządowe Centrum Bezpieczeństwa przewidziało dla ostrzeżeń o zagrożeniu życia lub zdrowia.
+
+To najwyższy z czterech poziomów pilności w aplikacji ALARM.SOiA. Ma oznaczenie P1. Oprócz latarki telefon uruchomi wtedy wibracje, a komunikat zajmie cały ekran. Na drugim końcu skali są wiadomości informacyjne oznaczone jako P4. RCB nie opisuje w komunikacie, jak dokładnie telefon zasygnalizuje dwa pośrednie poziomy.
+
+O możliwości pobrania aplikacji na smartfony RCB poinformowało 22 grudnia. Za jej pośrednictwem służby państwowe mają przekazywać oficjalne komunikaty i ostrzeżenia. Nadal można je też otrzymywać w mObywatelu.
+
+Wśród sposobów ostrzegania ludności RCB wymienia również technologię Cell Broadcast, ale zaznacza, że dopiero planuje jej wprowadzenie. Osoby, które już korzystają z ALARM.SOiA, mogą zgłaszać uwagi bezpośrednio do centrum pod adresem uwagi.alarmsoia@rcb.gov.pl.
+
+## ChatGPT dla instytucji finansowych filtruje spółki i wskazuje źródła wzrostu przychodów
+
+- URL: https://aievolutionnews.live/news/1039-chatgpt-dla-instytucji-finansowych-filtruje-spolki-i-wskazuje-zrodla-wzrostu-przychodow/
+- Data: 2026-12-23
+- Kanał: Sztuczna inteligencja
+- Źródło pierwotne: https://openai.com/index/chatgpt-financial-services-updates/
+
+Analityk szuka na przykład giełdowych producentów oprogramowania, których przychody wzrosły o ponad 10 proc. w ciągu roku i którzy mają dodatnią marżę operacyjną. Funkcja Company Screeners tworzy listę takich spółek. Kiedy analityk dopyta o przyczyny wzrostu, ChatGPT ma wskazać konkretne fragmenty sprawozdań, na których opiera odpowiedź.
+
+W aktualizacji z 22 grudnia OpenAI zmieniło też sposób przeszukiwania dokumentów. Modele opracowują ich streszczenia, zanim użytkownik zada pytanie. Firma pokazuje na hipotetycznym przykładzie, dlaczego liczy się kolejność publikacji. Z raportu rocznego wynika, że w następnym roku spółka musi spłacić 800 mln dolarów długu. Dopiero w przypisie do późniejszego raportu kwartalnego można przeczytać, że spółka refinansowała 500 mln dolarów z tej kwoty i przesunęła termin spłaty o pięć lat.
+
+Analityk może też zestawić wyniki spółki z oczekiwaniami rynku. Źródłem zbiorczych prognoz jest baza LSEG I/B/E/S. W przypadku firm prywatnych Grata Intelligence udostępnia m.in. dane o właścicielach i szacunki przychodów.
+
+OpenAI kieruje usługę do banków, firm inwestycyjnych i zarządzających aktywami. Nie podaje osobnych warunków dla Polski. Klienci ChatGPT Enterprise mogą wystąpić o dostęp u opiekuna konta, a nowe instytucje muszą skontaktować się z działem sprzedaży.
+
+## Claude Opus 5.6 i Sonnet 5.6: w święta Claude Code zużywa limit dwa razy wolniej
+
+- URL: https://aievolutionnews.live/news/1032-claude-opus-5-6-i-sonnet-5-6-w-swieta-claude-code-zuzywa-limit-dwa-razy-wolniej/
+- Data: 2026-12-22
+- Kanał: Sztuczna inteligencja
+- Źródło pierwotne: https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion
+
+Jeśli przed startem promocji pasek zużycia pokazywał 80 proc., po jej włączeniu nadal pokazywał 80 proc. Od tej chwili wypełnia się jednak dwa razy wolniej. Kto wykorzystał już cały limit, musi poczekać na jego odnowienie albo skorzystać z dodatkowego resetu.
+
+Anthropic ogłosiło promocję 21 grudnia wraz z premierą modeli Claude Opus 5.6 i Sonnet 5.6. Obejmuje ona plany Pro, Max, Ultra, Team i wybrane abonamenty Enterprise rozliczane za stanowisko. Liczy się data utworzenia konta osobistego lub organizacji: przed 21 grudnia o godz. 19:00 czasu polskiego. W przypadku konta indywidualnego sam abonament można było wykupić później.
+
+Dodatkowy reset ma węższe zasady. Abonament musiał już wtedy działać, a w zespole użytkownik musiał mieć przydzielone miejsce. Opcję można znaleźć w ustawieniach w sekcji Usage. Zeruje zużycie pięciogodzinne i tygodniowe, ale nie przesuwa kolejnego planowego odnowienia.
+
+Promocja działa w aplikacji Claude i w Claude Code do godz. 1:00 czasu polskiego 4 stycznia 2027 roku. Nie obejmuje planu Free, opłat za API ani dodatkowych kredytów. Nie dotyczy też pracy przez Amazon Bedrock.
+
+## Claude Opus 5.6 i Sonnet 5.6 już w AWS. Na liście profili Bedrock brakuje UE
+
+- URL: https://aievolutionnews.live/news/1031-claude-opus-5-6-i-sonnet-5-6-juz-w-aws-na-liscie-profili-bedrock-brakuje-ue/
+- Data: 2026-12-22
+- Kanał: Sztuczna inteligencja
+- Źródło pierwotne: https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/
+
+Załóżmy, że zespół chce ustalić, dlaczego po aktualizacji przestały działać płatności w sklepie. Opus 5.6 może pokierować analizą awarii, a modelowi Sonnet 5.6 zlecić przeszukanie kodu i uruchomienie testów. Taki podział pracy wymaga jednak sprawdzenia, gdzie wolno wysłać kod i dzienniki błędów.
+
+We wcześniejszym materiale o Claude 3D Builds opisaliśmy dostęp do nowych modeli w aplikacji Claude. W chmurze Amazona obowiązują inne zasady. W usłudze Amazon Bedrock o tym, do jakich regionów AWS może skierować żądanie, decyduje wybór profilu. Jeden profil może obejmować kilka regionów.
+
+Dla obu modeli AWS wymienia profile Global, US i AWS GovCloud (US). Dla modelu Sonnet 5.6 podaje dodatkowo Indie. Brak profilu UE w komunikacie nie oznacza zakazu korzystania z modeli przez polskie firmy. Oznacza natomiast, że sam wybór profilu Global nie gwarantuje przetwarzania wyłącznie w Unii.
+
+AWS oferuje też osobną usługę Claude Platform on AWS. Pozwala ona korzystać z interfejsów Anthropic, a logowanie i rozliczenia pozostają po stronie AWS. W dniu premiery Amazon potwierdził dostępność obu nowych modeli w tej usłudze w Ameryce Północnej.
+
+## Jak chronić ludzi przed deepfake’ami? Do końca stycznia można zorganizować lokalną naradę
+
+- URL: https://aievolutionnews.live/news/1030-jak-chronic-ludzi-przed-deepfakeami-do-konca-stycznia-mozna-zorganizowac-lokalna-narade/
+- Data: 2026-12-22
+- Kanał: Polska
+- Źródło pierwotne: https://www.gov.pl/web/cyfryzacja/ministerstwo-cyfryzacji-partnerem-ogolnopolskiej-narady-obywatelskiej-o-bezpiecznym-internecie
+
+Co powinna zrobić platforma, gdy ktoś publikuje fałszywe nagranie z głosem innej osoby? Takie pytanie można postawić na spotkaniu w szkolnej świetlicy albo w bibliotece. Ilustracja przedstawia przykładową rozmowę w bibliotece. Fundacja Stocznia udostępnia bezpłatny scenariusz i materiały dla prowadzących.
+
+21 grudnia Ministerstwo Cyfryzacji poinformowało o swoim udziale w Ogólnopolskiej Naradzie Obywatelskiej o Bezpiecznym Internecie. Projekt organizują Fundacja Stocznia i Senat. Oprócz zagrożeń związanych ze sztuczną inteligencją uczestnicy mogą poruszyć sprawy wyłudzania danych czy algorytmów, które utrudniają oderwanie się od telefonu.
+
+Lokalne spotkanie może zorganizować także osoba prywatna. Na stronie naradaointernecie.pl można znaleźć mapę narad i formularz do zgłaszania pomysłów. Termin organizacji spotkań upływa z końcem stycznia 2027 roku.
+
+Paneliści spotkają się podczas trzech weekendów w marcu, kwietniu i maju 2027 roku. Wysłuchają ekspertów i zainteresowanych stron, a na koniec zagłosują w sali obrad Senatu. Głosować będą uczestnicy panelu, nie senatorowie. Wynikiem będą zalecenia, a nie nowe przepisy.
+
+## Claude zaprojektuje przedmiot do druku 3D. Sonnet 5.6 jest domyślnym modelem na darmowych kontach
+
+- URL: https://aievolutionnews.live/news/1029-claude-zaprojektuje-przedmiot-do-druku-3d-sonnet-5-6-jest-domyslnym-modelem-na-darmowych-k/
+- Data: 2026-12-22
+- Kanał: Modele AI
+- Źródło pierwotne: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+
+Załóżmy, że projektujesz wazon na wąski parapet. Podoba ci się spiralny wzór, ale podstawa jest za szeroka. Możesz poprosić Claude’a o zwężenie podstawy bez zmiany wzoru. Zanim wyślesz projekt do drukarki, sprawdź wymiary i stabilność naczynia. Ilustracja pokazuje przykładowy projekt, a nie wynik testu redakcji.
+
+Anthropic udostępniło oba modele 21 grudnia. W aplikacji Claude na wszystkich płatnych planach można wybrać zarówno Sonnet 5.6, jak i Opus 5.6. Na bezpłatnym koncie rozmowa domyślnie zaczyna się z modelem Sonnet 5.6. Polska jest na liście obsługiwanych krajów. W komunikacie firma nie precyzuje jednak, które plany obejmują samą funkcję 3D Builds.
+
+Dla firm, które korzystają z Claude’a we własnych aplikacjach, stawki pozostały takie jak w wersjach 5.5. Anthropic rozlicza tekst w tokenach, czyli fragmentach tekstu przetwarzanych przez model. W przypadku Sonnet 5.6 milion tokenów przesłanych do modelu kosztuje 2 dolary, a milion wygenerowanych przez model – 10 dolarów. Dla Opus 5.6 stawki wynoszą odpowiednio 4 i 20 dolarów.
+
+Przed zmianą wersji w aplikacji trzeba sprawdzić jeszcze jedno ustawienie. W obu nowych modelach tryb rozumowania jest stale włączony. Jeśli aplikacja wysyła przez API polecenie wyłączenia tego trybu, zamiast odpowiedzi otrzyma błąd.
+
+## „Santa Mouse” na TikToku. Z zapowiedzi czytania bajki powstał świąteczny remiks
+
+- URL: https://aievolutionnews.live/news/1035-santa-mouse-na-tiktoku-z-zapowiedzi-czytania-bajki-powstal-swiateczny-remiks/
+- Data: 2026-12-21
+- Kanał: Virale
+- Źródło pierwotne: https://www.tiktok.com/@ashneufit/video/7720819043850112287
+
+Zamiast książki jest czerwone pudełko z napisem „Baklava”. @joeycandler trzyma je przed sobą, porusza ustami w rytm nagrania i z powagą zapowiada lekturę. W podpisie wyjaśnia, że właśnie tak brzmi teraz jego wewnętrzny monolog. Żeby rozpoznać scenę, wystarczą pierwsze słowa: „I will read the book now”.
+
+Jak przypomina Know Your Meme, 8 grudnia Melania Trump czytała dzieciom w szpitalu w Waszyngtonie książkę „Santa Mouse” Michaela Browna. W przeróbkach słychać przede wszystkim to, co powiedziała, zanim zaczęła czytać. Najpierw zapowiada lekturę, a potem wymawia tytuł.
+
+W filmie @ashneufit z 19 grudnia nie ma nawet rekwizytu udającego książkę. Przy stoliku w restauracji kobieta podnosi kieliszek. Podpis podpowiada, że właśnie tak zaczyna smakować martini. Resztę dopowiada taneczny „Santa Mouse Remix”.
+
+Jeśli chcesz nagrać własną wersję, zacznij od wyboru dźwięku. Do odegrania kwestii z pudełkiem przyda się nagranie mowy, które TikTok przypisuje agencji Associated Press. Do cięcia w rytm muzyki wybierz wersję podpisaną przez T. Kyle’a.
+
+## Śnieżka za przejazd i ciastko pod górą kremu. Dwa rodzinne żarty w pierwszej piątce ScrollSonar
+
+- URL: https://aievolutionnews.live/news/1034-sniezka-za-przejazd-i-ciastko-pod-gora-kremu-dwa-rodzinne-zarty-w-pierwszej-piatce-scrolls/
+- Data: 2026-12-21
+- Kanał: Virale
+- Źródło pierwotne: https://www.youtube.com/shorts/Y5VD52SokDU
+
+Ile kosztuje przejazd samochodem ze śniegu? Na kanale Mia’s Family dziewczynka kładzie na czerwonej tacy śnieżkę i może jechać dalej. Tata sprawdza kieszenie. Nie ma nic. Słyszy, że bez opłaty nie przejedzie, więc zdejmuje czapkę. Przyjęta. Chwilę później okazuje się, że rodzinie przyda się nowy samochód.
+
+Na kanale Old Guy Energy dziadek rysuje lukrem równą śnieżynkę na ciastku. Mówi „Perfect” i najwyraźniej uważa pracę za skończoną. Mały pomocnik ma inny pomysł na dekorację. Na ciastku lądują jeszcze krem, kolorowa posypka i wisienka.
+
+Oba kanały opublikowały filmy 16 grudnia. Scenka z samochodem zajęła czwarte miejsce, a dekorowanie ciastek piąte. ScrollSonar porównał średnią liczbę wyświetleń dziennie wśród śledzonych filmów z ostatnich siedmiu dni. To zestawienie zewnętrznego serwisu, nie oficjalna lista YouTube.
+
+Żeby nagrać podobny żart, najpierw pokaż widzowi, jak wygląda skończone zadanie. Potem zostaw kamerę włączoną na jeszcze jeden ruch. W kuchni najważniejsze słowo pada przed puentą: „gotowe”.
+
+## ZUS wydał ponad 1,7 mln zaświadczeń do przeliczenia stażu pracy
+
+- URL: https://aievolutionnews.live/news/1028-zus-wydal-ponad-1-7-mln-zaswiadczen-do-przeliczenia-stazu-pracy/
+- Data: 2026-12-21
+- Kanał: Polska
+- Źródło pierwotne: https://biznes.pap.pl/wiadomosci/ekonomia-biznes-i-finanse/skrot-wiadomosci-sobota-niedziela-19-20-grudnia-0
+
+W niedzielnym zestawieniu PAP Biznes podała dwie odrębne statystyki. Pierwsza obejmuje wnioski złożone w Zakładzie Ubezpieczeń Społecznych od początku roku, druga liczy wystawione zaświadczenia. Liczba dokumentów jest wyższa od liczby wniosków. Żadna z tych wartości nie mówi wprost, ilu osobom pracodawcy przeliczyli już staż.
+
+Dla pracownika istotny jest podział obowiązków między zakład pracy a ZUS. Jeżeli przed zatrudnieniem na umowę o pracę dana osoba była aktywna zawodowo w innej formie, może wystąpić o uwzględnienie tego czasu. W opisanej przez PAP procedurze rolą ZUS jest potwierdzenie okresów, które pracownik chce doliczyć. Samo złożenie wniosku do Zakładu nie zastępuje przekazania dokumentu pracodawcy.
+
+Po odebraniu zaświadczenia warto porównać wskazane w nim daty z własną historią pracy i sprawdzić, czy obejmuje ono wszystkie okresy, których dotyczył wniosek. Następnie można zwrócić się do działu kadr o ich uwzględnienie i poprosić o informację, jaki staż firma przyjęła po przejrzeniu dokumentacji. W zestawieniu nie podano, o ile przeciętnie wydłużył się staż pracowników.
+
+## Martin Casado dał agentowi AI budżet 20 tys. dolarów na wyposażenie domu
+
+- URL: https://aievolutionnews.live/news/1027-martin-casado-dal-agentowi-ai-budzet-20-tys-dolarow-na-wyposazenie-domu/
+- Data: 2026-12-21
+- Kanał: Sztuczna inteligencja
+- Źródło pierwotne: https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/
+
+Zadanie wydawało się proste: system miał rozpoznawać, do którego pokoju wchodzi właściciel, i sterować znajdującym się tam wyposażeniem. Casado przekazał agentowi dane do płatności i ustalił limit zakupów. W niedzielnym wywiadzie nie podał, jaką część tej kwoty program faktycznie wydał.
+
+Pod drzwi zaczęły trafiać paczki z inteligentnymi żarówkami, termostatami, antenami i komputerem Mac mini. Agent wybierał produkty i przekazywał instrukcje instalacji. Kiedy nie potrafił ustalić, czy po wysłaniu polecenia światło rzeczywiście się zapala, zamówił kamerę i wskazał właścicielowi miejsce montażu. Według Casado część funkcji działa już w gabinecie i sypialni, ale zdarzają się niespodzianki, w tym samoczynne włączenie telewizora.
+
+W drugim eksperymencie inwestor buduje grę, której bohaterowie mają prowadzić własne życie również pod nieobecność gracza. Tam problemy dotyczą przede wszystkim gubienia przez agentów wcześniejszych ustaleń i wykonywania czynności na czas. Casado chce wykorzystać grę do porównywania, jak długo różne modele radzą sobie bez ludzkiego nadzoru.
+
+## Szef Kodiak AI o dostawach dla IKEA bez kierowcy: najtrudniej było wykazać bezpieczeństwo
+
+- URL: https://aievolutionnews.live/news/1026-szef-kodiak-ai-o-dostawach-dla-ikea-bez-kierowcy-najtrudniej-bylo-wykazac-bezpieczenstwo/
+- Data: 2026-12-21
+- Kanał: Technologia
+- Źródło pierwotne: https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/
+
+W czasie testów autonomicznej ciężarówki człowiek w kabinie może przejąć sterowanie, jeśli system podejmie błędną decyzję. Przy komercyjnych dostawach opisanych przez TechCrunch firma zrezygnowała z tego zabezpieczenia. Pojazd wykonywał zlecenie klienta, a nie wyłącznie przejazd demonstracyjny.
+
+Burnette mówi, że na ten moment pracował przez 18 lat swojej kariery. Za szczególnie trudne uznał dotrzymanie terminu, który zespół sam sobie wyznaczył. Według niego zarówno Kodiak, jak i inne firmy z branży początkowo nie doceniły ilości pracy potrzebnej do sprawdzenia założeń dotyczących bezpieczeństwa. Pokazanie, że system radzi sobie z konkretną sytuacją na drodze, jest łatwiejsze niż naukowe uzasadnienie, że poradzi sobie z nią powtarzalnie.
+
+Prezes wymienił Aurorę i własną spółkę jako liderów tej części rynku. To ocena uczestnika rywalizacji. Do porównania przewoźników przydałyby się dane o liczbie kursów bez człowieka w kabinie, warunkach na trasach oraz częstotliwości korzystania z pomocy z zewnątrz. Sam przykład IKEA nie rozstrzyga, jak szeroko Kodiak może już oferować taką usługę.
+
+## Qwen4 w agencie Pi: mniej tokenów przy tym samym wyniku w teście napraw kodu
+
+- URL: https://aievolutionnews.live/news/1025-qwen4-w-agencie-pi-mniej-tokenow-przy-tym-samym-wyniku-w-tescie-napraw-kodu/
+- Data: 2026-12-21
+- Kanał: Modele AI
+- Źródło pierwotne: https://tsnmedia.org/qwen4-pi-adapter/
+
+W niedzielnej analizie TSN przyjrzał się wynikom opublikowanym przez Hugging Face 18 grudnia. Firma przygotowała dla Qwen4-35B-A3B adapter LoRA, czyli dodatkowy zestaw wag, który zmienia działanie modelu bez konieczności trenowania od nowa jego podstawowej wersji. Jeden adapter obsługuje trzy poziomy intensywności rozumowania w agencie programistycznym Pi.
+
+Porównanie dotyczy 51 najtrudniejszych zadań SWE-bench Pro. Przy ustawieniu high średnia liczba wywołań narzędzi na udaną próbę spadła z 54 do 45. Autorzy liczyli tokeny wyjściowe tylko dla udanych prób w zadaniach, które rozwiązały obie wersje. Wynik nie mówi zatem, o ile spadnie koszt całej pracy, razem z nieudanymi podejściami.
+
+W innym teście, Terminal-Bench 2.1, przy najniższym ustawieniu odsetek rozwiązań spadł z 66,9 do 62,4 proc. Przedział ufności dla różnicy obejmował zero. Pomiary wykonano w Pi 1.8.0 na modelu w formacie BF16 obsługiwanym przez vLLM. Dostępny do lokalnego uruchomienia wariant GGUF po kwantyzacji nie przeszedł jeszcze takiego porównania w llama.cpp.
+
+## Jedna osoba zginęła w strzelaninie po demonstracji Hezbollahu w Bejrucie
+
+- URL: https://aievolutionnews.live/news/1024-jedna-osoba-zginela-w-strzelaninie-po-demonstracji-hezbollahu-w-bejrucie/
+- Data: 2026-12-21
+- Kanał: Świat
+- Źródło pierwotne: https://www.devdiscourse.com/article/international/4023740-reuters-world-news-summary
+
+Informację o ofiarach przekazali przedstawiciele libańskiego ministerstwa zdrowia. Strzały padły w stolicy Libanu krótko po tym, jak zaczął się kończyć największy z dotychczasowych wieców w obecnej serii antyrządowych demonstracji Hezbollahu. W pierwszym bilansie resort nie podał dokładnej liczby rannych.
+
+Protesty odbywają się w Bejrucie niemal codziennie. Szyickie ugrupowanie domaga się, by rząd wycofał decyzje zakazujące mu prowadzenia działalności zbrojnej. To właśnie zakres uprawnień Hezbollahu do utrzymywania własnych sił, a nie samo prawo do organizowania zgromadzeń, jest przedmiotem sporu z władzami.
+
+Reuters wskazuje, że śmierć uczestnika wydarzeń w stolicy nasiliła obawy przed przemocą między społecznościami wyznaniowymi. Dostępne informacje pozwalają na razie ustalić kolejność zdarzeń. Nie wiadomo, czy sprawca celował w osoby wychodzące z wiecu ani czy kierował się pobudkami politycznymi. Dla oceny ryzyka przed kolejnymi zgromadzeniami kluczowe będzie ustalenie, kto oddał strzały i czy miał związek z którąkolwiek ze stron konfliktu.
+
+## Nikkei zyskuje 1,5 proc. przed tygodniem ważnych danych o inflacji w USA
+
+- URL: https://aievolutionnews.live/news/1023-nikkei-zyskuje-1-5-proc-przed-tygodniem-waznych-danych-o-inflacji-w-usa/
+- Data: 2026-12-21
+- Kanał: Biznes
+- Źródło pierwotne: https://www.business-standard.com/markets/news/asian-markets-edge-higher-but-inflation-nvidia-concerns-remain-a-risk-126122100048_1.html
+
+Po wzroście o 5 proc. w ubiegłym tygodniu japoński indeks kontynuował zwyżkę na początku nowego tygodnia. Akcje w Korei Południowej zyskiwały 1 proc., podczas gdy indeks MSCI dla Azji i Pacyfiku z wyłączeniem Japonii rósł o 0,2 proc. Reuters podał odczyty z trwającej sesji. W Europie kontrakty na EURO STOXX 50 traciły w tym czasie 0,1 proc., a kontrakty na niemiecki DAX pozostawały blisko poprzedniego poziomu.
+
+W środę w USA ukażą się dane o cenach wydatków konsumpcyjnych. Analitycy oczekują, że w listopadzie bazowy wskaźnik PCE wzrósł o 0,2 proc. względem października. Przy takim wyniku roczna dynamika sięgnęłaby 3,4 proc. Cel inflacyjny Rezerwy Federalnej wynosi 2 proc.
+
+Na rynku długu rentowność amerykańskich obligacji dziesięcioletnich wynosiła 4,987 proc., a dwuletnich 4,826 proc. Dane o cenach mogą zmienić oczekiwania przed posiedzeniem Fed 27 stycznia. Dla producentów półprzewodników dodatkową niewiadomą jest projekt przepisów, którym ma się zająć Izba Reprezentantów USA. Chodzi o ograniczenie dostępu Chin do amerykańskich technologii.
+
+## Polska ponownie otworzyła ambasadę w Damaszku po 14 latach przerwy
+
+- URL: https://aievolutionnews.live/news/1022-polska-ponownie-otworzyla-ambasade-w-damaszku-po-14-latach-przerwy/
+- Data: 2026-12-21
+- Kanał: Polska
+- Źródło pierwotne: https://www.pap.pl/aktualnosci/syria-szef-msz-radoslaw-sikorski-ponownie-po-14-latach-przerwy-otworzyl-ambasade-rp-w
+
+W listopadzie polskie MSZ zapowiadało powrót dyplomatów do Damaszku na styczeń przyszłego roku. Uroczystość odbyła się jeszcze w grudniu, podczas dwudniowej wizyty szefa polskiej dyplomacji na Bliskim Wschodzie. Działalność ambasady zawieszono z powodu wojny domowej.
+
+W rozmowie z syryjskim ministrem spraw zagranicznych Asadem al-Szajbanim Sikorski zadeklarował poparcie dla reform podejmowanych przez nowe władze. Przypomniał, że od 2012 roku Polska przeznaczyła na pomoc Syryjczykom ponad 500 mln dolarów. To suma dotychczasowego wsparcia, a nie kwota nowego zobowiązania złożonego podczas wizyty.
+
+Osobnym tematem była możliwość zawarcia umowy stowarzyszeniowej Syrii z Unią Europejską. Zdaniem Szajbaniego ułatwiłaby ona pozyskanie inwestorów i odbudowę infrastruktury, a w konsekwencji tworzenie miejsc pracy. Taka umowa pozostaje przedmiotem rozmów. Od obalenia rządów Baszara al-Asada minęły dwa lata. W czasie wojny domowej w Syrii zginęło co najmniej pół miliona osób, a ponad połowa z około 20 mln mieszkańców musiała opuścić swoje domy.
+
+## SpaceX przerywa tankowanie Starshipa. Kolejna próba startu w poniedziałek
+
+- URL: https://aievolutionnews.live/news/1021-spacex-przerywa-tankowanie-starshipa-kolejna-proba-startu-w-poniedzialek/
+- Data: 2026-12-21
+- Kanał: Technologia
+- Źródło pierwotne: https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live
+
+Kontrolerzy w bazie Starbase w południowym Teksasie przerwali operację podczas napełniania zbiorników. SpaceX podało, że nieszczelność wykryto po stronie infrastruktury stanowiska startowego. Firma spodziewa się szybkiej naprawy. Na poniedziałkową próbę zespół ma 75 minut.
+
+Najtrudniejsza część misji rozciągnie się na dwa dni. SpaceX chce po raz pierwszy odzyskać oba człony rakiety w ramach tego samego lotu. Według planu już około sześciu i pół minuty po starcie dolny człon Super Heavy ma wrócić do bazy, gdzie spróbują go przechwycić ramiona wieży. Górny człon poleci dalej na niską orbitę okołoziemską.
+
+Około 35 minut po starcie ma się rozpocząć uwalnianie 24 satelitów Starlink V3. Na tę operację przewidziano 40 minut. Statek pozostanie na orbicie jeszcze niemal dobę. Przy poniedziałkowym starcie zgodnym z planem jego powrotu do Starbase można oczekiwać we wtorek około 19:30 GMT. Jeśli rakieta nie wystartuje w poniedziałek, bieżący harmonogram przewiduje jeszcze jedną okazję 22 grudnia.
+
+## Leon XIV apeluje o przestrzeganie trzech świątecznych rozejmów w Ukrainie
+
+- URL: https://aievolutionnews.live/news/1020-leon-xiv-apeluje-o-przestrzeganie-trzech-swiatecznych-rozejmow-w-ukrainie/
+- Data: 2026-12-21
+- Kanał: Świat
+- Źródło pierwotne: https://www.streetinsider.com/Reuters/Pope+welcomes+Christmas+ceasefires+for+Ukraine%2C+urges+just+and+lasting+peace/27497864.html
+
+Pierwszy termin przypada na Boże Narodzenie obchodzone według kalendarza zachodniego, drugi na Nowy Rok, a trzeci na prawosławne Boże Narodzenie w styczniu. Jak podaje Reuters, w rozmowach pośredniczył prezydent USA Donald Trump. Terminy mieszczą się między 24 grudnia a 8 stycznia. Porozumienie nie przewiduje więc nieprzerwanej ciszy na froncie przez cały ten okres.
+
+Przemawiając do wiernych na placu św. Piotra, Leon XIV zwrócił uwagę na sytuację mieszkańców miejscowości dotkniętych walkami. Wyraził nadzieję, że będą mogli bez strachu wziąć udział w nabożeństwach, a ludzie wyczerpani trwającą niemal pięć lat wojną zyskają chwilę wytchnienia.
+
+Papież wskazał też cel wykraczający poza świąteczny kalendarz: trwałe zawieszenie broni i rozpoczęcie rozmów o warunkach pokoju. Na razie to jego apel. Najbliższym sprawdzianem porozumienia będzie zachowanie wojsk po wejściu w życie pierwszej przerwy. W relacji z Watykanu nie podano, kto miałby rozpatrywać ewentualne zgłoszenia naruszeń ani jak strony będą je dokumentować.
+
+## „In This Town”: na TikToku całe królestwo musi uważać, żeby nie obudzić olbrzymki
+
+- URL: https://aievolutionnews.live/news/1036-in-this-town-na-tiktoku-cale-krolestwo-musi-uwazac-zeby-nie-obudzic-olbrzymki/
+- Data: 2026-12-20
+- Kanał: Virale
+- Źródło pierwotne: https://www.tiktok.com/@user8845285868534/video/7721231429513776406
+
+Kowal zamiast młota używa bochenka chleba, a kogut ma dziób owinięty szalikiem. W filmie z 20 grudnia to całkiem rozsądne środki ostrożności. Zamek stoi na ramieniu śpiącej olbrzymki, szkoła mieści się w jej włosach, a plac zabaw na dłoni. Wystarczy, że kobieta się obudzi i wstanie, a całe królestwo runie.
+
+Dzień wcześniej na innym koncie pojawiła się historia miasta, które nigdy nie marznie. W kadrze widać kanciastą postać z pluszowym misiem przed ogromnym piecem. Z narracji dowiadujemy się, że co noc ktoś musi wrzucić do środka coś, co naprawdę kocha. Jeden z mieszkańców próbuje oszukać piec starym butem. Jego dom zamarza.
+
+Oba konta oznaczyły filmy tagami #inthistown i #roblox. Pod angielską narracją kryje się jeszcze jeden wspólny element: TikTok przypisuje obu nagraniom tę samą ścieżkę „One More Time” wykonawcy Midnight.
+
+Jak wymyślić własną wersję? Zacznij od zdania „W tym mieście…” i dodaj jeden zakaz. Jeśli na przykład nie wolno rzucać cienia, pokaż najpierw ulicę pełną parasoli, a potem bohatera, któremu wiatr właśnie porwał parasol. Widz już wie, czego się bać.
+
+## ChatGPT for Marketing: jak zamienić pytania klientów w kampanię małej firmy
+
+- URL: https://aievolutionnews.live/news/1019-chatgpt-for-marketing-jak-zamienic-pytania-klientow-w-kampanie-malej-firmy/
+- Data: 2026-12-20
+- Kanał: Sztuczna inteligencja
+- Źródło pierwotne: https://openai.com/index/market-beyond-your-means/
+
+„Czy tę kawę zaparzę w kawiarce?” Dla palarni takie pytanie może być lepszym początkiem newslettera niż opis aromatu ziaren. Nowa wtyczka Marketing w ChatGPT pozwala szukać pomysłów w badaniach klientów i wcześniejszych kampaniach firmy.
+
+## Co podłączyć do ChatGPT?
+
+18 grudnia OpenAI przedstawiło ChatGPT for Marketing. Po instalacji wtyczki Marketing można połączyć firmowe narzędzia i utworzyć w przestrzeni roboczej Space profil marki. Użytkownik wskazuje materiały, przegląda to, co znalazł ChatGPT, i wybiera informacje do zapisania na przyszłość. Dostęp zależy m.in. od planu, regionu i ustawień organizacji.
+
+Na przykładzie fikcyjnej palarni wystarczą na początek trzy materiały: anonimowe odpowiedzi z ankiety, aktualna karta produktu i poprzedni newsletter. Pierwszy pokazuje, o co pytają ludzie. Drugi pozwala sprawdzić odpowiedź. Trzeci podpowiada, jak firma zwykle pisze do klientów.
+
+## Polecenie do skopiowania
+
+„Znajdź w ankiecie trzy najczęstsze pytania o parzenie kawy. Podaj liczbę wystąpień i wskaż wiersze źródłowe. Jeśli pytań jest mniej, nie dopisuj kolejnych. Na najczęstsze odpowiedz wyłącznie na podstawie karty produktu. Jeśli brakuje informacji, napisz, co mam sprawdzić. Przygotuj krótki newsletter i post w stylu poprzedniej wysyłki. Nie dodawaj rabatów ani obietnic dostawy.”
+
+## Jak sprawdzić, czy pomysł działa?
+
+Najpierw zajrzyj do wskazanych wierszy. Pytanie o kawiarkę i pytanie o ekspres ciśnieniowy mogą trafić do jednej grupy, choć wymagają innych odpowiedzi.
+
+Potem porównaj dwa tematy tej samej wiadomości: pytanie klienta i nazwę kawy. Wyślij je do losowo podzielonych grup w tym samym czasie. Porównaj odsetek odbiorców, którzy kliknęli link do produktu. Zachowaj identyczną treść maila, żeby wiedzieć, co wpłynęło na wynik.
+
+## Sejm uchwalił ustawę o cyfrowym portfelu. Co pokażesz zamiast całego dowodu?
+
+- URL: https://aievolutionnews.live/news/1018-sejm-uchwalil-ustawe-o-cyfrowym-portfelu-co-pokazesz-zamiast-calego-dowodu/
+- Data: 2026-12-20
+- Kanał: Polska
+- Źródło pierwotne: https://www.gov.pl/web/cyfryzacja/sejm-uchwalil-ustawe-o-europejskim-portfelu-tozsamosci-cyfrowej
+
+Serwis potrzebuje potwierdzenia, że masz 18 lat. Czy musi przy okazji poznać Twoją datę urodzenia? Europejski Portfel Tożsamości Cyfrowej ma pozwolić na przekazanie samego potwierdzenia pełnoletności. Do uruchomienia usługi pozostało jeszcze kilka kroków.
+
+## Co uchwalił Sejm?
+
+18 grudnia Ministerstwo Cyfryzacji poinformowało, że Sejm uchwalił ustawę o Europejskim Portfelu Tożsamości Cyfrowej. Ustawa trafia do Senatu. Resort wymienia też dwa osobne etapy techniczne i formalne: zakończenie certyfikacji oraz zgłoszenie portfela Komisji Europejskiej.
+
+W Polsce portfel ma być częścią mObywatela. Korzystanie z niego będzie dobrowolne. Według ministerstwa dotychczasowe funkcje aplikacji pozostaną dostępne również dla osób, które nie zdecydują się na portfel.
+
+## Jakie dane dostanie druga strona?
+
+Przy sprawdzaniu wieku wystarczy odpowiedź na jedno pytanie: czy użytkownik przekroczył wymagany próg? To przykład, w którym można ograniczyć zakres ujawnianych danych. Przy uznawaniu kwalifikacji zawodowych w innym kraju UE potrzebne będzie inne poświadczenie. Portfel ma też umożliwiać składanie kwalifikowanego podpisu elektronicznego.
+
+## Czy można już zostawić dowód w domu przed wyjazdem?
+
+Nie. Portfel na tym etapie nie zastąpi dowodu osobistego ani paszportu przy przekraczaniu granicy. Przed wyjazdem sprawdź, jakiego dokumentu wymaga kraj docelowy.
+
+Warto też odróżnić testy od dostępności usługi. Do 17 grudnia wnioski o udział w testach złożyło 108 firm i instytucji z Polski oraz 27 z pozostałych krajów UE. To liczba zgłoszeń, a nie miejsc, w których można już skorzystać z portfela.
+
+## GitHub Copilot wycofał dwa modele. Co wybrać zamiast Kimi K3 i MAI-Code-1.1-Flash?
+
+- URL: https://aievolutionnews.live/news/1017-github-copilot-wycofal-dwa-modele-co-wybrac-zamiast-kimi-k3-i-mai-code-1-1-flash/
+- Data: 2026-12-20
+- Kanał: GitHub
+- Źródło pierwotne: https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/
+
+GitHub wskazuje Kimi K3.1 Pro jako następcę Kimi K3, a MAI Code 2 Flash jako zamiennik MAI-Code-1.1-Flash. Na koncie firmowym nowego modelu możesz nie zobaczyć, dopóki administrator nie włączy do niego dostępu.
+
+## Gdzie zmienił się wybór modeli?
+
+18 grudnia GitHub wycofał oba modele z całego Copilota. Zmiana obejmuje czat, edycję bezpośrednio w pliku, tryby Ask i Agent oraz podpowiedzi kodu. Jeśli zespół korzystał z Kimi K3 tylko do uzupełniania kodu, sprawdzenie samego czatu nie wystarczy.
+
+Zacznij od instrukcji dla nowych pracowników i ustawień integracji. Wyszukaj w nich obie stare nazwy. Tam, gdzie zespół wybierał konkretny model, sprawdź, czy jego następca jest dostępny na koncie zwykłego użytkownika.
+
+## Co zrobić, gdy brakuje zamiennika?
+
+W planach Business i Enterprise administrator powinien otworzyć ustawienia Copilota i sprawdzić zasady dostępu do konkretnego modelu. Po włączeniu dostępu użytkownik może otworzyć listę modeli w Copilot Chat i sprawdzić, czy widzi właściwą nazwę.
+
+## Prosty test przed zmianą w całym zespole
+
+Weź zamknięte już zadanie, na przykład poprawkę błędnego naliczania kosztu dostawy przy pustym koszyku. W osobnej kopii projektu wróć do wersji sprzed poprawki. Przekaż modelowi pierwotny opis błędu, bez podpowiadania rozwiązania.
+
+Uruchom te same testy co przy poprzedniej poprawce. Sprawdź też, czy model nie zmienił opłat dla zwykłych zamówień. GitHub wskazał obsługiwane zamienniki, ale nie obiecuje identycznego wyniku dla Twojego projektu.
+
+## IMGW ostrzega przed mgłą na północy Polski do godziny 10 w niedzielę
+
+- URL: https://aievolutionnews.live/news/1016-imgw-ostrzega-przed-mgla-na-polnocy-polski-do-godziny-10-w-niedziele/
+- Data: 2026-12-20
+- Kanał: Polska
+- Źródło pierwotne: https://www.pap.pl/aktualnosci/imgw-ostrzega-przed-gesta-mgla-w-pieciu-wojewodztwach-nadal-aktualne-alerty-przed
+
+Największy obszar objęty prognozą gęstych mgieł leży w województwach pomorskim, kujawsko-pomorskim i zachodniopomorskim. Instytut Meteorologii i Gospodarki Wodnej wskazał też zachodni kraniec województwa warmińsko-mazurskiego oraz północną część Wielkopolski. W tych dwóch regionach granice ostrzeżenia obejmują tylko część województwa, dlatego przed wyjazdem warto sprawdzić na mapie IMGW również powiaty po drodze.
+
+Alert zaczął obowiązywać w sobotę o godz. 20 czasu polskiego. Prognoza dotyczy lokalnych spadków widzialności. Kierowca może więc wjechać w gęstą mgłę także wtedy, gdy na początku trasy widoczność jest dobra. Instytut apeluje o szczególną ostrożność. Godzina zakończenia ostrzeżenia wyznacza koniec okresu objętego prognozą, a nie moment, w którym mgła ustąpi jednocześnie na wszystkich drogach.
+
+W tym samym komunikacie IMGW informował też o porywach wiatru do 75 km/h na południu Podkarpacia, Małopolski i Śląska. Tamte ostrzeżenia miały inny termin: obowiązywały do soboty do godz. 20 i nie obejmowały niedzielnego poranka.
+
+## PSL i Polska 2050 zapowiadają styczniowe porozumienie o wspólnych projektach ustaw
+
+- URL: https://aievolutionnews.live/news/1015-psl-i-polska-2050-zapowiadaja-styczniowe-porozumienie-o-wspolnych-projektach-ustaw/
+- Data: 2026-12-20
+- Kanał: Polska
+- Źródło pierwotne: https://www.pap.pl/aktualnosci/kosiniak-kamysz-psl-pokazalo-swoja-skutecznosc
+
+Na sobotnim posiedzeniu Rady Naczelnej PSL lider Polski 2050 wskazał dwa obszary współpracy: uzgodnienia między ministrami i wspólne inicjatywy w parlamencie. Przypomniał, że w 2023 roku oba ugrupowania wystartowały w wyborach jako Trzecia Droga. Tym razem zapowiedź dotyczy pracy klubów w obecnej kadencji. Nie przesądza, czy w kolejnych wyborach partie znów wystawią wspólną listę.
+
+Władysław Kosiniak-Kamysz mówił na tym samym spotkaniu o budowie własnej propozycji wyborczej PSL i poszukiwaniu partnerów. Jako przykład zakończonych prac parlamentarnych wskazał ustawę znoszącą limit dwóch kadencji w samorządzie. Zaapelował do prezydenta o jej podpisanie.
+
+W piątek Sejm przyjął poprawkę Senatu, która rozstrzyga, od kiedy zmiana miałaby obowiązywać. Decydująca będzie data zarządzenia wyborów: nowe zasady mają objąć dopiero te wybory, które zostaną zarządzone po wejściu ustawy w życie. Samo zakończenie głosowań w parlamencie jeszcze nie usuwa limitu. Na decyzję prezydenta czekają więc również samorządowcy, którzy chcieliby ponownie kandydować.
+
+## Zderzenia powstających planet mogą uzupełniać pierścień pyłu wokół PDS 70
+
+- URL: https://aievolutionnews.live/news/1014-zderzenia-powstajacych-planet-moga-uzupelniac-pierscien-pylu-wokol-pds-70/
+- Data: 2026-12-20
+- Kanał: Nauka
+- Źródło pierwotne: https://scitechdaily.com/mysterious-dust-ring-may-reveal-how-earth-like-planets-are-born/
+
+PDS 70 leży w gwiazdozbiorze Centaura, około 370 lat świetlnych od Ziemi. Ma zaledwie 5,4 mln lat. Astronomowie obserwują wokół niej dwie formujące się planety gazowe. Bliższa krąży w odległości porównywalnej z dystansem między Uranem a Słońcem, dalsza obiega gwiazdę w odległości odpowiadającej mniej więcej orbicie Neptuna.
+
+Zespół Rogeria Deienno z Southwest Research Institute przyjrzał się przestrzeni wewnątrz obu orbit. Gdyby drobiny traciły tam wysokość orbitalną bez dopływu nowego materiału, gwiazda powinna była z czasem pochłonąć pył. Badacze sprawdzili więc, czy jego zapas mogłyby odnawiać procesy podobne do tych, które towarzyszyły narodzinom Ziemi, Wenus, Marsa i Merkurego.
+
+W symulacjach zderzenia ciał budujących planety skaliste przez długi czas wytwarzały drobiny. Rosnące protoplanety mogły też pomagać utrzymać je w pierścieniu. Astronomowie nie potwierdzili dotąd obecności skalistych światów przy PDS 70. Żeby zawęzić obszar poszukiwań, próbują ustalić zasięg wewnętrznego dysku i sprawdzić, czy dalej od gwiazdy krążą jeszcze inne olbrzymy.
+
+## W symulacji dwuwarstwowego grafenu pojawiła się graniczna prędkość wzbudzeń elektronowych
+
+- URL: https://aievolutionnews.live/news/1013-w-symulacji-dwuwarstwowego-grafenu-pojawila-sie-graniczna-predkosc-wzbudzen-elektronowych/
+- Data: 2026-12-20
+- Kanał: Nauka
+- Źródło pierwotne: https://scitechdaily.com/scientists-discover-a-quantum-phenomenon-that-challenges-our-understanding-of-relativity/
+
+Lukas Janssen z Uniwersytetu Technicznego w Dreźnie i Zi Hong Liu z Uniwersytetu Fudan badali, jak elektrony wpływają na siebie w dwóch ułożonych jedna na drugiej warstwach węgla. Wykorzystali kwantową metodę Monte Carlo. W punkcie wyjścia ich model nie zawierał symetrii relatywistycznej, a zależność energii elektronów od pędu była nieliniowa.
+
+Przy słabych i umiarkowanych oddziaływaniach w strukturze elektronowej pojawiły się tzw. punkty Diraca. W ich pobliżu energia rosła liniowo z pędem. Oznacza to, że niskoenergetyczne wzbudzenia poruszały się z charakterystyczną prędkością niezależnie od swojej energii. Ta prędkość jest znacznie mniejsza od prędkości światła w próżni.
+
+Silniejsze oddziaływania dały inny rezultat: ładunek rozłożył się nierównomiernie między warstwami, a półmetal stał się izolatorem. Na granicy tych stanów wartości opisujące przebieg przemiany różniły się od przewidywań teorii o najwyżej 5 proc. Wynik dotyczy symulacji. Do sprawdzenia pozostaje, w jakich warunkach podobne zachowanie uda się zmierzyć w rzeczywistej próbce grafenu.
+
+## Obserwacje zaćmienia wskazują, że fale dźwiękowe pomagają rozpędzać wiatr słoneczny
+
+- URL: https://aievolutionnews.live/news/1012-obserwacje-zacmienia-wskazuja-ze-fale-dzwiekowe-pomagaja-rozpedzac-wiatr-sloneczny/
+- Data: 2026-12-20
+- Kanał: Nauka
+- Źródło pierwotne: https://scitechdaily.com/a-rare-cosmic-coincidence-may-have-solved-a-50-year-solar-mystery/
+
+Podczas całkowitego zaćmienia 8 kwietnia 2024 roku Księżyc przesłonił jasną tarczę Słońca. Astronomowie mogli wtedy przyjrzeć się dolnym warstwom korony, gdzie zaczyna się droga naładowanych cząstek w przestrzeń kosmiczną. Sondy Parker Solar Probe i Solar Orbiter znalazły się w położeniu, które pozwoliło później zmierzyć właściwości tej samej plazmy w dwóch różnych odległościach od gwiazdy.
+
+Już w 2022 roku badacze zauważyli, że w miarę przyspieszania plazmy słabną fale Alfvéna, czyli zaburzenia rozchodzące się wzdłuż linii pola magnetycznego. To wskazywało, że oddają energię cząstkom. Zespół Yeimy Rivery znalazł teraz ślady wcześniejszego etapu: bliżej powierzchni gwiazdy plazmę mogą ogrzewać fale ciśnienia. Ich częstotliwości leżą daleko poniżej zakresu ludzkiego słuchu.
+
+Otwarte pozostaje pytanie, jak dużą część potrzebnej energii przenoszą te fale. Podczas zaćmienia 22 lipca 2028 roku nad Australią i Nową Zelandią zespół planuje prowadzić pomiary w podczerwieni z samolotu lecącego wzdłuż pasa cienia i zestawić je z obserwacjami z Ziemi i kosmosu.
+
+## Google testuje Model Specializer. W 76 proc. prób system poprawił wynik modelu
+
+- URL: https://aievolutionnews.live/news/1011-google-testuje-model-specializer-w-76-proc-prob-system-poprawil-wynik-modelu/
+- Data: 2026-12-20
+- Kanał: Sztuczna inteligencja
+- Źródło pierwotne: https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/
+
+Specjalista opisuje zadanie zwykłym językiem i przekazuje przykłady. Model Specializer dzieli dane na zbiory, ustala miarę sukcesu i sprawdza, jak zadanie wykonuje model bez zmian. Dopiero wtedy wybiera między dodatkowym treningiem, poprawieniem instrukcji a klasycznymi metodami uczenia maszynowego. Jeśli żadna zmiana nie pomaga, zachowuje wersję wyjściową.
+
+Pracę rozdzielono między czterech agentów. Jeden przygotowuje dane, drugi szuka metod w literaturze, trzeci pisze kod. Czwarty porównuje raportowane wyniki z zapisami wykonania programu i może odrzucić ocenę, której nie potwierdzają obliczenia.
+
+Google przeprowadził 50 prób dla pięciu głównych zadań. Na przykładach odłożonych do testów średni wzrost wyniósł 11,7 punktu dla modeli z dostępnymi wagami i 7,5 punktu dla modeli używanych przez API. Różnice między zadaniami były duże: od 0,39 punktu w zbiorze ChemProt po 29,37 punktu w Civil Comments. Większość testów dotyczyła tekstów biomedycznych. Użytkowników symulowano, a narzędzie pozostaje w ograniczonym dostępie badawczym. Kolejnym sprawdzianem będzie praca z rzeczywistymi zespołami.
+
+## W Indiach bilans wybuchu w kopalni wzrósł do 50 ofiar. Osiem osób nadal zaginionych
+
+- URL: https://aievolutionnews.live/news/1010-w-indiach-bilans-wybuchu-w-kopalni-wzrosl-do-50-ofiar-osiem-osob-nadal-zaginionych/
+- Data: 2026-12-20
+- Kanał: Świat
+- Źródło pierwotne: https://www.devdiscourse.com/article/international/4023620-reuters-world-news-summary
+
+Sześć dni po eksplozji w kopalni węgla w Bengalu Zachodnim ekipy ratownicze przeszukały już znaczną część podziemnych korytarzy. W sobotę nadal nie dotarły jednak do odcinków, w których według kierujących akcją mogli zostać uwięzieni pozostali pracownicy. To właśnie tam ratownicy muszą szukać osób, z którymi po wybuchu nie udało się nawiązać kontaktu.
+
+Nowy bilans przekazał Reutersowi Satish Chandra Jha, szef Eastern Coalfields. Spółka należy do państwowej grupy Coal India. Jha rozróżnił dwa zadania prowadzone pod ziemią: wydobycie odnalezionych ciał oraz poszukiwanie kolejnych górników. Osiem osób zlokalizowanych w zalanej części zakładu wliczono już do bilansu 50 zabitych. Osiem nazwisk na liście zaginionych dotyczy innej grupy.
+
+O postępie dalszych poszukiwań zdecyduje możliwość bezpiecznego przejścia przez zalane odcinki i miejsca, w których nagromadziły się niebezpieczne gazy. Kierujący akcją nie podali jeszcze terminu dotarcia do ostatnich wyrobisk. W sobotniej informacji nie rozstrzygnięto też, co wywołało eksplozję.
+
+## Dwie osoby zginęły w Zaporożu. Ukraina informuje o uderzeniu w rosyjską rafinerię
+
+- URL: https://aievolutionnews.live/news/1009-dwie-osoby-zginely-w-zaporozu-ukraina-informuje-o-uderzeniu-w-rosyjska-rafinerie/
+- Data: 2026-12-20
+- Kanał: Świat
+- Źródło pierwotne: https://sightmagazine.com.au/news/russian-shelling-kills-two-in-ukraines-zaporizhzhia-governor-says-ukraine-says-it-hits-russian-oil-refinery/
+
+W ostatnich tygodniach rosyjskie wojska nasiliły ostrzał Zaporoża na południowym wschodzie Ukrainy. W piątek w mieście zginęła jedna osoba, a dzień wcześniej w okolicach miasta zginęły cztery. Sobotni bilans przedstawił szef administracji obwodowej Mychajło Semikin.
+
+Po rosyjskiej stronie granicy władze obwodów briańskiego i biełgorodzkiego poinformowały o śmierci po jednej osobie w atakach dronów. W obwodzie rostowskim, według gubernatora Jurija Slusara, trzy osoby odniosły obrażenia, a sześć budynków mieszkalnych zostało uszkodzonych. Reuters zaznaczył, że nie mógł niezależnie zweryfikować doniesień.
+
+Ukraiński sztab generalny jako cel operacji w Kraju Krasnodarskim wskazał rafinerię Ilską w rejonie siewierskim. Według sztabu zakład dostarcza rosyjskiej armii m.in. benzynę i olej napędowy. Jego projektowa zdolność przerobu przekracza 6 mln ton ropy rocznie. Rafineria była już celem uderzenia 18 listopada. Na razie nie wiadomo, które instalacje ucierpiały w sobotę ani czy operator musiał wstrzymać produkcję.
+
+## Iran informuje o pożarach czterech tankowców w cieśninie Ormuz
+
+- URL: https://aievolutionnews.live/news/1008-iran-informuje-o-pozarach-czterech-tankowcow-w-ciesninie-ormuz/
+- Data: 2026-12-20
+- Kanał: Świat
+- Źródło pierwotne: https://tribune.com.pk/story/2646505/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says
+
+Marynarka Korpusu Strażników Rewolucji Islamskiej podała, że do zdarzeń dochodziło od sobotniego poranka. Państwowa agencja IRNA przytoczyła komunikat, w którym formacja mówi o atakach na jednostki i zarzuca ich załogom naruszenie przepisów. Nie wskazała w nim, jakie zasady miałyby złamać ani kto odpowiada za wybuchy. W relacji brakuje też nazw statków i informacji o stanie marynarzy.
+
+Dla armatorów istotne jest miejsce i rodzaj operacji. Przy przeładunku na morzu dwa statki pozostają blisko siebie, a ropa trafia z jednej jednostki na drugą bez udziału terminalu portowego. Z doniesień o pożarach podczas takiej operacji nie wynika, że ruch przez całą cieśninę ustał. Do oceny skutków dla dostaw potrzebne będą informacje od operatorów jednostek o uszkodzeniach i stanie ładunku.
+
+Na tle amerykańskiej blokady morskiej Iran zwiększa wykorzystanie kolei. Według przedstawiciela irańskiej administracji handlowej w pierwszych ośmiu miesiącach roku rozpoczętego w marcu import koleją wzrósł o 332 proc. Dane dotyczą towarów przywożonych do kraju, a nie eksportu ropy.
+
+## Sejm przyjął budżet 2027: dochody 696,4 mld zł, deficyt do 281,2 mld zł
+
+- URL: https://aievolutionnews.live/news/1007-sejm-przyjal-budzet-2027-dochody-696-4-mld-zl-deficyt-do-281-2-mld-zl/
+- Data: 2026-12-19
+- Kanał: Polska
+- Źródło pierwotne: https://tvn24.pl/polska/szesc-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-w-sobote-19-grudnia-2026-roku-st9396313
+
+Sejm poparł w piątek 15 z 19 poprawek Senatu do ustawy budżetowej na 2027 rok. Posłowie zgodzili się na cięcia w kancelarii prezydenta o łącznie 27 mln zł, ale zagłosowali przeciwko redukcji wydatków Instytutu Pamięci Narodowej. Budżet zakłada dochody państwa na poziomie 696,4 mld zł, wydatki 977,6 mld zł i deficyt nie większy niż 281,2 mld zł. Ustawa trafi teraz na biurko prezydenta Karola Nawrockiego. Tego samego dnia Trybunał Konstytucyjny zgodził się na uchylenie immunitetu Bogdanowi Święczkowskiemu w sprawie dotyczącej Pegasusa — śledczy zarzucają mu przekroczenie uprawnień. Minister sprawiedliwości i prokurator generalny Waldemar Żurek złożył z kolei pierwszy w swojej kadencji wniosek do TK, dotyczący rozdzielenia funkcji prokuratora generalnego i ministra sprawiedliwości. W tle utrzymuje się temat cen paliw: maksymalne ceny na stacjach od soboty do poniedziałku wzrosły do 5,88 zł za benzynę 95, 6,51 zł za 98 i 6,85 zł za olej napędowy, a decyzja o przedłużeniu pakietu CPN ma zapaść przed świętami.
+
+## Cyberatak na Orlen: systemy przywrócone, służby typują grupę Akira powiązaną z Rosją
+
+- URL: https://aievolutionnews.live/news/1006-cyberatak-na-orlen-systemy-przywrocone-sluzby-typuja-grupe-akira-powiazana-z-rosja/
+- Data: 2026-12-19
+- Kanał: Polska
+- Źródło pierwotne: https://tvpworld.com/97112028/orlen-restores-systems-after-suspected-russian-cyberattack
+
+Po czwartkowym cyberataku koncern przywrócił w piątek kluczowe usługi: płatności kartą oraz wydawanie paliw z baz. Minister cyfryzacji Krzysztof Gawkowski poinformował, że dostawy i płatności działały, choć część zakłóceń mogła się utrzymywać. Atak zakłócił obrót gazem na Towarowej Giełdzie Energii i wpłynął na operacje w Polsce, na Litwie (30 stacji) i w Czechach; w Czechach były problemy z realizacją zamówień hurtowych, w Warszawie opóźnienia w tankowaniu samolotów. Rafinerie, w tym płocka, pracowały — po odcięciu od systemów centralnych. Według Radio ZET atak wyglądał na ransomware z żądaniem okupu, ale pod nim ukryto oprogramowanie niszczące dane. Źródła „Rzeczpospolitej” typują wspieraną przez Rosję grupę Akira, która według Europolu od 2023 roku wymusiła 355 mln euro na 12 tys. firm. Nikt nie przyznał się oficjalnie do ataku; Gawkowski podkreśla, że sprawców nie ustalono. Tego samego dnia atakowany był Tauron, bez dowodów na związek. Gawkowski ostrzegł, że w 2027 roku Polskę może czekać nawet 10-krotnie więcej cyberataków.
+
+## Trzęsienie ziemi M7.2 u wybrzeży Hokkaido. Japonia wydała ostrzeżenie przed „megaquake”
+
+- URL: https://aievolutionnews.live/news/1005-trzesienie-ziemi-m7-2-u-wybrzezy-hokkaido-japonia-wydala-ostrzezenie-przed-megaquake/
+- Data: 2026-12-19
+- Kanał: Nauka
+- Źródło pierwotne: https://apnews.com/article/japan-earthquake-72-hokkaido-57d880a85382001640df3bd35cbeea68
+
+W piątek o 21:54 czasu lokalnego u wschodnich wybrzeży Hokkaido doszło do trzęsienia ziemi o magnitudzie 7,2 (później część agencji podała 7,4) na głębokości ok. 40 km. Japońska Agencja Meteorologiczna odnotowała maksymalną intensywność 5+ w 7-stopniowej skali, m.in. w miejscowości Betsukai. Nie było zagrożenia tsunami ani doniesień o zniszczeniach, a służby nie stwierdziły nieprawidłowości w elektrowniach jądrowych na Hokkaido i w Aomori. Mimo to JMA wydała w sobotę ostrzeżenie o zwiększonej aktywności sejsmicznej dla siedmiu prefektur i 182 gmin na północnym wschodzie kraju: prawdopodobieństwo trzęsienia o magnitudzie 8 lub większej w ciągu tygodnia wzrosło z ok. 0,1 do ok. 1 proc. Było to trzecie takie ostrzeżenie — wcześniej w kwietniu po wstrząsie M7.7 i w grudniu zeszłego roku. Agencja podkreśla, że nie jest to prognoza kolejnego trzęsienia, i apeluje o zapasy wody i żywności oraz sprawdzenie mocowania mebli. W 2011 roku trzęsienie M9.0 wywołało tsunami, które zabiło lub uznano za zaginionych ok. 18,5 tys. osób i uszkodziło elektrownię Fukushima Daiichi.
+
+## JWST dostarczył najmocniejszego dowodu na istnienie gwiazd populacji III
+
+- URL: https://aievolutionnews.live/news/1004-jwst-dostarczyl-najmocniejszego-dowodu-na-istnienie-gwiazd-populacji-iii/
+- Data: 2026-12-19
+- Kanał: Nauka
+- Źródło pierwotne: https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/
+
+Międzynarodowy zespół z Max Planck Institute for Extraterrestrial Physics i Uniwersytetu w Cambridge opisał w piątek obserwacje galaktyki Hebe, sąsiadującej z GN-z11, gdy wszechświat miał 440 mln lat. Teleskop Jamesa Webba (NIRSpec) nie wykrył w jej gazie żadnych pierwiastków cięższych od wodoru i helu, a metaliczność gazu jest niższa niż 2 proc. wartości słonecznej. To najlepszy dotąd dowód, że gaz jonizowały gwiazdy pierwszej generacji — populacji III — których astronomowie nigdy nie zaobserwowali bezpośrednio. Wyniki opisano w trzech pracach („Astronomy & Astrophysics Letters”, „MNRAS” i „Astrophysical Journal Letters”). Analizy sugerują, że gwiazdy Hebe miały średnio ponad 100 mas Słońca i tworzyły dwa skupiska, z których każde w co najmniej 50 proc. składa się z populacji III. Zespół odrzucił alternatywy: gwiazdy Wolfa-Rayeta, małą czarną dziurę i aktywny rdzeń GN-z11. Hebe może krążyć wokół GN-z11 jak karłowata galaktyka wokół Drogi Mlecznej.
+
+## USA wpisują 47 firm na listę eksportową, w tym indonezyjską spółkę Megaspeed
+
+- URL: https://aievolutionnews.live/news/1003-usa-wpisuja-47-firm-na-liste-eksportowa-w-tym-indonezyjska-spolke-megaspeed/
+- Data: 2026-12-19
+- Kanał: Technologia
+- Źródło pierwotne: https://www.investing.com/news/world-news/us-adds-47-entities-including-megaspeed-indonesia-to-trade-blacklist-5095441
+
+Departament Handlu USA dodał w piątek 47 firm z 12 jurysdykcji do listy podmiotów (Entity List), blokując im dostęp do zaawansowanych amerykańskich technologii bez licencji. Wśród nich jest indonezyjska spółka Megaspeed International Indonesia, a także działające w Malezji i Singapurze Aolani Cloud, ZData Computility i ZData Cloud oraz Novagate Cloud i Ubitus z Tajwanu i Japonii — powodem jest ryzyko przekazywania mocy obliczeniowej „zdalnym użytkownikom budzącym obawy”. Część firm dostała ostrzejszą kwalifikację „footnote 4”. Decyzja zapadła dzień po przesłuchaniu sekretarza handlu Howarda Lutnicka w komisji Senatu, gdzie senatorowie zarzucali mu bezczynność: w 2026 roku na listę trafiło tylko siedem firm, wobec 494 w 2024 roku. Megaspeed od listopada jest objęty śledztwem w sprawie przemytu chipów Nvidii do Chin; wątek osobisty to romans szefa Nvidii Jensena Huanga z byłą prezes Megaspeed Alice Huang, której przypisuje się domniemane związki z chińskim wywiadem. Lutnick zapowiedział nowe wymogi śledzenia chipów.
+
+## OpenAI zmienia tryb głosowy ChatGPT na GPT-Live-1.2 z wideo full-duplex
+
+- URL: https://aievolutionnews.live/news/1002-openai-zmienia-tryb-glosowy-chatgpt-na-gpt-live-1-2-z-wideo-full-duplex/
+- Data: 2026-12-19
+- Kanał: Sztuczna inteligencja
+- Źródło pierwotne: https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/
+
+OpenAI przełączył w piątek tryb głosowy ChatGPT na model GPT-Live-1.2. Nowość to tzw. full-duplex video: model może jednocześnie oglądać obraz z kamery lub udostępnianego ekranu i mówić, dzięki czemu daje wskazówki na żywo, np. gdy użytkownik klika w aplikacji. OpenAI twierdzi, że model dorównał lub pobił konkurencję na czterech z pięciu testów wideo. GPT-Live-1.2 jest domyślnym trybem głosowym dla planów Plus, Pro, Business i Enterprise; darmowi użytkownicy dostają audio-only wariant GPT-Live-1.2 Quip. W API rozliczenie jest za czas sesji: 0,05 dol. za minutę aktywnego audio, 0,07 dol. z wideo i 0,02 dol. w trybie oczekiwania. OpenAI dodało 15 głosów (łącznie 41 w 11 językach) oraz parametr speech_eagerness, który reguluje, jak szybko model zaczyna odpowiedź. Karta systemowa wymienia ograniczenia: model może przeoczyć szybkie ruchy, źle odczytać mały tekst albo twierdzić, że wykonał pominięty krok. Wcześniejszy tryb Advanced Voice wycofano w tym miesiącu, a kamera włącza się tylko za zgodą użytkownika.
+
+## Google wydał Gemini Helium — tańszy model do kodowania i automatyzacji
+
+- URL: https://aievolutionnews.live/news/1001-google-wydal-gemini-helium-tanszy-model-do-kodowania-i-automatyzacji/
+- Data: 2026-12-19
+- Kanał: Modele AI
+- Źródło pierwotne: https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html
+
+Google wydał w piątek Gemini Helium, model średniej klasy, który według firmy obniża koszt części zadań programistycznych o 20–30 proc. w porównaniu z Gemini Hydrogen. Koncern twierdzi, że Helium kończy tury kodowania nawet dwukrotnie szybciej i wprowadza o ponad 50 proc. mniej niechcianych zmian w kodzie, a deweloperzy anulują lub wycofują jego edycje o 40 proc. rzadziej niż w poprzedniku. Cennik zostaje na poziomie 1,50 dol. za milion tokenów wejściowych i 7,50 dol. za wyjściowe, z oknem kontekstu 1 mln tokenów; API zyskuje tryb „minimal thinking”. W rankingu Artificial Analysis Intelligence Index v5.1 Helium osiąga 55 punktów (Hydrogen 50, Claude Opus 5.5 też 55) przy ok. 3,80 dol. kosztu na zadanie wobec 11,99 dol. u Opusa — ale odsetek halucynacji wzrósł z 8 do 18 proc. Na AutomationBench v1.5 model zdobył 52 proc., wyprzedzając GPT-6.1 Terra i Claude Sonnet 5.5. Helium jest dostępny w Gemini API, AI Studio, Antigravity i aplikacji Gemini, a w wyszukiwarce u płatnych subskrybentów AI Pro i Ultra. Premierze towarzyszyły w piątek OpenAI GPT-Live-1.2 i Meta Muse Glimmer 1.5.
+
+## Dług Chin przekroczy 120 proc. PKB. Rentowność 10-letnich obligacji najniższa od 2000 roku
+
+- URL: https://aievolutionnews.live/news/1000-dlug-chin-przekroczy-120-proc-pkb-rentownosc-10-letnich-obligacji-najnizsza-od-2000-roku/
+- Data: 2026-12-19
+- Kanał: Biznes
+- Źródło pierwotne: https://www.bankier.pl/wiadomosc/inflacja-wciaz-zaskakuje-chiny-tona-w-dlugu-a-gpw-lapie-zadyszke-9242869.html
+
+Rentowność chińskich 10-letnich obligacji skarbowych spadła do 1,5 proc. — najniższego poziomu w danych sięgających 2000 roku — podczas gdy koszt pożyczania na Zachodzie przekroczył 4 proc. Jak opisuje „Financial Times”, tak historyczna rozbieżność wynika ze słabszego wzrostu i presji deflacyjnej w Państwie Środka. Skutki już widać na rynku długu: boom emisji obligacji w juanie wart jest 150 mld dol., a dług Chin ma przekroczyć 120 proc. PKB. Do tego wskaźnik cen dóbr konsumenckich w Chinach spada drugi miesiąc z rzędu, mimo że koszyk nadal jest droższy niż rok temu. Inwestorzy szukają więc alternatyw poza największą gospodarką świata: stratedzy HSBC i Citigroup wskazują Europę jako główny kierunek dywersyfikacji na 2027 rok, mimo zmienności wokół AI i drogiego transportu ropy. W tym samym czasie listopadowa inflacja bazowa w Polsce ponownie przekroczyła 3 proc. i zbliżyła się do szczytu z wakacji, a WIG20 po dwóch latach hossy ma według ankiety Bloomberga zyskać zaledwie 4 proc. do końca 2027 roku.
+
+## Bilans wybuchów w fabryce Prva Iskra pod Belgradem wzrósł do 16 zabitych
+
+- URL: https://aievolutionnews.live/news/999-bilans-wybuchow-w-fabryce-prva-iskra-pod-belgradem-wzrosl-do-16-zabitych/
+- Data: 2026-12-19
+- Kanał: Świat
+- Źródło pierwotne: https://apnews.com/article/serbia-blast-victims-factory-explosives-death-toll-9aa2cfcf4601081ba53e9f8a0533304c
+
+Serbskie Ministerstwo Spraw Wewnętrznych potwierdziło w piątek, że w serii wybuchów w państwowej fabryce amunicji Prva Iskra w Bariču pod Belgradem zginęło 16 osób — jeden strażak i 15 cywilów, w tym funkcjonariuszka żandarmerii. To podwyższenie bilansu z wcześniejszych 14 ofiar. Eksplozje miały miejsce w sobotę 12 grudnia nad ranem i zniszczyły znaczną część miasteczka; rannych zostało ponad 1700 osób, a służby wyciągnęły z gruzów 48 osób. Czerwony Krzyż szacuje, że ewakuowano około 6 tys. mieszkańców. Pożar udało się ugasić dopiero w środę 16 grudnia; w akcji brało udział 979 ratowników z sektora sytuacji kryzysowych. Prokuratura rozpoczęła w czwartek oględziny miejsca i zabezpieczyła zapisy monitoringu, ale przyczyna wybuchów nadal nie jest znana. W piątek trwało przeszukiwanie uszkodzonych domów i terenu zakładu, a dla dwóch ofiar wciąż ustalano tożsamość, dlatego liczba zabitych może jeszcze wzrosnąć. Barič leży ok. 20–30 km na południowy zachód od stolicy.
+
+## ONZ przyjęła rezolucję o stopniowym wycofaniu UNIFIL z Libanu do końca 2027 roku
+
+- URL: https://aievolutionnews.live/news/998-onz-przyjela-rezolucje-o-stopniowym-wycofaniu-unifil-z-libanu-do-konca-2027-roku/
+- Data: 2026-12-19
+- Kanał: Świat
+- Źródło pierwotne: https://aa.com.tr/en/world/morning-briefing-dec-19-2026/4164362
+
+Rada Bezpieczeństwa ONZ przyjęła w piątek francuski projekt rezolucji o stopniowym wycofaniu UN Interim Force in Lebanon (UNIFIL). Za dokumentem głosowało 13 państw, nikt nie był przeciw, a Rosja i Chiny wstrzymały się od głosu. Mandat misji wygasa 31 grudnia, co oznacza początek końca obecności sił pokojowych w południowym Libanie trwającej blisko 50 lat. Wycofanie ma się zakończyć do końca 2027 roku. Libański premier Nawaf Salam powitał rezolucję, mówiąc, że pomoże ona uniknąć próżni bezpieczeństwa na południu, ale zastrzegł, że dokument „nie osiągnął wszystkiego, na co liczyliśmy”. UNIFIL stacjonuje w Libanie od 1978 roku, a jego obecność stała się punktem spornym po wojnie Izraela z Hezbollahem. Decyzja RB ONZ zapadła w tym samym dniu, gdy izraelski premier Gadi Eisenkot zapowiedział rozbrojenie Hamasu w Strefie Gazy w ciągu 18 miesięcy i utrzymanie wojsk w enklawie. Region czeka teraz na to, kto — jeśli ktokolwiek — przejmie kontrolę nad południową granicą Libanu po wycofaniu sił ONZ.
+
+## Ukraina zaatakowała dronami kolejowe przęsło Mostu Krymskiego
+
+- URL: https://aievolutionnews.live/news/997-ukraina-zaatakowala-dronami-kolejowe-przeslo-mostu-krymskiego/
+- Data: 2026-12-19
+- Kanał: Świat
+- Źródło pierwotne: https://www.bbc.com/news/articles/cvglrr7804rro
+
+W nocy z 17 na 18 grudnia ukraińskie drony zaatakowały kolejowe przęsło Mostu Krymskiego. Rosyjskie ministerstwo transportu poinformowało, że ruch pociągów wznowiono po kilku godzinach przerwy — pierwsze doniesienia o wstrzymaniu ruchu pojawiły się około 9:30 czasu lokalnego, a wznowienie ogłoszono po 13:30. Wiceszef rosyjskiego rządu Marat Chusnullin przekazał, że inspekcja nie wykazała krytycznych uszkodzeń, choć „pewne ryzyka istnieją”. Nikt nie został ranny. To czwarty atak na most w ciągu nieco ponad miesiąca — 17 listopada ukraińskie rakiety Flamingo zawaliły fragment drogowej części przeprawy i jeden z dwóch łuków, a ruch samochodowy pozostaje wstrzymany. Kanały monitorujące donoszą o uszkodzeniu ponad 100 m torów i części łuku, ale nie są to dane potwierdzone oficjalnie; Kijów nie skomentował ataku. Ta 19-kilometrowa przeprawa jest kluczową trasą zaopatrzenia rosyjskich wojsk na Krymie, a Rosja coraz częściej korzysta z lądowego objazdu przez okupowane obwody doniecki i zaporoski. Atak nastąpił tydzień przed trzema świątecznymi zawieszeniami broni. W piątek na Krymie doszło też do awaryjnego blackoutu.
+
+## Nowy model gwiazd obniża szacowaną wydajność tworzenia gwiazd w galaktyce RUBIES-EGS-QG-1 do 30%
+
+- URL: https://aievolutionnews.live/news/996-nowy-model-gwiazd-obniza-szacowana-wydajnosc-tworzenia-gwiazd-w-galaktyce-rubies-egs-qg-1/
+- Data: 2026-12-18
+- Kanał: Nauka
+- Źródło pierwotne: https://phys.org/news/2026-12-stellar-impossible-galaxy.html
+
+Astronomowie odczytują wiek gwiazd z ich światła, porównując obserwacje z przewidywaniami modeli. W wielu takich obliczeniach zakładają, że proporcje pierwiastków przypominają te znane ze Słońca. Minjung Park z Uniwersytetu w Cambridge i jej współpracownicy sprawdzili, co się stanie, jeśli dla wczesnego Wszechświata zmienią to założenie.
+
+Masywne gwiazdy szybko wzbogacają otoczenie w tlen i magnez. Znaczna część żelaza pochodzi natomiast z wybuchów supernowych typu Ia, których wpływ na skład galaktyki staje się istotny po około miliardzie lat. Zespół uwzględnił większy udział tlenu i magnezu w stosunku do żelaza, a następnie ponownie przeanalizował dane z Kosmicznego Teleskopu Jamesa Webba i francuskiego obserwatorium NOEMA.
+
+Według nowej rekonstrukcji galaktyka przeszła krótki okres intensywnych narodzin gwiazd około 300 milionów lat przed chwilą, którą widzimy w teleskopie. Później proces gwałtownie wygasł. W szczytowym okresie wydajność nadal musiała sięgać około 60%. Do wyjaśnienia pozostaje więc, jak galaktyka tak szybko zamieniła dużą część gazu w gwiazdy.
+
+## Suno wprowadza Spin do remiksowania muzyki za pomocą suwaków
+
+- URL: https://aievolutionnews.live/news/995-suno-wprowadza-spin-do-remiksowania-muzyki-za-pomoca-suwakow/
+- Data: 2026-12-18
+- Kanał: Sztuczna inteligencja
+- Źródło pierwotne: https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/
+
+Punktem wyjścia może być gotowy zestaw ustawień albo własna piosenka stworzona wcześniej w Suno. Po wybraniu nastroju użytkownik dodaje instrumenty i reguluje ich intensywność podobnie jak głośność. Do zmiany stylu służy pole podzielone na cztery części. Aplikacja udostępnia też warianty zmian tekstu, a gotową wersję można zapisać na liście odtwarzania.
+
+Za generowanie muzyki nadal odpowiadają modele Suno v6. Aplikacja zamienia pozycje suwaków i pozostałe wybory na opis dla modelu. Jeśli wśród dostępnych ustawień brakuje konkretnego dźwięku, użytkownik może dopisać własną instrukcję. Według Jacka Brody’ego, szefa produktu w Suno, efekty kolejnych zmian słychać niemal od razu. Ma to ułatwić pracę osobom, które rozpoznają pożądane brzmienie, ale nie znają terminów potrzebnych do jego opisania.
+
+Wielkość puli Spin zależy od abonamentu i jest niezależna od kredytów na generowanie piosenek. Firma rozważa również oznaczanie utworów, w które autor włożył więcej własnej pracy. Nie ustaliła jeszcze, jakie kryteria musiałby spełnić remiks, żeby otrzymać takie oznaczenie.
+
+## Sejm wskazał, kto skontroluje pochodzenie kawy, drewna i innych towarów objętych EUDR
+
+- URL: https://aievolutionnews.live/news/994-sejm-wskazal-kto-skontroluje-pochodzenie-kawy-drewna-i-innych-towarow-objetych-eudr/
+- Data: 2026-12-18
+- Kanał: Polska
+- Źródło pierwotne: https://www.portalsamorzadowy.pl/polityka-i-spoleczenstwo/sejm-za-ustawa-ws-kontroli-i-ochrony-rynku-przed-produktami-z-wylesionych-terenow,688906.html
+
+Unijne rozporządzenie EUDR obowiązuje bezpośrednio w państwach członkowskich, ale każde z nich musi wyznaczyć organy odpowiedzialne za kontrole i określić ich uprawnienia. W polskiej ustawie posłowie podzielili nadzór według rodzaju surowca. Inspekcja Weterynaryjna ma odpowiadać za bydło i produkty z niego pochodzące, a Inspekcja Ochrony Środowiska za drewno i kauczuk.
+
+Kawą, kakao, palmą olejową i soją zajmie się Inspekcja Jakości Handlowej Artykułów Rolno-Spożywczych. Przepisy dotyczą również wybranych gotowych wyrobów. Oznacza to, że obowiązek sprawdzenia pochodzenia surowca może dotyczyć między innymi firm wprowadzających na rynek czekoladę, opony pneumatyczne lub drewniane meble. Przedsiębiorcy muszą prześledzić łańcuch dostaw i udokumentować dochowanie należytej staranności.
+
+Resort klimatu wskazał dwa terminy rozpoczęcia stosowania unijnych wymogów. Dla dużych i średnich przedsiębiorstw to 30 grudnia 2026 roku, a dla mikrofirm i małych przedsiębiorstw 30 czerwca 2027 roku. Terminy te wynikają z regulacji unijnej, niezależnie od kalendarza prac nad polską ustawą.
+
+## Pekin zapowiada rozmowy z USA o przedłużeniu rozejmu handlowego po 10 stycznia
+
+- URL: https://aievolutionnews.live/news/993-pekin-zapowiada-rozmowy-z-usa-o-przedluzeniu-rozejmu-handlowego-po-10-stycznia/
+- Data: 2026-12-18
+- Kanał: Świat
+- Źródło pierwotne: https://www.nbcnews.com/world/china/us-china-working-extend-trade-truce-beijing-says-rcna615116
+
+Donald Trump i Xi Jinping rozmawiali we wtorek przy kolacji podczas szczytu G20. Było to ich czwarte osobiste spotkanie w tym roku. Amerykański prezydent już w ubiegłym tygodniu mówił, że rozejm zostanie przedłużony, ale po rozmowie z Xi nie podał szczegółów. W czwartek rzeczniczka chińskiego resortu handlu Huang Ling zapowiedziała dalsze kontakty urzędników obu państw.
+
+Obecne zasady obowiązują po szczycie z października 2025 roku. Ograniczają do 20% stawkę ceł na chińskie towary wprowadzonych podczas drugiej kadencji Trumpa. Po stronie Pekinu porozumienie przewiduje wyjątki od kontroli eksportu surowców krytycznych, w tym niektórych pierwiastków ziem rzadkich. Dla producentów korzystających z tych materiałów ważne będzie utrzymanie wyjątków nawet wtedy, gdy same stawki celne pozostaną bez zmian.
+
+Osobne uzgodnienie przewiduje obniżki ceł na import towarów niestrategicznych o wartości 30 miliardów dolarów po każdej stronie. Według Reutersa nadal czeka ono na wdrożenie. Samo przedłużenie rozejmu nie przesądza więc o terminie tych obniżek.
+
+## Lovable pozwala tworzyć i zgłaszać do sklepów aplikacje na iOS i Androida
+
+- URL: https://aievolutionnews.live/news/992-lovable-pozwala-tworzyc-i-zglaszac-do-sklepow-aplikacje-na-ios-i-androida/
+- Data: 2026-12-18
+- Kanał: Technologia
+- Źródło pierwotne: https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/
+
+W kwietniu Lovable wydało własną aplikację mobilną, w której użytkownik mógł głosem lub tekstem zlecać budowę stron i aplikacji internetowych. Grudniowa zmiana dotyczy tego, co powstaje na końcu pracy. Narzędzie korzysta z Expo i React Native, dzięki czemu gotowy program używa standardowych elementów interfejsu telefonu. Autor może sprawdzić jego działanie na własnym urządzeniu.
+
+Platforma prowadzi również przez przygotowanie zaplecza aplikacji i kont potrzebnych do dystrybucji. Podczas pracy wskazuje wymagania sklepów, w tym certyfikaty do podpisania programu, informacje o prywatności, zrzuty ekranu i konto testowe dla recenzenta. O przyjęciu aplikacji nadal decyduje sklep. Jeśli recenzent zgłosi uwagi, autor może wkleić je do Lovable i zlecić poprawki.
+
+Budowa aplikacji mobilnych zużywa te same kredyty co praca nad wersją internetową. Do końca grudnia firma oferuje jednorazowo na każdym koncie do 20 kredytów na dodanie pierwszej aplikacji mobilnej. Wśród projektów, które zespół opublikował już w sklepach, jest Nota do dzielenia rachunków.
+
+## Konfetti bez zamiatania. Na TikToku filtr trafia w rytm „Boom Clap”
+
+- URL: https://aievolutionnews.live/news/1037-konfetti-bez-zamiatania-na-tiktoku-filtr-trafia-w-rytm-boom-clap/
+- Data: 2026-12-17
+- Kanał: Virale
+- Źródło pierwotne: https://www.tiktok.com/@marianamiamorch/video/7720326531607760134
+
+„Ten filtr oszczędził mi zamiatania całej podłogi” – tak można przetłumaczyć hiszpański napis na filmie @marianamiamorch z 17 grudnia. W różowym świetle widać uniesione ręce, szeroki uśmiech i deszcz błyszczących drobinek. TikTok podaje przy tym nagraniu nazwę efektu: Boom Clap Confetti.
+
+U @assia_mouna23 sceneria jest znacznie spokojniejsza. Autorka siedzi po turecku przed łóżkiem, a nad jej otwartymi dłońmi widać srebrzyste paski. W opisie filmu z 16 grudnia są tylko emoji. Nie ma oznaczenia tego samego filtra, więc z samego wyglądu konfetti trudno rozstrzygnąć, jak powstała ta wersja.
+
+Obie twórczynie wybrały za to dokładnie ten sam fragment muzyczny. Na TikToku widnieje pod nazwą „boom clap”. W tym formacie najpierw porusza się ustami do słów piosenki, a na mocne uderzenie w refrenie cały kadr wypełnia konfetti.
+
+Żeby powtórzyć ten żart, otwórz dźwięk z jednego z filmów. Ustaw telefon tak, żeby nad głową zostało miejsce na błyszczący deszcz. Najpierw nagraj próbę bez efektu i sprawdź, czy na „boom” dłonie są już w górze. Jeśli filtr nie jest dostępny na Twoim koncie, możesz w tym samym momencie nałożyć konfetti w montażu.
+
+## „Doomsday” w pięć sekund. TikTok podkłada filmowy dialog pod rozmowy z bliskimi
+
+- URL: https://aievolutionnews.live/news/1038-doomsday-w-piec-sekund-tiktok-podklada-filmowy-dialog-pod-rozmowy-z-bliskimi/
+- Data: 2026-12-16
+- Kanał: Virale
+- Źródło pierwotne: https://www.tiktok.com/@tarayummy/video/7719758951851642126
+
+Jak delikatnie zasugerować rodzicom, że czas się wyprowadzić? U @tarayummy wystarcza jedno zdanie na ekranie. W kadrze jest tylko ona, z dłonią przy włosach. Rodziców nie widać, a ich rolę w scence przejmuje głos z nagrania o filmie.
+
+W dialogu pada pytanie o tytuł. Dwa razy słyszymy „Doomsday”, a zaraz potem krótką wymianę zdań: „Podoba ci się? – Niespecjalnie. – Okej”. To ostatnie, zdawkowe „okej” zamyka rozmowę, zanim ktokolwiek zdąży obronić swój pomysł.
+
+W drugim klipie @cadyebs leży na poduszkach. Z napisu dowiadujemy się, że chce opowiadać w internecie o całym swoim życiu. W jej żarcie odbiorcą tej nowiny jest mąż, który wyjątkowo ceni sobie prywatność. Autorka nie pokazuje prawdziwej rozmowy z nim.
+
+Oba filmy pojawiły się 16 grudnia. TikTok przypisuje im różne ścieżki dźwiękowe, ale w obu po mniej więcej dwóch i pół sekundy pada to samo pytanie o opinię. To ważna wskazówka przy nagrywaniu własnej wersji: umieść pomysł i adresata w podpisie już na pierwszej klatce. Jeśli widz dopiero przy odpowiedzi dowie się, kto z kim rozmawia, przegapi puentę.

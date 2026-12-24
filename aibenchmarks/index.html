@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="pl" data-theme="dark">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Benchmarks – ranking modeli AI, ceny API i testy agentów</title>
+  <meta name="description" content="Porównaj wyniki, koszt i czas modeli tekstowych, obrazów, wideo i agentów kodujących. Dane: Artificial Analysis, Arena i OpenRouter.">
+  <link rel="canonical" href="https://aievolutionnews.live/aibenchmarks/"><link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="../fonts/fonts.css"><link rel="stylesheet" href="./models.css?v=4"><link rel="stylesheet" href="./benchmark.css?v=7"><style id="platform-css">
+/* ============================================================
+   AI BENCHMARKS — platform skin (portal AI Evolution News)
+   Nakładka po models.css / benchmark.css — ujednolica z newsroomem.
+   ============================================================ */
+:root{--canvas:#0a0c0f;--bg:#0a0c0f;--panel:#12161b;--surface:#12161b;--surface2:#1a2027;
+  --line:#242b33;--muted:#9aa4af;--text:#edf0f3;--accent:#f7c13b;--focus:#f7c13b}
+html[data-theme="light"]{--bg:#f3f4f1;--canvas:#f3f4f1;--panel:#ffffff;--surface:#ffffff;--surface2:#edf0ec;
+  --line:#dce1e0;--muted:#58616b;--text:#0e1317;--accent:#8a6500;--focus:#775600}
+html{scroll-padding-top:86px}
+body{background:radial-gradient(1100px 440px at 50% -200px,color-mix(in srgb,var(--accent) 8%,transparent),transparent 70%),var(--bg)!important;
+  font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+.shell{width:min(1320px,calc(100% - 48px))}
+h1,h2,h3{font-family:var(--font-display)}
+h2{font-size:22px;letter-spacing:-.025em;line-height:1.15}
+h2 .bi{color:var(--accent)}
+
+/* ---------- TICKER + HEADER ---------- */
+.bticker{display:flex;align-items:center;gap:0;height:32px;overflow:hidden;background:var(--panel);border-bottom:1px solid var(--line);font:600 11px/1 var(--font-mono);letter-spacing:.04em}
+.bticker b{flex:none;height:100%;display:flex;align-items:center;padding:0 14px;background:var(--accent);color:#0b0d0e;letter-spacing:.12em;font-size:10.5px}
+.btk-track{display:flex;align-items:center;gap:26px;white-space:nowrap;padding-left:22px;color:var(--muted);animation:btk 44s linear infinite}
+.btk-track span{display:inline-flex;align-items:center;gap:8px}
+.btk-track span::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--accent)}
+@keyframes btk{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.btk-track{animation:none}}
+.topbar{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--bg) 86%,transparent);
+  backdrop-filter:blur(16px) saturate(1.3);border-bottom:1px solid var(--line)}
+.nav{height:64px;gap:14px}
+.brand img{width:32px;height:32px}
+.brand span{font:700 18px/1 var(--font-display);letter-spacing:-.01em;white-space:nowrap;color:var(--text)}
+.brand span b{color:var(--muted);font-weight:600}
+.nav nav{gap:4px;margin-left:8px}
+.nav nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:999px;font:600 13px/1 var(--font-body);
+  color:var(--muted);text-decoration:none;border:1px solid transparent}
+.nav nav a:hover{color:var(--text);background:var(--surface2);border-color:var(--line)}
+.nl-back{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);
+  background:var(--surface);color:var(--text);font:600 13px/1 var(--font-body);text-decoration:none;white-space:nowrap}
+.nl-back:hover{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,var(--surface))}
+.icon-button{border-radius:12px;background:var(--surface);border:1px solid var(--line);color:var(--text)}
+.icon-button:hover{border-color:var(--accent)}
+
+/* ---------- HERO ---------- */
+#bench{padding-bottom:8px}
+.vtitle{padding:30px 0 20px;border:0!important;background:none!important;overflow:visible!important;display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.vtitle:before{display:none!important}
+.brandtitle{min-width:0}
+.brandtitle h1{font-size:clamp(34px,4.2vw,54px);line-height:1.02;letter-spacing:-.04em;font-weight:700}
+#bench h1 span{color:var(--accent)}
+.brandtitle p{margin:12px 0 0;color:var(--muted);font:400 16px/1.45 var(--font-body);max-width:54ch}
+#tabs3{gap:8px;padding:0}
+#tabs3 button{min-height:48px;padding:12px 18px;border-radius:12px;background:var(--panel);border:1px solid var(--line);
+  font:600 14px/1 var(--font-body);color:var(--text);gap:9px}
+#tabs3 button:hover{transform:translateY(-1px)}
+#tabs3 button[aria-pressed="true"]{background:color-mix(in srgb,var(--tone) 16%,var(--panel));border-color:var(--tone);color:var(--text);
+  box-shadow:0 0 0 1px color-mix(in srgb,var(--tone) 40%,transparent) inset}
+#tabs3 svg{width:19px;height:19px}
+#tabs3:after{display:none}
+.vline{margin:12px 0;padding:10px 0;border-top:1px solid var(--line)}
+#types3{color:var(--accent);font:700 11px/1 var(--font-mono);letter-spacing:.12em;text-transform:uppercase}
+#types3 button,.vtest{font-size:12px;min-height:38px}
+#src3{color:var(--muted);font:500 12px/1.4 var(--font-mono);letter-spacing:.02em;text-decoration:underline;text-underline-offset:3px}
+#src3:hover{color:var(--text)}
+
+/* ---------- SEKCJE / KARTY ---------- */
+#help3,#facts3,#insight3,#table3,#map3,#pick3,.vcard,.panel,.ranking-section,.methodology,.work{
+  background:var(--panel)!important;border:1px solid var(--line)!important;border-radius:16px!important;
+  box-shadow:0 1px 2px rgba(0,0,0,.35),0 18px 40px -30px rgba(0,0,0,.8)}
+#help3{padding:18px 20px;margin-top:10px}
+#help3 label,#help3 summary{color:var(--text)}
+#help3 select,#job3{min-height:44px;border-radius:10px;background:var(--surface2);border:1px solid var(--line);padding:0 12px}
+#advice3{font-weight:600}
+#insight3{margin:12px 0;padding:16px 18px;border-left:3px solid var(--accent)!important;font-size:15px}
+#facts3{margin-top:12px;padding:4px}
+#facts3>div{padding:14px 16px}
+#cards3{gap:10px;margin-top:12px}
+.vcard{padding:18px;border:1px solid color-mix(in srgb,var(--series) 55%,var(--line))!important;
+  background:linear-gradient(170deg,color-mix(in srgb,var(--series) 10%,var(--panel)),var(--panel) 42%)!important}
+.vcard .vname b{background:color-mix(in srgb,var(--series) 88%,var(--panel));color:#0a0c0f}
+.vcard .vscore{font-family:var(--font-display)}
+.vtag{color:var(--muted);font-size:12px;letter-spacing:.04em}
+.vgrid{gap:12px}
+#map3,#pick3{padding:18px}
+.vline h2{margin:0}
+#find3,#order3{min-height:44px;border-radius:10px;background:var(--surface2);border:1px solid var(--line);padding:0 12px}
+
+/* ---------- NARZĘDZIA / ANALIZA ---------- */
+#tools3{margin-top:26px}
+#tools3>h2{font-size:26px;letter-spacing:-.03em;padding:10px 0 12px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px}
+#tools3>h2:before{content:'';width:5px;height:26px;border-radius:2px;background:var(--accent);display:block}
+.dates{color:var(--muted);font:500 12px/1.4 var(--font-mono);padding:8px 0 4px}
+.dates b{color:var(--text)}
+.lab .atlas,.lab .versus,.lab .work,#budget{border-radius:16px}
+#dashboard .dashboard{display:grid;gap:12px}
+.panel{padding:18px!important}
+.panel-heading h2,.section-heading h2{font-size:20px}
+.tabs button{border-radius:999px;min-height:44px;padding:0 14px;background:var(--surface2);border:1px solid var(--line)}
+.tabs button.active{background:var(--text)!important;color:var(--bg)!important;border-color:var(--text)!important}
+.model-row{border-radius:12px}
+.model-list{background:none!important;border:0!important}
+#ranking .search-wrap input,#ranking select{min-height:44px;border-radius:10px;background:var(--surface2);border:1px solid var(--line)}
+#usecases button{border-radius:10px}
+#load-plan{min-height:44px}
+#metodologia{margin-top:26px;padding:22px 24px}
+#metodologia h2{font-size:24px}
+.method-copy p{color:var(--muted);font-size:14px;line-height:1.65}
+#metodologia strong{color:var(--text)}
+.source-links a{border-radius:999px;border:1px solid var(--line);padding:8px 12px;min-height:44px;display:inline-flex;align-items:center;text-decoration:none;font-size:12.5px;color:var(--accent);margin:4px 6px 0 0}
+.source-links a:hover{border-color:var(--accent)}
+
+/* ---------- STOPKA ---------- */
+.shell.footer{border-top:1px solid var(--line);margin-top:34px;padding:20px 0 34px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+  font:500 11px/1.5 var(--font-mono);letter-spacing:.04em;color:var(--muted)}
+.shell.footer .bfoot-links{display:flex;gap:6px;flex-wrap:wrap}
+.shell.footer .bfoot-links a{min-height:44px;display:inline-flex;align-items:center;padding:0 12px;border-radius:999px;
+  border:1px solid var(--line);color:var(--text);text-decoration:none;font:600 12px/1 var(--font-body)}
+.shell.footer .bfoot-links a:hover{border-color:var(--accent)}
+#ai-toggle{min-height:44px;border-radius:999px;padding:0 12px;border:1px solid var(--line);background:var(--surface);color:var(--text);font:600 12px/1 var(--font-body);cursor:pointer}
+#ai-disclosure{flex:1 0 100%;font-size:11.5px;line-height:1.6;color:var(--muted);max-width:90ch}
+
+/* ---------- RESPONSIVE ---------- */
+@media(max-width:980px){
+  .nav{height:58px}.nav nav{display:none}
+  .vtitle{padding:22px 0 14px}
+  #tabs3 button{padding:10px 14px;min-height:44px;font-size:13px}
+}
+@media(max-width:640px){
+  .shell{width:calc(100% - 28px)}
+  .ctl,.qty,.vfields,.input-grid{gap:8px}
+  h1{font-size:34px}
+  .vtitle{align-items:flex-start;gap:14px}
+  .nl-back{padding:0 12px}
+  #tabs3{width:100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+  #tabs3 button{padding:10px 6px;flex-direction:column;gap:6px;font-size:12px}
+  .bticker{border-bottom:0}
+  .btk-track{animation-duration:60s}
+  #metodologia{padding:18px}
+  .vcard{padding:14px}
+}
+</style>
+  <meta property="og:type" content="website"><meta property="og:title" content="AI Benchmarks – ranking modeli AI | AI Evolution News"><meta property="og:description" content="Porównaj jakość, koszt i czas najlepszych modeli AI."><meta property="og:url" content="https://aievolutionnews.live/aibenchmarks/"><meta property="og:image" content="https://aievolutionnews.live/aibenchmarks/preview.png?v=5"><meta name="twitter:card" content="summary_large_image">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('aien-theme')==='light'?'light':'dark'}catch(e){}</script><script defer src="./lens.js?v=5"></script><script src="./benchmark.js?v=7" defer></script><script src="./models.js?v=4" defer></script>
+<meta property="og:locale" content="pl_PL"><meta property="og:site_name" content="AI Evolution News"><meta property="og:image:alt" content="AI Benchmarks – porównanie wyników i cen agentów kodujących"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "AI Benchmarks", "url": "https://aievolutionnews.live/aibenchmarks/", "inLanguage": "pl-PL", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "description": "Porównywarka wyników i cen modeli AI z kalkulatorem budżetu.", "isPartOf": {"@type": "WebSite", "name": "AI Evolution News", "url": "https://aievolutionnews.live/"}}</script><link rel="stylesheet" href="./compare2.css?v=1">
+</head>
+<body>
+<div class="bticker" aria-hidden="true"><b>LIVE</b><div class="btk-track"><span>Wyniki: Artificial Analysis</span><span>Ceny API: OpenRouter</span><span>Preferencje: Text Arena</span><span>Porównaj wynik, koszt i czas zadania</span><span>Kalkulator kosztu API dla pary modeli</span><span>Porównywarka modeli AI Evolution News</span><span>Wyniki: Artificial Analysis</span><span>Ceny API: OpenRouter</span><span>Preferencje: Text Arena</span><span>Porównaj wynik, koszt i czas zadania</span><span>Kalkulator kosztu API dla pary modeli</span><span>Porównywarka modeli AI Evolution News</span></div></div>
+<header class="topbar"><div class="shell nav"><a class="brand" href="/" aria-label="AI Evolution News: strona główna"><img src="../images/aie-logo.png" alt=""><span>AI EVOLUTION <b>NEWS</b></span></a><nav aria-label="Nawigacja strony"><a href="#help3">Zadanie</a><a href="#map3">Wykres</a><a href="#pick3">Budżet</a><a href="#table3">Ranking</a><a href="#metodologia">Metodologia</a></nav><a class="nl-back" href="/">← Newsy</a><button id="theme" class="icon-button" type="button" aria-label="Zmień motyw" title="Zmień motyw"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"/></svg></button></div></header>
+<main class="shell"><section id="bench" data-kind="text"><div class="vtitle"><div class="brandtitle"><h1>AI <span>Benchmarks</span></h1><p>Najlepszy model do Twojego zadania — wynik, cena, czas.</p></div><div id="tabs3" role="group" aria-label="Kategoria"><button type="button" data-format="text" aria-pressed="true"><svg class="bi" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Tekst</button><button type="button" data-format="video"><svg class="bi" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h12v14H3z M15 10l6-4v12l-6-4z"/></svg>Wideo</button><button type="button" data-format="image"><svg class="bi" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h18v18H3z M3 16l5-5 4 4 3-3 6 6M15 8h1"/></svg>Obrazy</button><button data-format="coding"><svg class="bi" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 6l-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></svg>Kod</button></div></div>
+<div class="vline"><div id="types3"></div><a id="src3" target="_blank" rel="noopener"></a></div>
+<div id="loader3" role="status">Wczytuję wyniki…</div><div id="ready3" hidden>
+<section id="bests" aria-label="Najlepszy model do zadania"><div class="bests-head"><h2 id="bestsTitle">Najlepszy model</h2><span id="bestsHint">Wybierz zadanie</span></div><div id="bestsList" role="group" aria-label="Rodzaj zadania"></div></section>
+<section id="help3" aria-labelledby="ask3"><div><label for="job3" id="ask3">Co chcesz zrobić?</label><select id="job3"></select></div>
+<div><p id="advice3" aria-live="polite"></p><details><summary>Co mierzy ten test i jak czytać wyniki?</summary><p id="intro3"></p><dl id="terms3"></dl></details></div></section>
+<div class="vline"><h2 id="title3"></h2><div id="size3" role="group" aria-label="Liczba modeli"><span>Porównaj</span><button>2</button><button>3</button><button>4</button></div></div>
+<div id="facts3"></div><div id="insight3"></div><div id="cards3"></div><div class="vgrid"><section id="map3"><h2><svg aria-hidden="true" viewBox="0 0 24 24" class="bi"><path d="M4 19V5m0 14h16M8 14l4-5 3 2 5-7"/></svg>Porównaj wynik i koszt</h2><div id="chartTabs3" role="group" aria-label="Zakres wykresu"><button data-range="picked" aria-pressed="true">Wybrane</button><button data-range="all" aria-pressed="false">Wszystkie</button></div><p id="guide3"></p><div id="graph3" aria-label="Wynik i koszt każdego modelu"></div><div id="point3" role="status"></div></section>
+<section id="pick3"><h2><svg aria-hidden="true" viewBox="0 0 24 24" class="bi"><path d="M4 7h15q2 0 2 2v9q0 2-2 2H5q-2 0-2-2V7q0-2 2-2l12-2v4m4 5h-6v4h6"/></svg>Co zmieści się w budżecie?</h2><div class="vfields"><label><span id="units3"></span><input id="qty3" type="number" min="1" max="1000000"></label><label>Budżet w USD<input id="cash3" type="number" min="0" step="0.01"></label></div><div id="quick3"><button>10</button><button>100</button><button>1000</button></div><div id="answer3" aria-live="polite"></div></section></div>
+<section id="table3"><div class="vline"><h2><svg aria-hidden="true" viewBox="0 0 24 24" class="bi"><path d="M4 19v-7h4v7zm6 0V5h4v14zm6 0V9h4v10z"/></svg>Ranking</h2><input type="search" placeholder="Szukaj modelu" aria-label="Szukaj w rankingu" id="find3"><select id="order3" aria-label="Sortuj ranking"></select></div><div id="rows3"></div></section><h2 class="method-title">Jak czytać wyniki?</h2><p id="method3"></p><p class="interpret">Wynik porównuj w obrębie jednego testu. Arena i Artificial Analysis stosują różne skale. Ceny podajemy w USD, a koszt serii liczymy jako liczbę generacji lub zadań pomnożoną przez koszt jednostkowy. To szacunek, nie cena abonamentu.</p></div></section>
+</div>
+<div id="tools3"><h2>Tekst: analiza pary i kalkulatory API</h2><div class="dates"><span>Testy i ceny <b id="updated"></b></span> · Text Arena <b id="arena-date"></b></div><div id="status" role="status">Ładowanie…</div><div id="dashboard" hidden><div id="leaders" aria-label="Liderzy zestawienia"></div>
+<section id="compare" class="lab" aria-label="Porównanie dwóch modeli">
+<article class="atlas panel"><div class="labHead"><h2>Wynik a koszt zadania</h2><span id="coverage"></span></div>
+<p class="hint">Wyżej to lepszy wynik AA. Im dalej w lewo, tym taniej.</p>
+<div id="plot"></div><div class="mapFoot"><span class="dashed">Najwyższy wynik przy danym budżecie</span><span>USD / zadanie AA · skala log.</span></div>
+<p class="readout" id="readout"></p></article>
+<article class="versus panel"><div class="labHead"><h2>Porównaj modele</h2><button id="exchange" aria-label="Zamień modele miejscami" title="Zamień modele"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h17l-5-5M21 16H4l5 5"/></svg></button></div>
+<div class="pair"><label><span>A</span><select id="leftModel" aria-label="Model A"></select></label><label><span>B</span><select id="rightModel" aria-label="Model B"></select></label></div>
+<div id="facts"></div><p id="conclusion" aria-live="polite"></p></article></section>
+<section id="budget" aria-label="Koszt pary modeli"><div><h2>Koszt API pary A/B</h2><p class="hint">OpenRouter · USD za podany wolumen</p></div>
+<label>Tokeny wejściowe<input id="volIn" type="number" inputmode="numeric" min="0" step="1" value="1000000"></label>
+<label>Tokeny wyjściowe<input id="volOut" type="number" inputmode="numeric" min="0" step="1" value="200000"></label>
+<div id="totals" aria-live="polite"></div></section><section id="work" class="work panel" aria-labelledby="work-title"><div class="work-head"><h2 id="work-title">Jaki model do pracy?</h2><div id="usecases" role="group" aria-label="Rodzaj pracy"></div></div>
+<div class="duo"><div class="pick" aria-live="polite"><div class="kicker" id="reason"></div><div class="identity"><img id="work-logo" src="./logos/claude.svg" width="52" height="52" alt=""><div><h3 id="winner"></h3><p id="variant"></p></div></div><p id="advice"></p><a href="#calculator" id="load-plan">Przelicz ten przykład ↓</a></div>
+<div class="compare"><div class="compare-head"><h3 id="bill"></h3><span class="legend"><span>Wejście</span><span>Wyjście</span></span></div><p id="usage"></p><div id="bills"></div><p class="hint" id="scale">Wybierz wiersz, by przenieść koszt do kalkulatora.</p></div></div></section><section class="dashboard" aria-label="Porównanie i kalkulator"><article class="panel chart-panel"><div class="panel-heading"><div><h2>Top 5 modeli</h2><p id="chart-description">Najwyższy wynik w Intelligence Index.</p></div></div><div class="tabs" role="group" aria-label="Wybierz miarę wykresu"><button class="active" data-metric="aa" type="button">Inteligencja</button><button data-metric="cost" type="button">Koszt zadania</button><button data-metric="time" type="button">Czas</button><button data-metric="input" type="button">Cena wejścia</button><button data-metric="arena" type="button">Text Arena</button></div><div id="chart" class="chart"></div><p class="chart-note" id="chart-note"></p></article>
+<article class="panel calculator" id="calculator"><div class="panel-heading"><div><h2>Kalkulator jednego modelu</h2><p>Osobna wycena projektu, niezależna od pary A/B.</p></div><svg class="calc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8v4H8zM8 14h2m4 0h2m-8 4h2m4 0h2"/></svg></div><label for="model-select">Model</label><select id="model-select"></select><div class="input-grid"><div><label for="input-tokens">Tokeny wejściowe</label><input id="input-tokens" type="number" min="0" step="1" value="1000000" inputmode="numeric"></div><div><label for="output-tokens">Tokeny wyjściowe</label><input id="output-tokens" type="number" min="0" step="1" value="1000000" inputmode="numeric"></div></div><div class="estimate"><span>Szacowany koszt <small>USD</small></span><strong id="estimate">…</strong></div><p class="fine-print">Ceny bazowe OpenRouter za tokeny wejściowe i wyjściowe. Rzeczywisty koszt może się różnić.</p></article></section>
+<section id="ranking" class="ranking-section"><div class="section-heading"><div><h2>Ranking modeli</h2><p>Kliknij nazwę, by zobaczyć testy, lub cenę, by sprawdzić ofertę API.</p></div><span id="count" class="count"></span></div><div class="controls"><div class="search-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/></svg><input id="search" type="search" placeholder="Szukaj modelu lub dostawcy" aria-label="Szukaj modelu lub dostawcy"></div><div class="sort-wrap"><label for="sort">Sortuj według</label><select id="sort"><option value="aa">Inteligencja: najwyższa</option><option value="cost">Koszt zadania: najniższy</option><option value="time">Czas: najkrótszy</option><option value="input">Cena wejścia: najniższa</option><option value="output">Cena wyjścia: najniższa</option><option value="arena">Text Arena: najwyższy</option><option value="name">Nazwa: alfabetycznie</option></select></div></div><div class="table-head" aria-hidden="true"><span>MODEL</span><span>INTELIGENCJA <i>AA</i></span><span>KOSZT <i>AA / ZAD.</i></span><span>CZAS <i>AA / ZAD.</i></span><span>API <i>WEJ. / WYJ.</i></span><span>KONTEKST</span><span>ARENA</span></div><div id="model-list" class="model-list"></div><p id="empty" class="empty" hidden>Nie znaleziono modeli. Spróbuj innej frazy.</p><p class="under-table">Ceny API w USD za 1 mln tokenów. Pozycja odpowiada bieżącemu sortowaniu i wyszukiwaniu.</p></section></div>
+<section id="metodologia" class="methodology"><div><h2>Źródła i metodologia</h2></div><div class="method-copy"><p><strong>Mapa wyników.</strong> Jedna kropka to jeden wariant. Oś pozioma pokazuje koszt zadania testowego w USD. Równe odległości oznaczają ten sam mnożnik ceny. Przerywana linia pokazuje najlepszy osiągalny wynik AA przy rosnącym budżecie, a nie zmianę w czasie. Pokrywające się punkty można rozróżnić w selektorach A i B. Koszt własnego projektu liczymy oddzielnie, bez rabatów, pamięci podręcznej i dodatkowych opłat.</p><p><strong>Wybór do pracy</strong> to propozycja redakcji na podstawie ogólnego wyniku AA i bazowych stawek API, a nie osobny test kodowania, pisania czy analizy dokumentów. Liczby tokenów są przykładowe. W ramach budżetu wygrywa najwyższy wynik AA, przy remisie niższy koszt. Wiersze podają też koszt alternatyw, nawet jeśli przekraczają budżet. Paski pokazują skład rachunku w USD, od zera do najdroższej widocznej opcji.</p><p><strong>Inteligencja AA</strong> to Artificial Analysis Intelligence Index. <strong>Koszt</strong> w USD i <strong>czas</strong> w minutach dotyczą zadania mierzonego przez Artificial Analysis. Miary opisują różne właściwości modelu i nie są łączone w jeden wynik.</p><p><strong>API</strong> pokazuje bazowe ceny wejścia i wyjścia OpenRouter za 1 mln tokenów. <strong>Text Arena</strong> to ocena preferencji użytkowników; pokazujemy ją tylko dla dokładnie dopasowanego wariantu z TOP 15. Brak dopasowania oznaczamy kreską. Datę rankingu Arena podajemy osobno. Porównujemy wybrane modele z dostępną ceną i kompletem pomiarów.</p><div class="source-links"><a href="https://artificialanalysis.ai/leaderboards/models" target="_blank" rel="noopener noreferrer">Artificial Analysis ↗</a><a href="https://openrouter.ai/models" target="_blank" rel="noopener noreferrer">OpenRouter ↗</a><a href="https://arena.ai/leaderboard/text" target="_blank" rel="noopener noreferrer">Text Arena ↗</a><a href="https://artificialanalysis.ai/methodology/intelligence-benchmarking" target="_blank" rel="noopener noreferrer">Metodologia AA ↗</a></div></div></section></div></div></section></main>
+<footer class="shell footer"><div class="bfoot-links"><a href="/">Strona główna</a><a href="/archiwum/">Archiwum depesz</a></div><span>© AI Evolution News</span><button id="ai-toggle" type="button" aria-expanded="false" aria-controls="ai-disclosure">Jak korzystamy z AI? <span>+</span></button><p id="ai-disclosure" hidden>Przy tworzeniu tej strony wykorzystano narzędzia sztucznej inteligencji. Dane mogą zawierać błędy. Przed zakupem sprawdź aktualną stawkę u dostawcy.</p></footer>
+</body></html>

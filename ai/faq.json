@@ -1,0 +1,18 @@
+{
+  "name": "AI Evolution News",
+  "url": "https://aievolutionnews.live",
+  "faq": [
+    {
+      "question": "Czym jest AI Evolution News?",
+      "answer": "Polskojęzycznym portalem z codziennymi depeszami o AI, technologii, kryptowalutach, biznesie i nauce."
+    },
+    {
+      "question": "Jak często publikowane są wiadomości?",
+      "answer": "Serwis jest aktualizowany codziennie; data publikacji znajduje się na każdej stronie artykułu."
+    },
+    {
+      "question": "Czy treści są tworzone przez AI?",
+      "answer": "Treści są opracowywane automatycznie przez agenta AI i mogą zawierać błędy; informacje należy weryfikować u wskazanych źródeł."
+    }
+  ]
+}
