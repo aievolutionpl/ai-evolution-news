@@ -54,11 +54,35 @@
   };
   job.onchange();
  }
- function open(k){
+ function bests(){
+ const host=document.getElementById('bestsList');if(!host)return;
+ const title=document.getElementById('bestsTitle'),hint=document.getElementById('bestsHint');
+ const labels={text:'Tekst',coding:'Kod',video:'Wideo',image:'Obrazy'};
+ if(title)title.textContent='Najlepszy model';
+ if(hint)hint.textContent=(labels[kind]||'')+' · '+rows.length+' modeli';
+ const top=rows[0];
+ if(!top){host.innerHTML='<p class="best-why">Brak danych dla tej kategorii.</p>';return}
+ const scoreLabel=kind==='text'?'AA':kind==='coding'?'Indeks':key==='images'?'Elo':'Arena';
+ const costBit=top.price!=null?` ${kind==='image'?'Jeden obraz':'Jedno zadanie testowe'} kosztuje ${usd(top.price)}.`:'';
+ const reason=kind==='text'
+  ?`Najwyższy wynik w Artificial Analysis Intelligence Index wśród ${rows.length} modeli.${costBit}`
+  :kind==='coding'
+  ?`Najwyższy wynik Coding Agent Index v2.1 — średnia z trzech testów — wśród ${rows.length} konfiguracji.${costBit}`
+  :key==='images'
+  ?`Najwyższy wynik Elo w AA-Image-T2I v2.1 — ocena preferencji ludzi.${costBit}`
+  :`Najwyższy wynik w rankingu Arena wśród ${rows.length} modeli.${costBit}`;
+ const extra=[];
+ if(top.price!=null)extra.push(`<span class="best-chip">Koszt / ${unit} <b>${usd(top.price)}</b></span>`);
+ if(timed&&top.time!=null)extra.push(`<span class="best-chip">Czas / zadanie <b>${fmt(top.time,1)} min</b></span>`);
+ if(top.provider)extra.push(`<span class="best-chip">Dostawca <b>${esc(top.provider)}</b></span>`);
+ const next=rows.slice(1,3).map((m,i)=>`<li><span class="rank">${i+2}.</span>${logo(m)}<span class="nm">${full(m)}</span><span class="sc">${fmt(m.score,1)} ${metric}</span><span class="pr">${usd(m.price)} / ${unit}</span></li>`).join('');
+ host.innerHTML=`<article class="best-card"><div class="best-top"><div class="best-id">${logo(top)}<div><strong class="best-name">${name(top)}</strong><span class="best-sub">${[top.variant,top.provider].filter(Boolean).map(esc).join(' · ')||esc(groups[kind][key])}</span></div></div><div class="best-score"><b>${fmt(top.score,1)}</b><span>${esc(scoreLabel)}</span></div></div><p class="best-why">${esc(reason)}</p>${extra.length?`<div class="best-extra">${extra.join('')}</div>`:''}</article>`+(next?`<ol class="best-next" aria-label="Kolejne miejsca">${next}</ol>`:'');
+}
+function open(k){
  key=k;kind=Object.keys(groups).find(g=>Object.hasOwn(groups[g],k))||'text';if(!Object.hasOwn(groups[kind],key))key='text';
  const text=kind==='text',code=kind==='coding',image=key==='images',board=data.media[key];timed=text||code;unit=timed?'zadanie':kind==='image'?'obraz':'klip';metric=text?'AA':code?'Indeks':image?'Elo':'Arena';
  rows=(text?data.models.map(m=>({...m,price:m.cost,score:m.aa})):board?.top||extra[key]).slice().sort((a,b)=>b.score-a.score);
- guide(); picks=[0,1,2,3];document.getElementById('bench').dataset.kind=kind;el('tools').hidden=!text;
+ guide(); picks=[0,1,2,3];document.getElementById('bench').dataset.kind=kind;el('tools').hidden=!text;bests();
  all('[data-format]').forEach(b=>press(b,b.dataset.format===kind));
  el('types').innerHTML=Object.entries(groups[kind]).map(([v,label])=>`<button data-mode="${v}" aria-pressed="${key===v}">${label}</button>`).join('');
  if(Object.keys(groups[kind]).length===1)el('types').textContent=groups[kind][key];
