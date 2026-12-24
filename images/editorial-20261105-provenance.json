@@ -1,0 +1,96 @@
+[
+  {
+    "id": 1,
+    "prompt": "Editorial landscape photograph of transparent glass neural sculpture, no text, no logo, no watermark, fictional conceptual scene",
+    "source_url": "https://v3b.fal.media/files/b/0ab13f5d/HaDnGPWkuj6mL_pxevVP6_FvuW5yDb.png",
+    "provider": "fal.ai nano-banana-2",
+    "file": "/images/cat-editorial-20261105-neural-landscape.jpg",
+    "sha256": "1c7e08f634e5cea46a80be65bc696705a6a1415839d03212283d315ca2cafa26"
+  },
+  {
+    "id": 2,
+    "prompt": "Cinematic editorial landscape still life of an anonymous modern coding workspace: laptop seen closed from behind, blank matte metal cover, notebook completely blank, wooden desk, warm sunlight through window, no screens, keyboards or books. Completely blank objects, absolutely no typography no markings no logo no text no letters no numbers. Fictional scene.",
+    "source_url": "https://v3b.fal.media/files/b/0ab13f72/HU69dJHAMpkr-eSTJ_vZO_cGiLvg0t.png",
+    "provider": "fal.ai nano-banana-2",
+    "file": "/images/cat-editorial-20261105-developer-desk.jpg",
+    "sha256": "3100b2fa4d5c2ab3a09477e50012cd94c67a897882aedd86ef5d55481e251f58"
+  },
+  {
+    "id": 3,
+    "prompt": "Fictional conceptual editorial photograph for a news website, landscape 16:9, cinematic natural photography, not a real event. Absolutely no text, letters, numbers, logos, watermarks or symbols anywhere. Scene: Rain reflections and dramatic overcast light among anonymous financial district skyscrapers, no signs",
+    "source_url": "https://v3b.fal.media/files/b/0ab13f61/gc3G4wQLkt-Xkc7l_UZV9_hJJAklDY.png",
+    "provider": "fal.ai nano-banana-2",
+    "resolution": 1376,
+    "status": "ok",
+    "file": "/images/cat-editorial-20261105-finance-rain.jpg",
+    "sha256": "5b255f921e62a6ad90658cd9b9708b2a07c7ebd7ed62860cec52f74e2bccde61"
+  },
+  {
+    "id": 4,
+    "prompt": "Fictional conceptual editorial photograph for a news website, landscape 16:9, cinematic natural photography, not a real event. Absolutely no text, letters, numbers, logos, watermarks or symbols anywhere. Scene: Bright microscopic petri dish with cells, laboratory microscope in background, soft green daylight",
+    "source_url": "https://v3b.fal.media/files/b/0ab13f61/Mt5hjFQr0MlNctVY644Mx_bdbK9wst.png",
+    "provider": "fal.ai nano-banana-2",
+    "resolution": 1376,
+    "status": "ok",
+    "file": "/images/cat-editorial-20261105-science-culture.jpg",
+    "sha256": "5982d97c6674d277c4b1743b0bbc3810d473a99333c1dc615c09228dbdb4702b"
+  },
+  {
+    "id": 5,
+    "prompt": "Fictional conceptual editorial photograph for a news website, landscape 16:9, cinematic natural photography, not a real event. Absolutely no text, letters, numbers, logos, watermarks or symbols anywhere. Scene: Imaginary central European riverside skyline inspired by Warsaw, atmospheric blue dusk, no landmarks necessary",
+    "source_url": "https://v3b.fal.media/files/b/0ab13f61/uZWjF2C4jYSoQ_2TEfeeg_PV4QX5jA.png",
+    "provider": "fal.ai nano-banana-2",
+    "resolution": 1376,
+    "status": "ok",
+    "file": "/images/cat-editorial-20261105-city-river.jpg",
+    "sha256": "8c74ac732aabe751c446a641df4b6f5a8cc8bccd7e71423c2616c701765217b9"
+  },
+  {
+    "id": 6,
+    "prompt": "Fictional conceptual editorial photograph for a news website, landscape 16:9, cinematic natural photography, not a real event. Absolutely no text, letters, numbers, logos, watermarks or symbols anywhere. Scene: Hands holding unbranded gaming controller, atmospheric cozy living room, amber television light",
+    "source_url": "https://v3b.fal.media/files/b/0ab13f62/h0HBZo-GmcuIVz-UwXxPD_VViaUFfI.png",
+    "provider": "fal.ai nano-banana-2",
+    "resolution": 1376,
+    "status": "ok",
+    "file": "/images/cat-editorial-20261105-gaming-home.jpg",
+    "sha256": "0c08f6d3109e49d0691be4019ab115d8968a01c41e92afdb66e036697a63d736"
+  },
+  {
+    "id": 7,
+    "prompt": "Fictional conceptual editorial photograph for a news website, landscape 16:9, cinematic natural photography, not a real event. Absolutely no text, letters, numbers, logos, watermarks or symbols anywhere. Scene: Unbranded orbital satellite over Earth curvature at sunrise, broad cinematic view",
+    "source_url": "https://v3b.fal.media/files/b/0ab13f62/d0WHMCWjIf5FGCEx99Bze_IdfUI3Re.png",
+    "provider": "fal.ai nano-banana-2",
+    "resolution": 1376,
+    "status": "ok",
+    "file": "/images/cat-editorial-20261105-satellite-earth.jpg",
+    "sha256": "a9ed2dd5e6f3dd56f881939848c5b1b2cc9753a6ff0a11c5fee9da5cf30e480d"
+  },
+  {
+    "id": 8,
+    "prompt": "Fictional conceptual editorial photograph for a news website, landscape 16:9, cinematic natural photography, not a real event. Absolutely no text, letters, numbers, logos, watermarks or symbols anywhere. Scene: Playful small fictional robot examining a yellow rubber duck on a sunlit workshop table",
+    "source_url": "https://v3b.fal.media/files/b/0ab13f62/am9XQxeYNsWrcEBFANkk8_CMdEwnwb.png",
+    "provider": "fal.ai nano-banana-2",
+    "resolution": 1376,
+    "status": "ok",
+    "file": "/images/cat-editorial-20261105-robot-duck.jpg",
+    "sha256": "d038a7d6accfd0fba948626171be1d86882057aded136729f5f48ad92f2dafdc"
+  },
+  {
+    "id": 9,
+    "prompt": "Cinematic editorial conceptual landscape macro photograph of three unmarked clear glass laboratory vessels containing colored liquids on clean white counter, soft green out of focus background, no equipment, no labels, no logos, no text, no letters, no numbers on any surface. Fictional conceptual science image.",
+    "source_url": "https://v3b.fal.media/files/b/0ab13f72/uUxpWr9HX82ycCcvp60Jx_GqNxdWTp.png",
+    "provider": "fal.ai nano-banana-2",
+    "file": "/images/cat-editorial-20261105-health-lab.jpg",
+    "sha256": "47c2c667919742c5099d4e3c10bd8f7f4fbc4861ac8dc2fdfe86887f77f246b2"
+  },
+  {
+    "id": 10,
+    "prompt": "Fictional conceptual editorial photograph for a news website, landscape 16:9, cinematic natural photography, not a real event. Absolutely no text, letters, numbers, logos, watermarks or symbols anywhere. Scene: Wind turbines in vast rolling landscape, industrial innovation under golden hour haze",
+    "source_url": "https://v3b.fal.media/files/b/0ab13f63/uo4-0b81okCCgtFf1rOvh_5HpVYNpk.png",
+    "provider": "fal.ai nano-banana-2",
+    "resolution": 1376,
+    "status": "ok",
+    "file": "/images/cat-editorial-20261105-wind-energy.jpg",
+    "sha256": "96b88b711a76bc745fe1240225ff175d91f658be2042a4c48cb14431c607d0d3"
+  }
+]

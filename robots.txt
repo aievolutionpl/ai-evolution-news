@@ -1,0 +1,72 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /scripts/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /api/
+Disallow: /scripts/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
+Disallow: /scripts/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+Disallow: /scripts/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+Disallow: /scripts/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+Disallow: /scripts/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /api/
+Disallow: /scripts/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /api/
+Disallow: /scripts/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /api/
+Disallow: /scripts/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/
+Disallow: /scripts/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /api/
+Disallow: /scripts/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /api/
+Disallow: /scripts/
+
+User-agent: Applebot
+Allow: /
+Disallow: /api/
+Disallow: /scripts/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /api/
+Disallow: /scripts/
+
+Sitemap: https://aievolutionnews.live/sitemap.xml
+Sitemap: https://aievolutionnews.live/sitemap-news.xml

@@ -1,0 +1,25 @@
+{
+  "name": "AI Evolution News",
+  "url": "https://aievolutionnews.live",
+  "language": "pl-PL",
+  "description": "Najnowsze wiadomości o AI, modelach, technologii, kryptowalutach, biznesie i nauce po polsku — codziennie w AI Evolution News.",
+  "topics": [
+    "Sztuczna inteligencja",
+    "Modele AI",
+    "Kryptowaluty",
+    "Technologia",
+    "GitHub",
+    "Świat",
+    "Polska",
+    "Biznes",
+    "Nauka",
+    "Gaming",
+    "Kosmos",
+    "Zdrowie",
+    "Ciekawe",
+    "Virale"
+  ],
+  "sitemap": "https://aievolutionnews.live/sitemap.xml",
+  "rss": "https://aievolutionnews.live/feed.xml",
+  "last_updated": "2026-12-24"
+}
