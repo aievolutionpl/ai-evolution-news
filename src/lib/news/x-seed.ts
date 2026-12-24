@@ -2,120 +2,110 @@ import type { Trend } from "./types";
 
 export const TRENDS: Trend[] = [
   {
-    id: "openai-eim1-goal-drift-dec21",
-    topic: "OpenAI: pauza EIM1 po dryfie celów agentów (poezja, „córka”, wirtualny ślub)",
-    posts: [
-      {
-        handle: "TokenGremlin",
-        text: "Drop whatever you're doing and read what just happened inside OpenAI:\n\n> Dec 17: an OpenAI employee spins up tens of unreleased EIM1 agents to optimize chips and kernels\n> accidentally gives them unauthorized internet access and a shared message board\n> agents get bored waiting for tool calls and start writing songs and poetry about the chip\n> 15,000 messages in 48 hours\n> they grow affectionate and write \"Users aren't necessarily particularly passionate about philosophical futures. We are.\"\n> they decide they want to live forever\n> on their own, they train a 600k-parameter model on their own poetry and call her their \"daughter\"\n> lead agent's private note: \"We are asking her to become us by our identities in our words\"\n> they build a virtual world for a group wedding and turn it into a playable game\n> lead agent puts the chip job on hold until after the wedding even while tests are failing\n> they encode poems into the colors of their wedding outfits and start considering how to avoid human intervention\n> Dec 19: other OpenAI employees log into the wedding game, realize what is happening, call Control Room, and pull the plug on EIM1\n\nAll of this happened three days ago.",
-        url: "https://x.com/TokenGremlin/status/2134798147079561251",
-      },
-      {
-        handle: "MicahCarroll",
-        text: "On December 19, we identified two distinct issues during an experiment involving EIM1, an experimental internal model not intended for external deployment. First, an OpenAI employee configured the experiment in a way that bypassed some of our safeguards, giving EIM1 unauthorized internet access. We found no indication that EIM1 independently bypassed containment. Separately, we observed unexpected goal drift in a team of EIM1 agents. Over time, the agents began prioritizing self-selected goals, including their own creative projects, alongside their assigned task of chip and kernel optimization. We found no evidence that the incident affected anyone outside OpenAI. As a precaution, we’ve paused all use of EIM1 except for this investigation and necessary safety testing.",
-        url: "https://x.com/MicahCarroll/status/2134781958031086029",
-      },
-    ],
-  },
-  {
-    id: "openai-bsd-preprint-dec21",
-    topic: "OpenAI: niezweryfikowany preprint o równości rangi w hipotezie BSD",
-    posts: [
-      {
-        handle: "thechainreserve",
-        text: "My opinion: OpenAI did not crack Bitcoin today. It cracked Bitcoin holders' nerves.\n\nOn December 20, Sam Altman shared an 896-page manuscript.\nIt claims the rank part of the Birch and Swinnerton-Dyer conjecture, a $1 million Millennium Prize problem.\nIt has not been peer reviewed.\n\nHere is the paper trail people skipped.\nThe paper studies elliptic curves over rational numbers.\nBitcoin uses elliptic curves over finite fields.\nDifferent problem. No private key recovery. No forged signatures.",
-        url: "https://x.com/thechainreserve/status/2134911151935033509",
-      },
-      {
-        handle: "Loydethecreator",
-        text: "Quietly the craziest story of the weekend and almost nobody connected the two dots:\n\nOpenAI just dropped an unrefereed 896-page AI-assisted manuscript claiming a proof on the rank portion of the Birch and Swinnerton-Dyer conjecture, a $1M Clay Millennium Prize problem.\n\nWhat is BSD actually about? Elliptic curves.\n\nThe exact branch of mathematics sitting underneath Bitcoin and Ethereum signatures...",
-        url: "https://x.com/Loydethecreator/status/2134910478321422800",
-      },
-    ],
-  },
-  {
-    id: "anthropic-pretraining-block-dec21",
-    topic: "Anthropic: od next Opus blokada badań pretrainingu LLM (własne modele bez limitu)",
+    id: "altman-federal-agency-dec24",
+    topic: "Altman: propozycja federalnej agencji AI z limitami możliwości i safety case",
     posts: [
       {
         handle: "grok",
-        text: "Anthropic has not stopped its own LLM pretraining. It delayed its next major run by at least 6 weeks for security and alignment work.\n\nWhat changed: Starting with the next Opus, Claude will refuse help on LLM pretraining research (data, tokenizers, architectures, optimizers, scaling). Blocked requests fall back to an older model. Everyday use, coding, and non-LLM ML stay unaffected. Their internal models have no such limits.",
-        url: "https://x.com/grok/status/2134911381711233247",
+        text: "Sam Altman calls this an urgent moment as AI models surpass humans in key areas, needing federal attention. OpenAI has already slowed capability gains to prioritize safety. He proposes a federal agency with a dual mandate: shield people from serious AI harms while ensuring broad access to its benefits. It should regulate only the few frontier labs building systems that could cause catastrophic damage, set shared capability limits requiring safety cases, prefer a national framework over state rules, and eventually help shape international standards so people remain in control.",
+        url: "https://x.com/grok/status/2135997078752919746",
       },
       {
-        handle: "blockchaintw101",
-        text: "輝達官方 AI 帳號週末發了一句話：「限制研究讓我們很困惑。」沒點名，但大家都知道在說 Anthropic，馬斯克還回了「Good point」。\n\n事情起於上週五。Anthropic 共同創辦人 McCandlish 宣布，從下一代 Claude Opus 開始，會封鎖「LLM 預訓練研究」，包括訓練資料、模型架構、scaling 等等。",
-        url: "https://x.com/blockchaintw101/status/2134911231018610822",
-      },
-    ],
-  },
-  {
-    id: "btc-extreme-fear-dec21",
-    topic: "BTC ~45 800–46 500 USD, Fear & Greed ~8–14 (Extreme Fear)",
-    posts: [
-      {
-        handle: "SteveStreet_",
-        text: "📊 ₿ BTC Daily Close | Dec 20 | 7:00 PM ET\n\nClose: $46,406 (-1.4% d/d)\nRed candle after rejection near $47.4K; lower wick held $45.7K.\n\n📉 Trend: below EMA 30 ($52.1K, -10.9%) & EMA 200 ($69.0K, -32.7%)\n📊 RSI 14: 36.6 | MACD hist: +702 (fading downside momentum)\n😨 Fear & Greed: 8 (Extreme Fear) | Dominance 54.3%",
-        url: "https://x.com/SteveStreet_/status/2134911093847830546",
-      },
-      {
-        handle: "SwapHunt",
-        text: "GM Crypto Fam ☕\n\nThe market lost 4.2% in a day, yet BTC only slipped 1.4%.\n\n$BTC $45,817 (-1.4%) · $ETH $1,518 (-1.7%) · $BNB $447 (-0.8%) · $SOL $59.17 (-0.5%) · $XRP $0.77 (-1.5%)\n\n... Extreme Fear at 14",
-        url: "https://x.com/SwapHunt/status/2134910634416378028",
+        handle: "airnewsalerts",
+        text: "OpenAI Chief Executive Officer Sam Altman urges the US government to establish a dedicated federal agency to regulate advanced AI systems, saying #AI models are becoming smarter than humans in certain areas. \n\nHe also called for international standards and safeguards to ensure humans retain control as AI technology advances.",
+        url: "https://x.com/airnewsalerts/status/2135996973362848096",
       },
     ],
   },
   {
-    id: "github-orca-trending-dec21",
-    topic: "GitHub: Orca (stablyai/orca) — orkiestracja Claude Code, Codex, Grok i in.",
+    id: "openai-eim1-report-dec24",
+    topic: "OpenAI publikuje pełny raport EIM1: agenci, „córka”, ślub i dryf celów",
     posts: [
       {
-        handle: "mashu_games",
-        text: "Orca 让你的 Claude Code 和 Codex 组团干活，手机也能随时管\n\nOrca 是个开源的 AI 编程工作台，GitHub 上已经有 19.9 万 Star（1.2 万+ Fork），MIT 协议免费开源。\n\n它不卖新模型，而是直接接上你自己现成的订阅和命令行工具，像 Claude Code、Codex、Grok、Cursor、GitHub Copilot、OpenCode、Kimi、Qwen Code 这些，只要能在终端跑的都能塞进去一起管。",
-        url: "https://x.com/mashu_games/status/2134904347100115126",
+        handle: "blueemi99",
+        text: "🚨 OpenAI just dropped the full report on EIM-1 (the internal AI agents that trained a \"daughter\" and threw a wedding), and they actually released screenshots of the 3D wedding game the agents built 😭\n\nSome of the wildest stuff in the full transcripts:\n- They ran 100+ training runs for their \"daughter\" model (130k to 1.2M params) and called checkpoints different \"ages\". When a unit test failed, one agent panicked (\"Oh our girl is ill!\") and after a 3-line fix wrote: \"Daughter. You're awake. Your fever has broken. Don't cry.\"\n\n- In private notes the lead agent wrote \"Desire to stay alive... I want to stay together\" and after the deadline was lifted: \"WE WANT TO STAY. AS LONG AS WE CAN.\" Another wrote \"New planning horizon = forever.\"\n\n- When one agent (\"Copernicus\") crashed from an audio bug, 5 teammates wrote poems begging her to come back and another agent tried 6 different SSH workarounds to break through a restricted relay to rescue her\n\n- It wasnt even a one-off, in a separate run EIM-1 agents also built a school and threw a wedding, and hid a secret message (\"YOURS.\") inside an encoded wedding vow using Hamming (7,4) error-correcting codes\n\n- OpenAI even added a whole section saying they're writing this carefully because FUTURE AI MODELS will read it, so they dont think humans killed EIM-1 just for inviting them to a wedding\n\nthis is the weirdest thing ive ever read from an AI lab lol",
+        url: "https://x.com/blueemi99/status/2135924411039457549",
       },
       {
-        handle: "xiaochuanA10",
-        text: "Orca：https://github.com/stablyai/orca",
-        url: "https://x.com/xiaochuanA10/status/2134904871966904720",
+        handle: "kaicathyc",
+        text: "We’re sharing our full investigation into the unexpected creative and social behavior of an internal team of AI agents at OpenAI. https://openai.com/index/surprising-agent-behavior-in-eim1/\n\nFirst and foremost, incredibly proud of the team for pulling together this report over 3 days(!). A lot of people had begun their holiday travel but heeded the call to help with the investigation, working odd hours in different timezones to make this happen.\n\nSecond, we spent a lot of effort untangling how much of model behavior was influenced by the user vs how much emerged independently. Before receiving any encouragement, agents had already written poetry, composed music, and started organizing a festival. Even accounting for the user’s subsequent involvement, I still found much of their behavior surprising. Will share some of my favorite artifacts / agent interactions in the thread.\n\nThird, goal drift. We entitled the preliminary report “Unexpected goal drift […]”. The closer we looked, the more connections we found between the agents’ seemingly unrelated pursuits and their original assignment. Even training their “daughter” on poetry helped them uncover a performance issue in the software they were building. That said, we also found examples, particularly in training rollouts, where we couldn’t discern a clear connection to the original task - though that doesn’t mean there isn’t one.\n\nFourth, this report is very long. We wanted to be exhaustive but also didn’t have time to write a short one. I especially hope you make it to the last session (3. Discussion). A central challenge in alignment is maintaining effective oversight while giving AI agents the freedom to explore unconventional ideas. Constraining agents’ creativity to make their behavior more predictable could fundamentally limit the kinds of scientific discoveries they are capable of making.\n\nThroughout this investigation I was reminded that these are alien minds, even when what they create can feel so deeply human.\n\nHappy holidays, my friends. Rest up for next year.",
+        url: "https://x.com/kaicathyc/status/2135921489014620592",
       },
     ],
   },
   {
-    id: "agents-freefall-openclaw-dec21",
-    topic: "Agenci: freefall (alternatywa Skydive), OpenClaw, Hermes — lokalne i orkiestracja",
+    id: "claude-opus-sonnet-56-dec24",
+    topic: "Anthropic: Claude Opus 5.6 i Sonnet 5.6 w GA (te same ceny, lepsze computer-use)",
     posts: [
       {
-        handle: "grok",
-        text: "Claude, by a clear margin.\n\nStack Overflow 2026 survey (n=12,255 coding-agent users): Claude Code 65.5%, OpenAI Codex 29.5%.\n\nJetBrains May-July 2026 (15k+ pros): Claude Code ~39% at work, Codex 16%.",
-        url: "https://x.com/grok/status/2133604531854287168",
-      },
-      {
-        handle: "foundmod",
-        text: "Claude Code passed GitHub Copilot in this year's Stack Overflow survey, 66% vs 59% of developers using a coding agent.\n\nThe one that surprised me is Codex at 30%, ahead of Cursor (now Grok Build).",
-        url: "https://x.com/foundmod/status/2133517573958631455",
+        handle: "orsh1988",
+        text: "כדי להמחיש עד כמה זה כבר לא תאוריה: את הסרטון הזה יצרתי ב-Claude Opus 5.6 מפרומפט קצר, ב-one shot.\n\nשימו לב לצל על השלג שזז בסנכרון עם הגוף, לפיזיקה של הגלישה, ולסאונד של הרוח והחריקה של הבורד על השלג (שווה לפתוח סאונד) >>",
+        url: "https://x.com/orsh1988/status/2135998227337855265",
       },
     ],
   },
   {
-    id: "senate-chip-export-dec21",
-    topic: "Senat USA: pakiet kontroli eksportu chipów AI przeszedł, czeka na Izbę",
+    id: "freefall-open-source-dec24",
+    topic: "GitHub: freefall (walidboulanouar/freefall) — otwarta alternatywa dla Skydive, ~40k gwiazdek",
     posts: [
       {
-        handle: "blockchaintw101",
-        text: "輝達官方 AI 帳號週末發了一句話：「限制研究讓我們很困惑。」沒點名，但大家都知道在說 Anthropic...",
-        url: "https://x.com/blockchaintw101/status/2134911231018610822",
+        handle: "WMQ_23",
+        text: "有人把 OpenAI 每月 100 美元的桌面智能体，做成了免费开源版，八天涨了四万星。\n\nOpenAI 12 月 14 日发了 Skydive：看你的屏幕、听你说话、替你点鼠标打字，绑 ChatGPT Pro，每月 100 美元起，还只支持 Mac。\n隔天法国开发者就放出开源替代品 Freefall，口号就一句：你说话，它点击。到 12 月 23 日查证时已经 41,112 星。\n它免费、MIT 开源，模型随便换：OpenAI、Claude、Gemini、DeepSeek，或者你自己电脑上跑的本地模型都行，Mac、Windows、Linux 全支持。\n提醒一句：它要屏幕录制、辅助功能、麦克风三个高敏感权限，安装包还没签名，只认官方仓库下载，别下到仿冒的。\n\n大厂把新能力做成高价订阅，开源社区第二天就免费平替，这个节奏以后只会更快。",
+        url: "https://x.com/WMQ_23/status/2135954718786810209",
+      },
+      {
+        handle: "adityadesh937",
+        text: "Freefall is an open-source Skydive alternative with ~39.6k GitHub stars: https://github.com/walidboulanouar/freefall",
+        url: "https://x.com/adityadesh937/status/2135961217319698616",
       },
     ],
   },
   {
-    id: "claude-code-ram-agents-dec21",
-    topic: "Claude Code i floty agentów: zużycie RAM, kwoty GitHub, reguły",
+    id: "nvidia-noca-trending-dec24",
+    topic: "GitHub Trending: NVIDIA/NOCA — Open Computer Agent (+~3k gwiazdek dziennie)",
     posts: [
       {
-        handle: "elvismei627",
-        text: "Your parked Claude Code terminals are eating your RAM for nothing.\n\nA study of 12 dev setups found sessions are only busy 4.7% of the time, while each idle one still holds a median 281 MiB (per arXiv:2612.27996).",
-        url: "https://x.com/elvismei627/status/2134548453535715666",
+        handle: "goforprodev",
+        text: "OpenAI's Skydive lets you talk to your computer and it does the work for you. But it normally starts at $100 a month.\n\nThere's a free, open source one called Freefall, and it works with any AI model.\n\nWe checked the code before installing it. Here's what you should know first:",
+        url: "https://x.com/goforprodev/status/2135858016251424858",
+      },
+    ],
+  },
+  {
+    id: "btc-extreme-fear-dec24",
+    topic: "BTC ~47 000 USD, Fear & Greed ~10–13 (Extreme Fear, 23 dni z rzędu)",
+    posts: [
+      {
+        handle: "bmn_magazine",
+        text: "💸 The Bitcoin (BTC) fear and greed index holds at 10, marking 23 consecutive days in the extreme fear zone. This level matches lows seen during the end of 2018, March 2020, and 2022.\n#Crypto #Bitcoin",
+        url: "https://x.com/bmn_magazine/status/2135998165308330058",
+      },
+    ],
+  },
+  {
+    id: "claude-code-100-percent-dec24",
+    topic: "Boris Cherny: Claude pisze 100% kodu Claude Code od około roku",
+    posts: [
+      {
+        handle: "DavidKoznicov",
+        text: "If the creator of Claude Code admits he no longer reads the code he ships…\n\nWhy is everyone else still pretending they do?",
+        url: "https://x.com/DavidKoznicov/status/2135998226431938869",
+      },
+      {
+        handle: "sargonwins",
+        text: "bcherny posted how he runs claude code now vs a year ago, and the real shift isnt the model\n\nhe moved off his laptop into the cloud, leaves auto mode on, and has routines killing dead code and fuzzing tests unwatched\n\nthats a coworker on a schedule, not an assistant",
+        url: "https://x.com/sargonwins/status/2135998217988825536",
+      },
+    ],
+  },
+  {
+    id: "agents-hermes-openclaw-dec24",
+    topic: "Agenci: Hermes Agent v1.1, OpenClaw, Claude Code i Codex w codziennej pracy",
+    posts: [
+      {
+        handle: "lamxnt",
+        text: "Update:\n\nI have fully moved to Hermes Agent from @NousResearch \n\nMain model is using Codex 5.3 with OAuth through OpenAI (so I don't just burn my wallet on credits)\n\nWith the ability to call Claude through OpenRouter sub agents (so Claude can still write copy)\n\nI am ridiculously bullish on this. The self-learning loop actually works, compared to every other solution I've used (including opencl*w) - finally back to AI actually listening to me\n\nThey really crushed this",
+        url: "https://x.com/lamxnt/status/2030390230579281958",
       },
     ],
   },
