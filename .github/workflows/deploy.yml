@@ -23,6 +23,9 @@ jobs:
         with:
           node-version: 20
 
+      - name: Regression tests
+        run: make test
+
       - name: Install wrangler
         run: npm i -g wrangler
 

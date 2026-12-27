@@ -186,3 +186,7 @@ Cron (JARVIS) codziennie 08:00: nowe newsy z obrazkiem do każdego + okresowe ul
 ## Zasada grafik
 
 Obrazki absolutnie bez liter/logo/tekstu (reguła no-text-in-assets, weryfikacja vision_analyze). Brandowe kolory: akcent `#0B6CD8`, cień — czysty, minimal.
+
+### Porównania modeli, ulubione i przegląd tygodnia
+
+Generator `python3 scripts/generate_seo.py` tworzy cztery porównania HTML z wersjonowanych plików benchmarków i stronę `/tydzien/` z 12 ostatnimi tygodniami oraz kanał `/weekly.xml`. Daty opisują dane źródłowe, a nie datę uruchomienia generatora. Preferencje ulubionych kanałów są przechowywane wyłącznie na urządzeniu (`localStorage`). Nie ma formularza ani wysyłki newslettera: przed wdrożeniem e-mail potrzebne są zatwierdzony dostawca, zgoda subskrybenta, wypisanie i mechanizm wysyłki.
