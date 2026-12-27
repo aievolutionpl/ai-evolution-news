@@ -18,7 +18,14 @@ with tempfile.TemporaryDirectory() as d:
     assert (dest/'tydzien/2026-12-21/index.html').is_file()
     assert 'Test &amp; &lt;tag&gt;' in (dest/'tydzien/2026-12-21/index.html').read_text()
     feed=ET.parse(dest/'weekly.xml')
-    assert len(feed.findall('.//item'))==2
+    assert len(feed.findall('.//item'))==1
+    assert feed.findtext('.//item/guid')==base+'/tydzien/2026-12-14/'
+    assert 'Otwarta edycja' in (dest/'tydzien/2026-12-21/index.html').read_text()
+    # Once a newer week starts, the previous edition appears once under its stable GUID.
+    updated=news+[{'id':3,'date':'2026-12-28','category':'ai','title':'Nowy tydzień'}]
+    build_growth(dest,updated,lambda n:f'/news/{n["id"]}/',base)
+    guids=[el.text for el in ET.parse(dest/'weekly.xml').findall('.//guid')]
+    assert guids==[base+'/tydzien/2026-12-21/',base+'/tydzien/2026-12-14/']
     assert len(set(url for url,_ in entries))==len(entries)
     assert 'nie prowadzimy jeszcze wysyłki e-mail' in (dest/'tydzien/index.html').read_text()
 assert [r['name'] for r in prices([{'name':'missing','input':0,'output':None},{'name':'b','input':2,'output':1},{'name':'a','input':0,'output':1}])]==['a','b']

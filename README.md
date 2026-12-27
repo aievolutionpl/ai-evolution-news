@@ -189,4 +189,6 @@ Obrazki absolutnie bez liter/logo/tekstu (reguła no-text-in-assets, weryfikacja
 
 ### Porównania modeli, ulubione i przegląd tygodnia
 
-Generator `python3 scripts/generate_seo.py` tworzy cztery porównania HTML z wersjonowanych plików benchmarków i stronę `/tydzien/` z 12 ostatnimi tygodniami oraz kanał `/weekly.xml`. Daty opisują dane źródłowe, a nie datę uruchomienia generatora. Preferencje ulubionych kanałów są przechowywane wyłącznie na urządzeniu (`localStorage`). Nie ma formularza ani wysyłki newslettera: przed wdrożeniem e-mail potrzebne są zatwierdzony dostawca, zgoda subskrybenta, wypisanie i mechanizm wysyłki.
+Generator `python3 scripts/generate_seo.py` tworzy cztery porównania HTML z wersjonowanych plików benchmarków i stronę `/tydzien/` z archiwum wszystkich dostępnych tygodni oraz kanał `/weekly.xml` z maksymalnie 12 zakończonymi edycjami. Edycja otwarta pojawia się tylko na stronie; RSS otrzymuje ją po rozpoczęciu kolejnego tygodnia w zbiorze danych. Daty opisują dane źródłowe, a nie datę uruchomienia generatora. Preferencje ulubionych kanałów są przechowywane wyłącznie na urządzeniu (`localStorage`). Nie ma formularza ani wysyłki newslettera: przed wdrożeniem e-mail potrzebne są zatwierdzony dostawca, zgoda subskrybenta, wypisanie i mechanizm wysyłki.
+
+Po zmianie `seed-news.json`, `aibenchmarks/models.json` lub `aibenchmarks/extra-v3.json` uruchom generator, dołącz zmienione pliki HTML/XML i wykonaj `make test`. Test porównuje publiczne statyczne artefakty z aktualnymi danymi, canonical i linkami.

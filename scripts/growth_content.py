@@ -73,7 +73,7 @@ def weekly_groups(news):
         except (ValueError,TypeError): continue
         start=day-timedelta(days=day.weekday())
         groups.setdefault(start,[]).append(item)
-    for start,items in sorted(groups.items(),reverse=True)[:12]:
+    for start,items in sorted(groups.items(),reverse=True):
         # Select one recent item per topic first; then fill the remaining slots.
         ordered_items=sorted(items,key=lambda n:(n["date"],int(n["id"])),reverse=True)
         seen=set(); chosen=[]
@@ -103,21 +103,27 @@ def build_growth(root:Path,news,article_path,base):
             channel=ET.Element('channel')
             ET.SubElement(channel,'title').text='AI Evolution News — przegląd tygodnia'
             ET.SubElement(channel,'link').text=base+'/tydzien/'
-            ET.SubElement(channel,'description').text='Cotygodniowy przegląd depesz z portalu; bez zapisu e-mail.'
+            ET.SubElement(channel,'description').text='Zakończone tygodnie z portalu; najnowsza otwarta edycja dostępna na stronie. Bez zapisu e-mail.'
             ET.SubElement(channel,'language').text='pl'
             edition_links=[]
-            for start,last,items in editions:
+            for i,(start,last,items) in enumerate(editions):
                 path=f'/tydzien/{start}/'
                 title=f'Przegląd tygodnia od {start}'
-                intro=f'Depesze z tygodnia zaczynającego się {start}. Dane dostępne do {last}. Wybieramy do 10 ostatnich depesz, najpierw z różnych kanałów.'
+                end=start+timedelta(days=6)
+                status='Otwarta edycja: materiał może się jeszcze zmienić.' if i==0 else 'Zakończony zakres kalendarzowy; może nie obejmować wszystkich dni.'
+                intro=f'Depesze z tygodnia {start} – {end}. Dane dostępne do {last}. {status} Wybieramy do 10 ostatnich depesz, najpierw z różnych kanałów.'
                 stories=''.join(f'<article class="story"><time datetime="{e(n["date"])}">{e(n["date"])}</time> · <a href="{e(article_path(n))}">{e(n["title"])}</a><p>{e(n.get("excerpt",""))}</p></article>' for n in items)
                 write(path.lstrip('/')+'index.html',page(base,path,title,intro,stories))
                 entries.append((base+path,last))
-                edition_links.append(f'<li><a href="{path}">{e(title)}</a> (dane do {e(last)})</li>')
+                edition_links.append(f'<li><a href="{path}">{e(title)}</a> (dane do {e(last)}'+(' · otwarta edycja' if i==0 else '')+')</li>')
+                # RSS readers commonly deduplicate by GUID. Publish an edition only
+                # after a newer week appears, not while still accumulating stories.
+                if i==0 or i>12:
+                    continue
                 node=ET.SubElement(channel,'item')
                 for key,value in [('title',title),('link',base+path),('guid',base+path),('description',intro+' '+ '; '.join(n['title'] for n in items))]:
                     ET.SubElement(node,key).text=value
-            intro='Przegląd wiadomości według tygodnia kalendarzowego. Dodaj bezpłatny kanał RSS do czytnika; nie prowadzimy jeszcze wysyłki e-mail.'
+            intro='Przegląd wiadomości według tygodnia kalendarzowego. Najnowsza edycja jest otwarta do następnej aktualizacji tygodnia. Dodaj bezpłatny kanał RSS zakończonych tygodni do czytnika; nie prowadzimy jeszcze wysyłki e-mail.'
             write('tydzien/index.html',page(base,'/tydzien/','AI, technologia i krypto — przegląd tygodnia',intro,'<p><a href="/weekly.xml">Subskrybuj w czytniku RSS →</a></p><ul>'+''.join(edition_links)+'</ul>'))
             entries.append((base+'/tydzien/',editions[0][1]))
             rss=ET.Element('rss',version='2.0');rss.append(channel)
