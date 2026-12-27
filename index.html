@@ -1235,7 +1235,19 @@ html .masthead,html[data-theme="light"] .masthead{background:color-mix(in srgb,v
 html .tabbar,html[data-theme="light"] .tabbar{-webkit-backdrop-filter:blur(26px) saturate(1.8);backdrop-filter:blur(26px) saturate(1.8)}
 @media(max-width:340px){#tabbar .tab-bench{padding-left:2px;padding-right:2px;font-size:10px;letter-spacing:-.01em}}
 </style>
-</head></head></head></head></head></head>
+<link rel="alternate" type="application/rss+xml" title="Przegląd tygodnia" href="/weekly.xml">
+<style>
+.favorite-topics{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0;padding:10px;border:1px solid currentColor;border-radius:8px;font:inherit;color:var(--text)}
+.favorite-topics details{flex:1 1 170px}.favorite-topics details[open]{flex-basis:100%}
+.favorite-topics summary,.favorite-topics button,.favorite-topics label,.favorite-topics a{min-height:44px;cursor:pointer;padding:10px 8px}
+.favorite-topics button{background:transparent;color:inherit;border:1px solid currentColor;border-radius:6px}
+.favorite-topics button[aria-pressed=true]{background:#f7c13b;color:#141414}
+.favorite-topics button:disabled{opacity:.55;cursor:default}
+.favorite-topics #favoriteChoices{display:flex;flex-wrap:wrap;gap:2px 8px}
+.favorite-topics label{display:inline-flex;align-items:center;gap:8px}
+.favorite-topics :focus-visible{outline:2px solid #20a7da;outline-offset:2px}
+.favorite-topics a{color:inherit;text-decoration:underline}
+</style></head>
 <body>
 
 <!-- TICKER — Bloomberg-style running headlines -->
@@ -1289,7 +1301,11 @@ html .tabbar,html[data-theme="light"] .tabbar{-webkit-backdrop-filter:blur(26px)
     </section>
   </aside>
   <div class="col-center">
-    <div class="statusbar" id="metaLine"><span>ładowanie depesz…</span></div>
+    <section class="favorite-topics" aria-label="Ulubione tematy">
+  <details id="favoriteSettings"><summary>★ Moje tematy</summary><p>Wybierz kanały. Preferencje zapisujemy wyłącznie w tej przeglądarce.</p><div id="favoriteChoices"></div></details>
+  <button type="button" id="favoriteFilter" aria-pressed="false">Pokaż moje tematy</button>
+  <span id="favoriteStatus" role="status"></span><a href="/tydzien/">Przegląd tygodnia →</a>
+</section><div class="statusbar" id="metaLine"><span>ładowanie depesz…</span></div>
     <div id="feed">
     <div class="day skel-day"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="day skel-day"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div>
   </div>
@@ -1381,6 +1397,7 @@ html .tabbar,html[data-theme="light"] .tabbar{-webkit-backdrop-filter:blur(26px)
 <button id="toTop" aria-label="Do góry"><svg class="icon" aria-hidden="true"><use href="/icons.svg#luc-arrow-up"/></svg></button>
 <div id="toast" role="status" aria-live="polite"></div>
 
+<script src="/favorite-topics.js"></script>
 <script>
 /* ============================================================
    KANAŁY — kolory telegazety: nasycone, pod czarne tło
@@ -1421,6 +1438,7 @@ var PAGE=1,FILTER_SIG='';   /* progresywne doładowanie feedu */
 /* Daty depesz mają rozdzielczość dnia; zakres to dni kalendarzowe, a nie godziny publikacji. */
 function isCurrentHot(n,days){var age=dayDiff(n.date);return age!==null&&age>=0&&age<days&&Number(n.editorial_score)>=7&&typeof n.importance_reason==='string'&&n.importance_reason.trim().length>0;}
 function currentHot(n){return isCurrentHot(n,hotDays);}
+var favoriteOnly=false,FAVORITES=new Set();
 var SAVED=new Set(),COVERS=new Map(),READY=new Set(),searchTimer=null;
 
 /* MOTYW — light domyślnie */
@@ -1440,7 +1458,7 @@ function initTheme(){
 
 /* LIVE — przewiń do najnowszych depesz */
 function goLive(){
-  activeCat='all';hotOnly=false;savedOnly=false;search='';
+  activeCat='all';hotOnly=false;savedOnly=false;search='';favoriteOnly=false;syncFavorites();
   var q=$('q');if(q)q.value='';
   buildRail();syncTools();render();
   window.scrollTo({top:0,behavior:'smooth'});
@@ -1458,6 +1476,7 @@ function articlePath(n){
 function $(id){return document.getElementById(id);}
 function setTag(t){
   search=t;
+  favoriteOnly=false;syncFavorites();
   activeCat='all';hotOnly=false;savedOnly=false;
   buildRail();syncTools();render();
   window.scrollTo({top:0,behavior:'smooth'});
@@ -1654,11 +1673,37 @@ function loadData(){
     });
 }
 
+function syncFavorites(){
+  $('favoriteFilter').disabled=!FAVORITES.size;
+  $('favoriteFilter').setAttribute('aria-pressed',String(favoriteOnly));
+  $('favoriteStatus').textContent=FAVORITES.size ? 'Wybrano: '+FAVORITES.size : 'Wybierz tematy';
+}
+function initFavorites(){
+  try{FAVORITES=new Set(FavoriteTopics.decode(localStorage.getItem('aien-favorites'),ORDER));}catch(e){}
+  ORDER.forEach(function(id){
+    var label=document.createElement('label'),input=document.createElement('input');
+    input.type='checkbox';input.value=id;input.checked=FAVORITES.has(id);
+    label.append(input,document.createTextNode(cat(id).label));$('favoriteChoices').append(label);
+    input.addEventListener('change',function(){
+      if(input.checked)FAVORITES.add(id);else FAVORITES.delete(id);
+      try{localStorage.setItem('aien-favorites',JSON.stringify(Array.from(FAVORITES)));}catch(e){}
+      if(!FAVORITES.size)favoriteOnly=false;
+      PAGE=1;syncFavorites();render();
+    });
+  });
+  $('favoriteFilter').addEventListener('click',function(){
+    clearTimeout(searchTimer);favoriteOnly=!favoriteOnly; activeCat='all';hotOnly=false;savedOnly=false;search='';$('q').value='';
+    buildRail();syncTools();syncFavorites();render();
+  });
+  syncFavorites();
+}
+
 /* FILTROWANIE */
 function filtered(){
   var list=activeCat==='all'?NEWS:NEWS.filter(function(n){
     return activeCat==='praktyka'?n.practical===true:n.category===activeCat;
   });
+  if(favoriteOnly)list=FavoriteTopics.filter(list,FAVORITES);
   if(hotOnly)list=list.filter(currentHot);
   if(savedOnly)list=list.filter(function(n){return isSaved(n.id);});
   if(search){
@@ -2041,7 +2086,8 @@ function render(){
   if(hotOnly)m.push('<span class="chip">TYLKO HOT</span>');
   if(savedOnly)m.push('<span class="chip">ZAPISANE</span>');
   if(search)m.push('<span class="chip" role="status">„'+esc(search)+'” · Wyniki: '+list.length+'</span>');
-  if(activeCat!=='all'||hotOnly||savedOnly||search)
+  if(favoriteOnly)m.push('<span class="chip">MOJE TEMATY</span>');
+  if(activeCat!=='all'||hotOnly||savedOnly||search||favoriteOnly)
     m.push('<button class="reset" id="resetBtn">WYCZYŚĆ FILTRY</button>');
   $('metaLine').innerHTML=m.join('<span>·</span>');
   $('metaLine').style.display=m.length?'':'none';
@@ -2053,8 +2099,8 @@ function render(){
     READY.clear();return;
   }
   var ranges='<div class="hot-ranges" aria-label="Zakres gorących wiadomości"><span>Gorące teraz (daty dzienne): </span><button data-hot-range="3" aria-pressed="'+(hotDays===3)+'">72 h*</button> <button data-hot-range="7" aria-pressed="'+(hotDays===7)+'">7 dni</button><small> *3 dni kalendarzowe, bez godziny publikacji</small></div>';
-  var home=activeCat==='all'&&!hotOnly&&!savedOnly&&!search;
-  var sig=[activeCat,hotOnly,savedOnly,search,hotDays].join('|');
+  var home=activeCat==='all'&&!hotOnly&&!savedOnly&&!search&&!favoriteOnly;
+  var sig=[activeCat,hotOnly,savedOnly,search,hotDays,favoriteOnly].join('|');
   if(sig!==FILTER_SIG){FILTER_SIG=sig;PAGE=1;}
   var per=window.innerWidth<760?15:20;
   var shown=list.slice(0,PAGE*per);
@@ -2168,6 +2214,7 @@ function scrollToEl(el){
 }
 function jumpTo(id){
   var n=newsById(id);if(!n)return;
+  favoriteOnly=false;syncFavorites();
   if(activeCat!=='all'&&n.category!==activeCat)activeCat='all';
   if(hotOnly&&!currentHot(n))hotOnly=false;
   if(savedOnly&&!isSaved(n.id))savedOnly=false;
@@ -2257,7 +2304,7 @@ function syncTools(){
 }
 function resetFilters(){
   clearTimeout(searchTimer);
-  activeCat='all';hotOnly=false;savedOnly=false;search='';$('q').value='';
+  activeCat='all';hotOnly=false;savedOnly=false;search='';favoriteOnly=false;syncFavorites();$('q').value='';
   buildRail();syncTools();render();
 }
 var menuOpener=null;
@@ -2318,7 +2365,7 @@ function setup(){
   });
 
   function pickCat(cat){
-    activeCat=cat;buildRail();render();
+    activeCat=cat;favoriteOnly=false;syncFavorites();buildRail();render();
     window.scrollTo({top:0});
   }
   function selectChannel(e){
@@ -2447,7 +2494,7 @@ function initLegal(){
   });
 }
 
-document.addEventListener('DOMContentLoaded',function(){initTheme();loadSaved();tickClock();setup();syncTools();buildExtras();buildBenchWidget();loadData();initLegal();});
+document.addEventListener('DOMContentLoaded',function(){initTheme();loadSaved();initFavorites();tickClock();setup();syncTools();buildExtras();buildBenchWidget();loadData();initLegal();});
 </script>
 </body>
 </html>

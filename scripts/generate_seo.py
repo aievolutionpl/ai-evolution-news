@@ -12,6 +12,7 @@ from pathlib import Path
 from datetime import datetime, timezone, timedelta
 from urllib.parse import urlparse
 import viral_view
+from growth_content import build_growth
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://aievolutionnews.live"
@@ -652,6 +653,7 @@ def main() -> None:
                + [(BASE + article_path(item), str(item.get("date") or "")[:10]) for item in news])
     if (ROOT / 'aibenchmarks/index.html').is_file():
         entries.append((BASE + '/aibenchmarks/', ''))
+    entries.extend(build_growth(ROOT, news, article_path, BASE))
     urls = [loc for loc, _ in entries]
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for loc, mod in entries:
