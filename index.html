@@ -1688,7 +1688,7 @@ function initFavorites(){
       if(input.checked)FAVORITES.add(id);else FAVORITES.delete(id);
       try{localStorage.setItem('aien-favorites',JSON.stringify(Array.from(FAVORITES)));}catch(e){}
       if(!FAVORITES.size)favoriteOnly=false;
-      PAGE=1;syncFavorites();render();
+      PAGE=1;syncTools();syncFavorites();render();
     });
   });
   $('favoriteFilter').addEventListener('click',function(){
@@ -1799,7 +1799,7 @@ function buildRail(){
 
 function syncMobileNav(){
   var searching=$('searchWrap').classList.contains('show');
-  var key=searching?'find':savedOnly?'saved':hotOnly?'':activeCat==='all'?'home':'categories';
+  var key=searching?'find':favoriteOnly?'':savedOnly?'saved':hotOnly?'':activeCat==='all'?'home':'categories';
   $('tabbarIn').querySelectorAll('[data-mobile]').forEach(function(b){
     var on=b.dataset.mobile===key;
     b.classList.toggle('on',on);

@@ -231,6 +231,7 @@ Przejdź ją dla **każdej** depeszy. Bez skrótów.
 - [ ] polskie znaki są polskimi znakami — żadnego `Ä…`, `Å¼`, `â€"`
 - [ ] `meta.count` i `meta.last_updated` zaktualizowane
 - [ ] `python3 -c "import json;json.load(open('seed-news.json'))"` przechodzi
+- [ ] Po zmianie depesz: `python3 scripts/generate_seo.py`, dołącz wygenerowane pliki i sprawdź `make test` (w tym przegląd tygodnia i RSS).
 
 ---
 
