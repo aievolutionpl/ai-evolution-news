@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-26",
-  "kicker": "Wydanie 26 grudnia",
-  "lead": "Gubernator Kathy Hochul podpisała Responsible Data Center Development Act: centra danych od 20 MW tracą ulgi podatkowe, muszą osiągnąć 70% energii odnawialnej do 2040, a obiekty od 36 MW wpłacają co najmniej 1 mln USD za MW do funduszu społecznego i podlegają przedłużonemu moratorium do 2027. OpenAI dodało generowanie dźwięku (efekty, ambient, muzyka instrumentalna, mowa) do płatnych planów ChatGPT i Codex; funkcja nie obsługuje pełnych utworów z tekstem ani klonowania głosu i nie jest jeszcze w API. Bitcoin oscyluje wokół 49 tys. USD przy indeksie strachu w strefie ekstremalnego strachu (~15).",
+  "date": "2026-12-28",
+  "kicker": "Wydanie 28 grudnia",
+  "lead": "OpenAI opublikowało na GitHubie nieprzejrzane preprinte (ok. 2500 stron) twierdzące o pełnym dowodzie hipotezy Bircha i Swinnertona-Dyera, sześć dni po słabszej wersji. Google DeepMind zaczęło wprowadzać zabezpieczenia przeciwko łamaniu szeroko używanej kryptografii w modelach Gemini Carbon i Neon. Anthropic wyłączyło ukryty test urządzenia (Umber Finch) w Claude Desktop po ujawnieniu przez badaczy — służył do wykrywania farm kont i resellerów, nie czytał czatów. Bitcoin oscyluje wokół 48 300–48 500 USD przy indeksie strachu w strefie ekstremalnego strachu (~13).",
   "bullets": [
-    "NY: koniec ulg od 20 MW, 70% OZE do 2040, ≥1 mln USD/MW dla 36 MW+ i moratorium hyperscale do 2027.",
-    "OpenAI: sound generation w płatnym ChatGPT i Codex (szczególnie z GPT-6.3 Astra); bez pełnych piosenek i API.",
-    "BTC ok. 48 900–49 200 USD; Fear & Greed ~15 (Extreme Fear); ETH ok. 1 560 USD."
+    "OpenAI: nieprzejrzany dowód pełnej hipotezy BSD na openai/math (po wersji rank z 19 grudnia); Clay nadal uznaje problem za otwarty.",
+    "DeepMind: zabezpieczenia kryptograficzne na Gemini Carbon/Neon + aktualizacja polityki zakazującej osłabiania powszechnie używanej kryptografii.",
+    "Anthropic: wyłączono test Umber Finch w Claude Desktop (anty-farm/reseller); BTC ~48 400 USD, Fear & Greed ~13, trudność wydobycia spadła o ok. 6%."
   ]
 }
