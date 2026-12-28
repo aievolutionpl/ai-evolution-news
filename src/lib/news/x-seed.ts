@@ -2,105 +2,95 @@ import type { Trend } from "./types";
 
 export const TRENDS: Trend[] = [
   {
-    id: "ny-datacenter-law-dec26",
-    topic: "Nowy Jork: ustawa o centrach danych — koniec ulg od 20 MW, 1 mln USD/MW dla 36 MW+, moratorium do 2027",
+    id: "openai-bsd-proof-dec28",
+    topic: "OpenAI: nieprzejrzany dowód pełnej hipotezy Bircha i Swinnertona-Dyera (~2500 stron na GitHubie)",
     posts: [
       {
-        handle: "ai_info",
-        text: "New York enacts data-center rules and extends permitting pause. Facilities of 20 MW+ must source 70% renewables by 2040 and lose state sales-tax breaks. Hyperscale (36 MW+) pay at least $1M per MW to a community fund and face an extended moratorium after the environmental review.",
-        url: "https://ai.info/news/new-york-data-center-rules-moratorium-community-funds",
+        handle: "theindependentai",
+        text: "OpenAI posts a claimed proof of the full Birch and Swinnerton-Dyer conjecture. Eight manuscripts dated 25 December added to openai/math with Lean 4 statements. Unreviewed preprints from an unnamed internal model. Clay still lists the problem as open.",
+        url: "https://theindependentai.com/news/2026-12-28",
       },
     ],
   },
   {
-    id: "openai-sound-generation-dec26",
-    topic: "OpenAI: generowanie dźwięku (efekty, ambient, muzyka instrumentalna, mowa) w płatnym ChatGPT i Codex",
+    id: "gemini-crypto-safeguards-dec28",
+    topic: "Google DeepMind: zabezpieczenia kryptograficzne na Gemini Carbon i Neon",
     posts: [
       {
-        handle: "OpenAIDevs",
-        text: "We’ve improved sound generation in ChatGPT and Codex. Generate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds. Headphones on 🔊",
-        url: "https://x.com/OpenAIDevs/status/2135893542556123305",
-      },
-      {
-        handle: "OpenAIDevs",
-        text: "ChatGPT and Codex can now tap into a model built specifically for sound generation. Add sound to an existing project or build something new with audio in mind from the start. Sound generation works across reasoning models, but is especially powerful with GPT-6.3 Astra which can see and hear your scene, sync sounds to visual cues, and refine everything from individual effects to an entire layered soundscape.",
-        url: "https://x.com/OpenAIDevs/status/2135893554274898085",
+        handle: "coreaiinnovations",
+        text: "Google DeepMind said on 27 December it has started rolling out safeguards on its latest Gemini models, Carbon and Neon, to block requests to break widely used cryptographic schemes or weaken the assumptions they rely on.",
+        url: "https://coreaiinnovations.com/",
       },
     ],
   },
   {
-    id: "claude-opus-56-restrictions-dec26",
-    topic: "Claude Opus 5.6 / Sonnet 5.6: lepsze coding i computer-use, ale restrykcje na badania pretreningowe",
+    id: "anthropic-device-check-dec28",
+    topic: "Anthropic wyłączyło ukryty test urządzenia Umber Finch w Claude Desktop (anty-farm/reseller)",
     posts: [
       {
-        handle: "Decentralpapi",
-        text: "CLAUDE OPUS 5.6 IS ACTUALLY INSANE\n\nit was asked it to recreate the world through the eyes of an ant\n\n10 hours, 62 scripts and 16,500 lines of Python later...\n\nLOOK AT THIS",
-        url: "https://x.com/Decentralpapi/status/2136721288517296422",
-      },
-      {
-        handle: "niniSweet88",
-        text: "Antinuous突然掀了桌子，宣布全面停用Claude！\n\n他们直接指责Anthropic想垄断科学研究的未来。",
-        url: "https://x.com/niniSweet88/status/2136720782227341323",
+        handle: "addyosmani",
+        text: "This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. It didn’t read your chats and we’ve turned off the test. We’ll share more about how it works if we decide to make this part of our abuse prevention.",
+        url: "https://x.com/addyosmani/status/2137276318526148657",
       },
     ],
   },
   {
-    id: "nvidia-open-models-dec26",
-    topic: "NVIDIA jako firma modeli frontier: pięć linii open-weight (Nemotron, Cosmos, GR00T, Alpamayo, BioNeMo)",
+    id: "claude-opus-math-restrictions-dec28",
+    topic: "Claude Opus 5.6 odmawia części matematyki ze względu na zabezpieczenia kryptograficzne",
     posts: [
       {
-        handle: "hanoverr56",
-        text: "None of you are ready for Jensen Huang’s revenge. He’s coming for Anthropic’s entire business model.\n\nNvidia is turning itself into a frontier AI lab and building five families of open-weight models.\n\n> Nemotron for language\n> Cosmos for physical AI\n> GR00T for humanoid robotics\n> Alpamayo for autonomous driving\n> BioNeMo for biology",
-        url: "https://x.com/hanoverr56/status/2136721389675479527",
+        handle: "LFGAction",
+        text: "The new Claude is refusing to do math. For mathematicians. AnthropicAI released Opus 5.6 with conservative safeguards because advanced math can also help break encryption. MIT's Ryan Williams tried well over 20 of his old chats and says nothing related to his work gets through.",
+        url: "https://x.com/LFGAction/status/2136031632767561914",
       },
     ],
   },
   {
-    id: "btc-extreme-fear-dec26",
-    topic: "BTC ~49 000 USD, Fear & Greed ~15 (Extreme Fear)",
+    id: "btc-extreme-fear-dec28",
+    topic: "BTC ~48 400 USD, Fear & Greed ~13 (Extreme Fear), trudność wydobycia w dół",
     posts: [
       {
         handle: "bitcoinbagger",
-        text: "Bitcoin is trading at $48,918, down 1.65% over 24 hours and up 4.4% over seven days. The Crypto Fear & Greed Index reads 15 (extreme fear). Bitcoin accounts for 54.0% of the total crypto market value.",
+        text: "Bitcoin is trading at $48,377, down 1.77% over 24 hours and up 6.0% over seven days. The Crypto Fear & Greed Index reads 13 (extreme fear). Bitcoin accounts for 54.0% of the total crypto market value.",
         url: "https://bitcoinbagger.com/bitcoin-daily-wrap/",
       },
     ],
   },
   {
-    id: "github-agents-trending-dec26",
-    topic: "GitHub Trending: Orca, Hermes Agent, NOCA, T3 Code — orkiestracja agentów Claude Code / Codex",
+    id: "github-orca-agents-dec28",
+    topic: "GitHub Trending: Orca (stablyai) — flota botów z własną subskrypcją Claude Code / Codex / Grok",
     posts: [
+      {
+        handle: "tengzh78",
+        text: "都有 Codex、Claude、Antigravity 这些原厂工具了，还要多装一个 Orca 吗？ Orca 本身不自带模型，是靠调用你电脑上装好的各家工具干活。不被单一厂商锁死。",
+        url: "https://x.com/tengzh78/status/2137447148992303120",
+      },
       {
         handle: "stablyai",
         text: "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         url: "https://github.com/stablyai/orca",
       },
+    ],
+  },
+  {
+    id: "hermes-openclaw-daily-dec28",
+    topic: "Codzienna orkiestracja: Hermes Agent, OpenClaw, Claude Code, Codex i lokalne modele",
+    posts: [
       {
-        handle: "NousResearch",
-        text: "Hermes Agent — The agent that grows with you. Persistent memory, self-learning loops, multi-model support.",
-        url: "https://github.com/NousResearch/hermes-agent",
+        handle: "d4m1n",
+        text: "There's just so much you can produce in all of these different systems. I have Hermes, grok bot, Claude code, codex, grok build cloud just from the top of my head. Very difficult to stay in charge of all this output.",
+        url: "https://x.com/d4m1n/status/2137447024886735042",
       },
     ],
   },
   {
-    id: "claude-code-dominance-dec26",
-    topic: "Claude Code nadal dominuje publiczne PR na GitHubie; Boris Cherny o pracy na froncie modelu",
+    id: "nvidia-frontier-models-dec28",
+    topic: "Jensen Huang: NVIDIA stanie się firmą modeli frontier z open-weight",
     posts: [
       {
-        handle: "bcherny",
-        text: "I feel this very much. I often feel like I am wasting my time if I am working on problems that a future more intelligent model will solve, and at the same time, I feel that I am not using my time well if I am working on a problem that is too easy, and not on the frontier of what today's models can do.",
-        url: "https://x.com/bcherny/status/2136592312230875518",
-      },
-    ],
-  },
-  {
-    id: "agents-daily-use-dec26",
-    topic: "Codzienna praca z agentami: Hermes, OpenClaw, Claude Code, Codex i lokalne modele",
-    posts: [
-      {
-        handle: "Keledan",
-        text: "The next Claude Opus will block pretraining research. Model rules can change overnight.\n\nI use Hermes Agent, GPT Dot and Grok Bot every day, plus small local models that run all day in my office. No single vendor owns my stack.\n\nWhat is your backup?",
-        url: "https://x.com/Keledan/status/2134885770657751288",
+        handle: "ai_info",
+        text: "Nvidia will become a frontier AI model company, CEO Jensen Huang said on the No Priors podcast. The company plans to build open models close to the leading general-purpose systems.",
+        url: "https://ai.info/daily/2026-12-28",
       },
     ],
   },
