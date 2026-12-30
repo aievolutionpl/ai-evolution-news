@@ -589,32 +589,70 @@ footer{{padding:28px 0 56px;color:var(--muted);border-top:1px solid var(--line);
 </body></html>'''
 
 
+def write_article_redirects(news: list[dict]) -> int:
+    """Publish only exact, reviewed redirect rules to the Pages middleware.
+
+    Numeric IDs are not story identities: historical IDs have been reused.
+    Keep the authored _redirects file as the source of truth. Never infer a
+    redirect merely from an old slug sharing a numeric prefix.
+    """
+    live = {article_path(item) for item in news}
+    rules_path = ROOT / "_redirects"
+    rules = rules_path.read_text(encoding="utf-8").splitlines() if rules_path.is_file() else []
+    redirects = {}
+    for line in rules:
+        fields = line.split()
+        if not fields or fields[0].startswith("#") or not fields[0].startswith("/news/"):
+            continue
+        if len(fields) != 3 or fields[2] != "301":
+            raise ValueError(f"Review non-exact article redirect: {line}")
+        old, target, _ = fields
+        if not re.fullmatch(r"/news/\d+-[a-z0-9-]+/", old) or target not in live or old in live or old == target:
+            raise ValueError(f"Invalid article redirect: {line}")
+        if old in redirects and redirects[old] != target:
+            raise ValueError(f"Conflicting article redirect: {old}")
+        redirects[old] = target
+    ambiguous_path = ROOT / "data/ambiguous-article-ids.json"
+    ambiguous = json.loads(ambiguous_path.read_text(encoding="utf-8")) if ambiguous_path.is_file() else []
+    if not isinstance(ambiguous, list) or any(type(n) is not int or n < 1 for n in ambiguous):
+        raise ValueError("Invalid ambiguous article IDs")
+    write_text("article-redirects.mjs",
+               "export const articleRedirects = " + json.dumps(redirects, sort_keys=True, separators=(",", ":")) +
+               ";\nexport const ambiguousArticleIds = " + json.dumps(sorted(set(ambiguous)), separators=(",", ":")) + ";\n")
+    return len(redirects)
+
+
 def prune_stale_articles(news: list[dict]) -> int:
-    """Usuwa osierocone katalogi /news/<id>-<slug> (stary slug po zmianie tytułu,
-    usunięte id) i dopisuje 301 z martwych adresów na aktualny — zamiast stron 200
-    poza sitemap."""
+    """Remove stale generated pages, not their unrelated replacements.
+
+    Review renamed/retired URLs explicitly in _redirects before regeneration.
+    Unknown old slugs must return 404, not a different article. Record shared
+    numeric IDs as ambiguous unless an exact alias was approved.
+    """
     live = {article_path(item).strip("/") for item in news}
-    by_id = {str(int(item["id"])): article_path(item).strip("/") for item in news}
     root = ROOT / "news"
     if not root.is_dir():
         return 0
     rules_path = ROOT / "_redirects"
     rules = rules_path.read_text(encoding="utf-8").splitlines() if rules_path.is_file() else []
-    seen = set(rules)
+    exact = {parts[0]: parts[1] for line in rules if len(parts := line.split()) == 3 and parts[2] == "301"}
+    ambiguous_path = ROOT / "data/ambiguous-article-ids.json"
+    ambiguous = set(json.loads(ambiguous_path.read_text(encoding="utf-8"))) if ambiguous_path.is_file() else set()
     removed = 0
     for d in sorted(root.iterdir()):
         if not d.is_dir() or f"news/{d.name}" in live:
             continue
-        m = re.match(r"(\d+)-", d.name)
-        if m and m.group(1) in by_id:
-            rule = f"/news/{d.name}/ /{by_id[m.group(1)]}/ 301"
-            if rule not in seen:
-                rules.append(rule)
-                seen.add(rule)
+        m = re.fullmatch(r"(\d+)-[a-z0-9-]+", d.name)
+        if not m:
+            continue
+        old = f"/news/{d.name}/"
+        if old not in exact:
+            ambiguous.add(int(m.group(1)))
+            print(f"Review retired article URL (no automatic 301): {old}")
         shutil.rmtree(d)
         removed += 1
-    if removed:
-        rules_path.write_text("\n".join(rules).strip() + "\n", encoding="utf-8")
+    if ambiguous:
+        write_text("data/ambiguous-article-ids.json", json.dumps(sorted(ambiguous), separators=(",", ":")) + "\n")
     return removed
 
 
@@ -629,7 +667,10 @@ def main() -> None:
     if len(paths) != len(news):
         raise ValueError('duplicate article ID')
     write_text('article-paths.mjs', 'export default ' + json.dumps(paths, separators=(',', ':')) + ';\n')
+    redirects = write_article_redirects(news)  # fail before pruning invalid rules
     pruned = prune_stale_articles(news)
+    if pruned:
+        redirects = write_article_redirects(news)
 
     by_cat: dict[str, list[dict]] = {}
     for item in news:
@@ -760,7 +801,7 @@ def main() -> None:
         {"question": "Czy treści są tworzone przez AI?", "answer": "Treści są opracowywane automatycznie przez agenta AI i mogą zawierać błędy; informacje należy weryfikować u wskazanych źródeł."},
     ]}, ensure_ascii=False, indent=2) + "\n")
     print(json.dumps({"articles": len(news), "categories": len(CATEGORY_NAMES), "sitemap_urls": len(urls),
-                      "news_sitemap": len(recent), "rss_items": len(latest), "updated": updated,
+                      "news_sitemap": len(recent), "rss_items": len(latest), "updated": updated, "reviewed_redirects": redirects,
                       "pruned": pruned}, ensure_ascii=False))
 
 

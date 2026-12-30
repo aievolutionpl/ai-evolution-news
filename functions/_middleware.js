@@ -9,6 +9,8 @@
 const CANONICAL_HOST = 'aievolutionnews.live';
 const ALTERNATE_HOST = 'ai-evolution-news.pages.dev';
 import paths from '../article-paths.mjs';
+import { articleRedirects, ambiguousArticleIds } from '../article-redirects.mjs';
+const AMBIGUOUS_IDS = new Set(ambiguousArticleIds);
 
 // Depesze scalone w inną: stary id → id wpisu, który je zastąpił.
 const ALIAS_IDS = {
@@ -20,16 +22,22 @@ const KATEGORIA_ALIASES = {
   'ai-modele': 'models',
 };
 
-// One build-time map, shared with the API. Unknown IDs keep the normal 404.
+// Exact reviewed aliases only; a numeric prefix is not a story identity.
+// Keep unambiguous bare IDs and canonical slash normalization for legacy links.
 function legacyArticleRedirect(url) {
-  const m = url.pathname.match(/^\/news\/(\d+)(?:-[a-z0-9-]+)?\/?$/i);
+  const m = url.pathname.match(/^\/news\/(\d+)(?:-([a-z0-9-]+))?\/?$/i);
   if (!m) return null;
-  const id = ALIAS_IDS[Number(m[1])] || Number(m[1]);
-  if (!paths[id] || paths[id] === url.pathname) return null;
-  url.pathname = paths[id];
+  const id = Number(m[1]);
+  const normalized = url.pathname.endsWith('/') ? url.pathname : url.pathname + '/';
+  const canonical = paths[id];
+  const approved = articleRedirects[normalized];
+  let target = approved;
+  if (!target && canonical === normalized) target = canonical;
+  if (!target && !m[2] && !AMBIGUOUS_IDS.has(id)) target = paths[ALIAS_IDS[id] || id];
+  if (!target || target === url.pathname) return null;
+  url.pathname = target;
   return Response.redirect(url.href, 301);
 }
-
 // Marker obecny wyłącznie w index.html (SPA). Jeśli odpowiedź 200 na nie-rootowej ścieżce
 // zawiera ten marker, Pages podał fallback SPA — czyli żądanego pliku nie ma.
 const SPA_MARKER = 'id="rail"';
@@ -187,6 +195,16 @@ export async function onRequest(context) {
   if (method0 === 'GET' || method0 === 'HEAD') {
     const legacyArticle = legacyArticleRedirect(url);
     if (legacyArticle) return legacyArticle;
+    // The Pages SPA fallback cannot tell an unknown article apart from a
+    // valid page on HEAD. Canonical paths and reviewed aliases are exhaustive.
+    const article = url.pathname.match(/^\/news\/(\d+)(?:-[a-z0-9-]+)?\/?$/i);
+    if (article && paths[Number(article[1])] !== url.pathname) {
+      return new Response(method0 === 'HEAD' ? null : NOT_FOUND_HTML, {
+        status: 404,
+        headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' },
+      });
+    }
+
 
     const kat = url.pathname.match(/^\/kategoria\/([a-z0-9-]+)\/?$/i);
     if (kat && KATEGORIA_ALIASES[kat[1].toLowerCase()]) {
