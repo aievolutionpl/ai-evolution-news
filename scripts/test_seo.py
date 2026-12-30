@@ -27,6 +27,27 @@ with tempfile.TemporaryDirectory(dir=root.parent) as tmp:
     for item in items: assert mods[seo.BASE + seo.article_path(item)] == item['date']
     news=ET.parse(seo.ROOT/'sitemap-news.xml'); assert len(news.findall('s:url',ns))==1
     assert news.find('.//n:publication_date',ns).text == str(today)
+    # Renaming a title alone cannot safely prove story identity. An exact
+    # reviewed alias works; a reused numeric ID is retired, not redirected.
+    old_same = '/news/1-test-old-title/'
+    old_unrelated = '/news/2-other-topic/'
+    for path in (old_same, old_unrelated):
+        d=seo.ROOT/path.strip('/'); d.mkdir(parents=True); (d/'index.html').write_text('old')
+    (seo.ROOT/'_redirects').write_text(f'{old_same} {seo.article_path(items[0])} 301\n')
+    seo.main()
+    redirect_module=(seo.ROOT/'article-redirects.mjs').read_text()
+    assert old_same in redirect_module and old_unrelated not in redirect_module
+    assert json.loads((seo.ROOT/'data/ambiguous-article-ids.json').read_text()) == [2]
+    assert not (seo.ROOT/old_unrelated.strip('/')).exists()
+    assert old_unrelated not in (seo.ROOT/'_redirects').read_text()
+    # Bad destinations must be rejected instead of silently becoming redirects.
+    (seo.ROOT/'_redirects').write_text('/news/9-unknown/ /news/999-does-not-exist/ 301\n')
+    try:
+        seo.write_article_redirects(items)
+    except ValueError:
+        pass
+    else:
+        raise AssertionError('invalid redirect accepted')
     groups=(seo.ROOT/'robots.txt').read_text().split('\n\n')
     assert all('Disallow: /api/' in g and 'Disallow: /scripts/' in g for g in groups if g.startswith('User-agent:'))
 print('SEO generator regression: PASS')
