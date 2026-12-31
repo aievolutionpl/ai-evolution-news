@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-28",
-  "kicker": "Wydanie 28 grudnia",
-  "lead": "OpenAI opublikowało na GitHubie nieprzejrzane preprinte (ok. 2500 stron) twierdzące o pełnym dowodzie hipotezy Bircha i Swinnertona-Dyera, sześć dni po słabszej wersji. Google DeepMind zaczęło wprowadzać zabezpieczenia przeciwko łamaniu szeroko używanej kryptografii w modelach Gemini Carbon i Neon. Anthropic wyłączyło ukryty test urządzenia (Umber Finch) w Claude Desktop po ujawnieniu przez badaczy — służył do wykrywania farm kont i resellerów, nie czytał czatów. Bitcoin oscyluje wokół 48 300–48 500 USD przy indeksie strachu w strefie ekstremalnego strachu (~13).",
+  "date": "2026-12-31",
+  "kicker": "Wydanie 31 grudnia",
+  "lead": "NSA, CISA i NIST nazwały algorytmy kryptograficzne najbardziej narażone na odkrycia laboratoriów AI: DSA, starsze grupy Diffie-Hellmana, kryptografię paringową oraz krzywe eliptyczne inne niż P-384/P-521 (w tym P-256 i Ed25519). Google potwierdziło, że atakujący uzyskał kod modeli Gemini 4 Hydrogen i Carbon z środowiska testowego. OpenBMB udostępniło wagi i kod MiniCPM-o 5.5 (Apache-2.0) — modelu do pełnego dupleksu audio-wideo z narzędziami. Bitcoin trzyma się okolice 48 600 USD i zamyka 2026 jako najgorszy rok od 2022.",
   "bullets": [
-    "OpenAI: nieprzejrzany dowód pełnej hipotezy BSD na openai/math (po wersji rank z 19 grudnia); Clay nadal uznaje problem za otwarty.",
-    "DeepMind: zabezpieczenia kryptograficzne na Gemini Carbon/Neon + aktualizacja polityki zakazującej osłabiania powszechnie używanej kryptografii.",
-    "Anthropic: wyłączono test Umber Finch w Claude Desktop (anty-farm/reseller); BTC ~48 400 USD, Fear & Greed ~13, trudność wydobycia spadła o ok. 6%."
+    "NSA/CISA/NIST: natychmiastowa migracja z DSA i paring, szybka z P-256/Ed25519; NIST wyłącza te krzywe dla nowych kluczy po 31 grudnia 2027.",
+    "Google: skradziony kod Gemini 4 Hydrogen i Carbon z chmurowego środowiska testowego (24–25 grudnia); brak dowodów na dostęp do danych klientów lub wag.",
+    "OpenBMB: MiniCPM-o 5.5 open-weight (Apache-2.0) do live audio/video + reasoning/tools; BTC ~48 600 USD, Fear & Greed w strefie ekstremalnego strachu, rok -ok. 44%."
   ]
 }
