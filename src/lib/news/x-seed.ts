@@ -2,69 +2,74 @@ import type { Trend } from "./types";
 
 export const TRENDS: Trend[] = [
   {
-    id: "openai-bsd-proof-dec28",
-    topic: "OpenAI: nieprzejrzany dowód pełnej hipotezy Bircha i Swinnertona-Dyera (~2500 stron na GitHubie)",
+    id: "nsa-crypto-ai-dec31",
+    topic: "NSA/CISA/NIST: P-256, Ed25519 i inne krzywe narażone na odkrycia laboratoriów AI",
     posts: [
       {
-        handle: "theindependentai",
-        text: "OpenAI posts a claimed proof of the full Birch and Swinnerton-Dyer conjecture. Eight manuscripts dated 25 December added to openai/math with Lean 4 statements. Unreviewed preprints from an unnamed internal model. Clay still lists the problem as open.",
-        url: "https://theindependentai.com/news/2026-12-28",
+        handle: "apjone",
+        text: "Daily Briefing — 31 Dec: NSA/CISA name 4 crypto algorithms to migrate NOW (P-256 deadline March); 26yr glibc root exploit; Gemini source code stolen; 5 Blue Cross entities hit",
+        url: "https://x.com/apjone/status/2138533385509200044",
       },
     ],
   },
   {
-    id: "gemini-crypto-safeguards-dec28",
-    topic: "Google DeepMind: zabezpieczenia kryptograficzne na Gemini Carbon i Neon",
+    id: "gemini-code-theft-dec31",
+    topic: "Google: skradziony kod modeli Gemini 4 Hydrogen i Carbon z środowiska testowego",
     posts: [
       {
-        handle: "coreaiinnovations",
-        text: "Google DeepMind said on 27 December it has started rolling out safeguards on its latest Gemini models, Carbon and Neon, to block requests to break widely used cryptographic schemes or weaken the assumptions they rely on.",
-        url: "https://coreaiinnovations.com/",
+        handle: "thenamanraj",
+        text: "GOOGLE CONFIRMS HACKERS STOLE CODE FROM TWO OF ITS GEMINI 4 AI MODELS. On December 24 and 25, 2026, an attacker gained unauthorized access to a standalone cloud testing environment... copies of code were obtained from versions of: Gemini 4 Hydrogen, Gemini 4 Carbon.",
+        url: "https://x.com/thenamanraj/status/2138534370378125629",
+      },
+      {
+        handle: "NHKWORLD_News",
+        text: "Google says the code of two Gemini artificial intelligence models has been stolen in a cyberattack.",
+        url: "https://x.com/NHKWORLD_News/status/2138533454384107767",
       },
     ],
   },
   {
-    id: "anthropic-device-check-dec28",
-    topic: "Anthropic wyłączyło ukryty test urządzenia Umber Finch w Claude Desktop (anty-farm/reseller)",
+    id: "spacex-claude-grok-dec31",
+    topic: "NYT: SpaceX używało Claude do trenowania Grok; Musk kwestionuje skalę",
     posts: [
       {
-        handle: "addyosmani",
-        text: "This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. It didn’t read your chats and we’ve turned off the test. We’ll share more about how it works if we decide to make this part of our abuse prevention.",
-        url: "https://x.com/addyosmani/status/2137276318526148657",
+        handle: "25shubha",
+        text: "nyt: spacex engineers secretly trained grok on anthropic's claude for over a year. anthropic caught it and cut access. musk says he cut them off first over \"tainted data\". spacex fell 3%.",
+        url: "https://x.com/25shubha/status/2138534662016524404",
+      },
+      {
+        handle: "KrakowiakK",
+        text: "SpaceX reportedly cut staff access to Claude after they used it to train Grok; Musk: 0.0001% Claude tokens",
+        url: "https://x.com/KrakowiakK/status/2138534257442066674",
       },
     ],
   },
   {
-    id: "claude-opus-math-restrictions-dec28",
-    topic: "Claude Opus 5.6 odmawia części matematyki ze względu na zabezpieczenia kryptograficzne",
+    id: "minicpm-o-5-5-dec31",
+    topic: "OpenBMB: open-weight MiniCPM-o 5.5 (Apache-2.0) do full-duplex audio/video + tools",
     posts: [
       {
-        handle: "LFGAction",
-        text: "The new Claude is refusing to do math. For mathematicians. AnthropicAI released Opus 5.6 with conservative safeguards because advanced math can also help break encryption. MIT's Ryan Williams tried well over 20 of his old chats and says nothing related to his work gets through.",
-        url: "https://x.com/LFGAction/status/2136031632767561914",
+        handle: "web22617924",
+        text: "映像を見て音声を聞きながら話して、ツールまで呼べるMiniCPM-o 5.5がApache 2.0でダウンロードできるようになって、軽くした量子化版も出てるらしいんだけど、日本語で話せるのかは公式の説明を見ても分からないみたい https://github.com/OpenBMB/MiniCPM-o",
+        url: "https://x.com/web22617924/status/2138533362214310228",
       },
     ],
   },
   {
-    id: "btc-extreme-fear-dec28",
-    topic: "BTC ~48 400 USD, Fear & Greed ~13 (Extreme Fear), trudność wydobycia w dół",
+    id: "btc-extreme-fear-dec31",
+    topic: "BTC ~48 600 USD, najgorszy rok od 2022, Fear & Greed ekstremalny",
     posts: [
       {
-        handle: "bitcoinbagger",
-        text: "Bitcoin is trading at $48,377, down 1.77% over 24 hours and up 6.0% over seven days. The Crypto Fear & Greed Index reads 13 (extreme fear). Bitcoin accounts for 54.0% of the total crypto market value.",
-        url: "https://bitcoinbagger.com/bitcoin-daily-wrap/",
+        handle: "bitcoinmagazine",
+        text: "Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom. Bitcoin opened 2026 at $87,497.95... 44.5% lower for 2026.",
+        url: "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600",
       },
     ],
   },
   {
-    id: "github-orca-agents-dec28",
-    topic: "GitHub Trending: Orca (stablyai) — flota botów z własną subskrypcją Claude Code / Codex / Grok",
+    id: "github-orca-agents-dec31",
+    topic: "GitHub Trending: Orca (stablyai) — flota botów na własnych subskrypcjach Claude Code / Codex / Grok",
     posts: [
-      {
-        handle: "tengzh78",
-        text: "都有 Codex、Claude、Antigravity 这些原厂工具了，还要多装一个 Orca 吗？ Orca 本身不自带模型，是靠调用你电脑上装好的各家工具干活。不被单一厂商锁死。",
-        url: "https://x.com/tengzh78/status/2137447148992303120",
-      },
       {
         handle: "stablyai",
         text: "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
@@ -73,24 +78,29 @@ export const TRENDS: Trend[] = [
     ],
   },
   {
-    id: "hermes-openclaw-daily-dec28",
-    topic: "Codzienna orkiestracja: Hermes Agent, OpenClaw, Claude Code, Codex i lokalne modele",
+    id: "claude-code-device-id-dec31",
+    topic: "Claude Code wysyła stałe device_id na każdym zapytaniu API (fingerprinting)",
     posts: [
       {
-        handle: "d4m1n",
-        text: "There's just so much you can produce in all of these different systems. I have Hermes, grok bot, Claude code, codex, grok build cloud just from the top of my head. Very difficult to stay in charge of all this output.",
-        url: "https://x.com/d4m1n/status/2137447024886735042",
+        handle: "getreadyforagents",
+        text: "Security researcher Pawel Miech found that Claude Code 2.1.358 transmits an identical 64-character device_id on every API request, stored locally in .claude.json and transmitted regardless of API key or hardware changes.",
+        url: "https://www.getreadyforagents.com/news/",
       },
     ],
   },
   {
-    id: "nvidia-frontier-models-dec28",
-    topic: "Jensen Huang: NVIDIA stanie się firmą modeli frontier z open-weight",
+    id: "hermes-openclaw-agents-dec31",
+    topic: "Hermes Agent, OpenClaw i lokalne runnerzy Claude Code / Codex",
     posts: [
       {
-        handle: "ai_info",
-        text: "Nvidia will become a frontier AI model company, CEO Jensen Huang said on the No Priors podcast. The company plans to build open models close to the leading general-purpose systems.",
-        url: "https://ai.info/daily/2026-12-28",
+        handle: "NousResearch",
+        text: "Hermes Agent: The agent that grows with you. Still climbing on GitHub Trending.",
+        url: "https://github.com/NousResearch/hermes-agent",
+      },
+      {
+        handle: "openclaw",
+        text: "OpenClaw: The AI that really does things. Any OS. Any Platform. The lobster way.",
+        url: "https://github.com/openclaw/openclaw",
       },
     ],
   },
