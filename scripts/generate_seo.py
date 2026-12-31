@@ -738,7 +738,8 @@ def main() -> None:
     news_sm.append("</urlset>")
     write_text("sitemap-news.xml", "\n".join(news_sm) + "\n")
 
-    bots = ["Googlebot", "Bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot", "Applebot-Extended"]
+    # Training controls belong to Cloudflare; do not contradict them at origin.
+    bots = ["Googlebot", "Bingbot", "OAI-SearchBot", "ChatGPT-User", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User", "Applebot"]
     robots = ["User-agent: *", "Allow: /", "Disallow: /api/", "Disallow: /scripts/", ""]
     for bot in bots:
         robots += [f"User-agent: {bot}", "Allow: /", "Disallow: /api/", "Disallow: /scripts/", ""]

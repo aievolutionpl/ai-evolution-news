@@ -49,5 +49,8 @@ with tempfile.TemporaryDirectory(dir=root.parent) as tmp:
     else:
         raise AssertionError('invalid redirect accepted')
     groups=(seo.ROOT/'robots.txt').read_text().split('\n\n')
+    agents={g.splitlines()[0].split(': ',1)[1] for g in groups if g.startswith('User-agent: ')}
+    assert not agents.intersection({'GPTBot','ClaudeBot','Google-Extended','Applebot-Extended'})
+    assert {'Googlebot','Bingbot','OAI-SearchBot','Claude-SearchBot','PerplexityBot'} <= agents
     assert all('Disallow: /api/' in g and 'Disallow: /scripts/' in g for g in groups if g.startswith('User-agent:'))
 print('SEO generator regression: PASS')

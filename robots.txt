@@ -13,22 +13,12 @@ Allow: /
 Disallow: /api/
 Disallow: /scripts/
 
-User-agent: GPTBot
-Allow: /
-Disallow: /api/
-Disallow: /scripts/
-
 User-agent: OAI-SearchBot
 Allow: /
 Disallow: /api/
 Disallow: /scripts/
 
 User-agent: ChatGPT-User
-Allow: /
-Disallow: /api/
-Disallow: /scripts/
-
-User-agent: ClaudeBot
 Allow: /
 Disallow: /api/
 Disallow: /scripts/
@@ -53,17 +43,7 @@ Allow: /
 Disallow: /api/
 Disallow: /scripts/
 
-User-agent: Google-Extended
-Allow: /
-Disallow: /api/
-Disallow: /scripts/
-
 User-agent: Applebot
-Allow: /
-Disallow: /api/
-Disallow: /scripts/
-
-User-agent: Applebot-Extended
 Allow: /
 Disallow: /api/
 Disallow: /scripts/
