@@ -2,105 +2,105 @@ import type { Trend } from "./types";
 
 export const TRENDS: Trend[] = [
   {
-    id: "nsa-crypto-ai-dec31",
-    topic: "NSA/CISA/NIST: P-256, Ed25519 i inne krzywe narażone na odkrycia laboratoriów AI",
+    id: "grok-5-beta-jan1",
+    topic: "Grok 5 beta: 1,8T looped transformer, AA 60, mocny w codingu i inżynierii SpaceX/Tesla",
     posts: [
       {
-        handle: "apjone",
-        text: "Daily Briefing — 31 Dec: NSA/CISA name 4 crypto algorithms to migrate NOW (P-256 deadline March); 26yr glibc root exploit; Gemini source code stolen; 5 Blue Cross entities hit",
-        url: "https://x.com/apjone/status/2138533385509200044",
+        handle: "teslaownersSV",
+        text: "A large swarm of Grok 5 agents built this Skate 3-style skating game entirely in three.js. Critics said xAI started too late to compete on coding, but Grok 5 agents are now working together to build full games.",
+        url: "https://x.com/teslaownersSV/status/2138898049619710336",
+      },
+      {
+        handle: "SW_Reboot",
+        text: "Grok 5 开放内测，API 价格打了五折. Artificial Analysis 智能指数从 Grok 4.7 的 34 分涨到 60 分",
+        url: "https://x.com/SW_Reboot/status/2138898049619710336",
       },
     ],
   },
   {
-    id: "gemini-code-theft-dec31",
-    topic: "Google: skradziony kod modeli Gemini 4 Hydrogen i Carbon z środowiska testowego",
+    id: "river-1-base-jan1",
+    topic: "River AI: open-weight River-1-Base 2,66T (52,8B active), 1M context, 4 osoby / 60 dni",
     posts: [
       {
-        handle: "thenamanraj",
-        text: "GOOGLE CONFIRMS HACKERS STOLE CODE FROM TWO OF ITS GEMINI 4 AI MODELS. On December 24 and 25, 2026, an attacker gained unauthorized access to a standalone cloud testing environment... copies of code were obtained from versions of: Gemini 4 Hydrogen, Gemini 4 Carbon.",
-        url: "https://x.com/thenamanraj/status/2138534370378125629",
+        handle: "river_ai_inc",
+        text: "Meet River-1-Base: a 2.66T-parameter open-weight model (52.8B active, 1M context) that we pretrained from scratch at River AI. It beats any other open model that we've tested. Team of 4 in 60 days.",
+        url: "https://x.com/river_ai_inc/status/2138699333369495631",
       },
       {
-        handle: "NHKWORLD_News",
-        text: "Google says the code of two Gemini artificial intelligence models has been stolen in a cyberattack.",
-        url: "https://x.com/NHKWORLD_News/status/2138533454384107767",
+        handle: "Jason7ole",
+        text: "River released River-1-Base, an open-weight model with 2.66 trillion total parameters and 52.8B active per token. Native context is 1M tokens. The team says 4 people built it in about 60 days.",
+        url: "https://x.com/Jason7ole/status/2138897889128579405",
       },
     ],
   },
   {
-    id: "spacex-claude-grok-dec31",
-    topic: "NYT: SpaceX używało Claude do trenowania Grok; Musk kwestionuje skalę",
+    id: "btc-2027-start-jan1",
+    topic: "BTC startuje 2027 ~49 100–49 300 USD, Fear & Greed ekstremalny strach",
     posts: [
       {
-        handle: "25shubha",
-        text: "nyt: spacex engineers secretly trained grok on anthropic's claude for over a year. anthropic caught it and cut access. musk says he cut them off first over \"tainted data\". spacex fell 3%.",
-        url: "https://x.com/25shubha/status/2138534662016524404",
-      },
-      {
-        handle: "KrakowiakK",
-        text: "SpaceX reportedly cut staff access to Claude after they used it to train Grok; Musk: 0.0001% Claude tokens",
-        url: "https://x.com/KrakowiakK/status/2138534257442066674",
+        handle: "BTC_VIP",
+        text: "2027年第一天，Fear & Greed还在极端恐惧，BTC却在49-51k之间晃。2026价格腰斩",
+        url: "https://x.com/BTC_VIP/status/2138896711292453041",
       },
     ],
   },
   {
-    id: "minicpm-o-5-5-dec31",
-    topic: "OpenBMB: open-weight MiniCPM-o 5.5 (Apache-2.0) do full-duplex audio/video + tools",
+    id: "simonw-grok-river-jan1",
+    topic: "Simon Willison / HN: Grok 5 beta + River-1-Base open weights",
     posts: [
       {
-        handle: "web22617924",
-        text: "映像を見て音声を聞きながら話して、ツールまで呼べるMiniCPM-o 5.5がApache 2.0でダウンロードできるようになって、軽くした量子化版も出てるらしいんだけど、日本語で話せるのかは公式の説明を見ても分からないみたい https://github.com/OpenBMB/MiniCPM-o",
-        url: "https://x.com/web22617924/status/2138533362214310228",
+        handle: "newsycombinator",
+        text: "Grok 5 enters closed beta; its developer says it was trained on 100 trillion tokens using 220,000 Nvidia GPUs. River-1-Base is a 2.66-trillion-parameter open-weight model from a startup co-founded by Igor Babuschkin.",
+        url: "https://x.com/newsycombinator/status/2138815182738735178",
       },
     ],
   },
   {
-    id: "btc-extreme-fear-dec31",
-    topic: "BTC ~48 600 USD, najgorszy rok od 2022, Fear & Greed ekstremalny",
+    id: "openclaw-hermes-jan1",
+    topic: "GitHub agents: OpenClaw ~397k stars, Hermes Agent ~278k, Orca nadal rośnie",
     posts: [
-      {
-        handle: "bitcoinmagazine",
-        text: "Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom. Bitcoin opened 2026 at $87,497.95... 44.5% lower for 2026.",
-        url: "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600",
-      },
-    ],
-  },
-  {
-    id: "github-orca-agents-dec31",
-    topic: "GitHub Trending: Orca (stablyai) — flota botów na własnych subskrypcjach Claude Code / Codex / Grok",
-    posts: [
-      {
-        handle: "stablyai",
-        text: "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        url: "https://github.com/stablyai/orca",
-      },
-    ],
-  },
-  {
-    id: "claude-code-device-id-dec31",
-    topic: "Claude Code wysyła stałe device_id na każdym zapytaniu API (fingerprinting)",
-    posts: [
-      {
-        handle: "getreadyforagents",
-        text: "Security researcher Pawel Miech found that Claude Code 2.1.358 transmits an identical 64-character device_id on every API request, stored locally in .claude.json and transmitted regardless of API key or hardware changes.",
-        url: "https://www.getreadyforagents.com/news/",
-      },
-    ],
-  },
-  {
-    id: "hermes-openclaw-agents-dec31",
-    topic: "Hermes Agent, OpenClaw i lokalne runnerzy Claude Code / Codex",
-    posts: [
-      {
-        handle: "NousResearch",
-        text: "Hermes Agent: The agent that grows with you. Still climbing on GitHub Trending.",
-        url: "https://github.com/NousResearch/hermes-agent",
-      },
       {
         handle: "openclaw",
         text: "OpenClaw: The AI that really does things. Any OS. Any Platform. The lobster way.",
         url: "https://github.com/openclaw/openclaw",
+      },
+      {
+        handle: "NousResearch",
+        text: "Hermes Agent: The agent that grows with you.",
+        url: "https://github.com/NousResearch/hermes-agent",
+      },
+    ],
+  },
+  {
+    id: "gemini-theft-followup-jan1",
+    topic: "Google: skradziony kod Gemini 4 Hydrogen/Carbon — skutki i bezpieczeństwo laboratoriów",
+    posts: [
+      {
+        handle: "thenamanraj",
+        text: "GOOGLE CONFIRMS HACKERS STOLE CODE FROM TWO OF ITS GEMINI 4 AI MODELS. On December 24 and 25, 2026, an attacker gained unauthorized access... Gemini 4 Hydrogen, Gemini 4 Carbon.",
+        url: "https://x.com/thenamanraj/status/2138534370378125629",
+      },
+    ],
+  },
+  {
+    id: "spacex-claude-grok-jan1",
+    topic: "Raporty NYT: SpaceX/Claude do treningu Grok; Musk kwestionuje skalę",
+    posts: [
+      {
+        handle: "25shubha",
+        text: "nyt: spacex engineers secretly trained grok on anthropic's claude for over a year. anthropic caught it and cut access. musk says he cut them off first over \"tainted data\".",
+        url: "https://x.com/25shubha/status/2138534662016524404",
+      },
+    ],
+  },
+  {
+    id: "california-watermark-jan1",
+    topic: "Kalifornia: SB 1000 (watermark GenAI) wchodzi w życie 1 stycznia 2027",
+    posts: [
+      {
+        handle: "aibriefs",
+        text: "California's SB 1000 watermark law takes effect Jan 1, 2027. Requires permanent disclosures on downloadable GenAI image/video/audio model outputs.",
+        url: "https://aibriefs.news/ai-news-today",
       },
     ],
   },
